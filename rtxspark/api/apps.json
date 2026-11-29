@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "apps": [
     {
       "id": "2345-browser",
@@ -1872,11 +1872,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/Brave/Brave/155.1.97.57/Brave.Brave.installer.yaml",
           "title": "winget manifest 155.1.97.57: BraveBrowserStandaloneSilentSetupArm64.exe",
           "type": "release",
-          "checked": "2026-11-14"
+          "checked": "2026-11-30"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-14",
+      "verifiedAt": "2026-11-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2023,6 +2023,40 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-11-25",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "chatgpt-desktop",
+      "name": "ChatGPT desktop app",
+      "vendor": "OpenAI",
+      "category": "ai",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "26.1120.6357.0",
+      "homepage": "https://openai.com/chatgpt/download/",
+      "summary": {
+        "en": "OpenAI ChatGPT desktop app, shipped as an MSIX with a separate arm64 package.",
+        "zh-TW": "OpenAI 的 ChatGPT 桌面應用程式，以 MSIX 發行並提供獨立的 arm64 套件。"
+      },
+      "caveats": [
+        {
+          "en": "Source is a winget installer manifest listing an arm64 build; it does not test RTX Spark.",
+          "zh-TW": "來源為 winget 安裝程式清單，列有 arm64 版本；未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OpenAI/ChatGPT/26.1120.6357.0/OpenAI.ChatGPT.installer.yaml",
+          "title": "winget manifest 26.1120.6357.0: ChatGPT-arm64.msix",
+          "type": "release",
+          "checked": "2026-11-30"
+        }
+      ],
+      "addedAt": "2026-11-30",
+      "verifiedAt": "2026-11-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2211,11 +2245,11 @@
           "url": "https://claude.ai/download",
           "title": "Claude downloads",
           "type": "vendor",
-          "checked": "2026-11-13"
+          "checked": "2026-11-30"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-13",
+      "verifiedAt": "2026-11-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2313,11 +2347,11 @@
           "url": "https://github.com/Comfy-Org/ComfyUI/releases",
           "title": "ComfyUI releases (v0.44.0 latest; v0.40.0 added the ARM64 NVIDIA portable build)",
           "type": "release",
-          "checked": "2026-11-10"
+          "checked": "2026-11-30"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-10",
+      "verifiedAt": "2026-11-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2370,11 +2404,11 @@
           "url": "https://cursor.com/downloads",
           "title": "Cursor downloads",
           "type": "vendor",
-          "checked": "2026-11-13"
+          "checked": "2026-11-30"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-13",
+      "verifiedAt": "2026-11-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2630,11 +2664,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DBeaver/DBeaver/Community/26.2.3/DBeaver.DBeaver.Community.installer.yaml",
           "title": "winget manifest: DBeaver Community 26.2.3 (arm64 aarch64 installer)",
           "type": "aggregator",
-          "checked": "2026-11-15"
+          "checked": "2026-11-30"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-11-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3182,6 +3216,40 @@
         "FC 26",
         "EA FC 26"
       ],
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "eclipse-ide",
+      "name": "Eclipse IDE",
+      "vendor": "Eclipse Foundation",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2026-09",
+      "homepage": "https://www.eclipse.org/downloads/",
+      "summary": {
+        "en": "Java IDE with a win32-aarch64 package in the 2026-09 release.",
+        "zh-TW": "Java IDE，2026-09 版提供 win32-aarch64 套件。"
+      },
+      "caveats": [
+        {
+          "en": "Shipped as a ZIP, not an installer. Source is a winget installer manifest listing an arm64 build; it does not test RTX Spark.",
+          "zh-TW": "以 ZIP 提供，不是安裝程式。來源為 winget 安裝程式清單，列有 arm64 版本；未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EclipseFoundation/Eclipse/Java/2026-09/EclipseFoundation.Eclipse.Java.installer.yaml",
+          "title": "winget manifest 2026-09: eclipse-java-2026-09-R-win32-aarch64.zip",
+          "type": "release",
+          "checked": "2026-11-30"
+        }
+      ],
+      "addedAt": "2026-11-30",
+      "verifiedAt": "2026-11-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3736,6 +3804,40 @@
       ],
       "addedAt": "2026-11-13",
       "verifiedAt": "2026-11-26",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "foobar2000",
+      "name": "foobar2000",
+      "vendor": "Peter Pawlowski",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.26.3",
+      "homepage": "https://www.foobar2000.org",
+      "summary": {
+        "en": "Audio player whose winget manifest lists an Arm64EC build for arm64 devices.",
+        "zh-TW": "音訊播放器，winget 清單為 arm64 裝置列出 Arm64EC 版本。"
+      },
+      "caveats": [
+        {
+          "en": "The arm64 installer is an Arm64EC build, so x64 plug-ins and components may load in it. Source is a winget installer manifest listing an arm64 build; it does not test RTX Spark.",
+          "zh-TW": "arm64 安裝檔為 Arm64EC 版本，x64 外掛與元件可能可載入。來源為 winget 安裝程式清單，列有 arm64 版本；未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/PeterPawlowski/foobar2000/2.26.3/PeterPawlowski.foobar2000.installer.yaml",
+          "title": "winget manifest 2.26.3: foobar2000-arm64ec_v2.26.3.exe",
+          "type": "release",
+          "checked": "2026-11-30"
+        }
+      ],
+      "addedAt": "2026-11-30",
+      "verifiedAt": "2026-11-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4395,11 +4497,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/Chrome/157.0.8103.79/Google.Chrome.installer.yaml",
           "title": "winget manifest 157.0.8103.39: googlechromestandaloneenterprise_arm64.msi",
           "type": "release",
-          "checked": "2026-11-15"
+          "checked": "2026-11-30"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-11-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4706,6 +4808,40 @@
       ],
       "addedAt": "2026-11-29",
       "verifiedAt": "2026-11-29",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "imagemagick",
+      "name": "ImageMagick",
+      "vendor": "ImageMagick Studio LLC",
+      "category": "creative",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "7.1.2.36",
+      "homepage": "https://imagemagick.org",
+      "summary": {
+        "en": "Command-line image processing suite with an official arm64 Windows installer.",
+        "zh-TW": "命令列影像處理工具集，官方提供 arm64 Windows 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source is a winget installer manifest listing an arm64 build; it does not test RTX Spark.",
+          "zh-TW": "來源為 winget 安裝程式清單，列有 arm64 版本；未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/ImageMagick/ImageMagick/7.1.2.36/ImageMagick.ImageMagick.installer.yaml",
+          "title": "winget manifest 7.1.2.36: ImageMagick-7.1.2-36-Q16-HDRI-arm64-dll.exe",
+          "type": "release",
+          "checked": "2026-11-30"
+        }
+      ],
+      "addedAt": "2026-11-30",
+      "verifiedAt": "2026-11-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5505,6 +5641,46 @@
       ],
       "addedAt": "2026-11-07",
       "verifiedAt": "2026-11-17",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "lx-music-desktop",
+      "name": "LX Music Desktop (洛雪音乐)",
+      "vendor": "lyswhut",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "high",
+      "version": "2.12.7",
+      "homepage": "https://github.com/lyswhut/lx-music-desktop",
+      "summary": {
+        "en": "Open-source Chinese music player; the v2.12.7 release has an arm64 installer and a portable arm64 archive.",
+        "zh-TW": "開源的中文音樂播放器；v2.12.7 提供 arm64 安裝程式與免安裝 arm64 壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "The release page's quick-download links list x64 only; the arm64 files are in the assets. Not tested on RTX Spark.",
+          "zh-TW": "發行頁的快速下載連結只列 x64，arm64 檔案在資產清單中。未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/lyswhut/lx-music-desktop/releases/tag/v2.12.7",
+          "title": "LX Music v2.12.7 release: arm64-Setup.exe and win_arm64-green.7z",
+          "type": "release",
+          "checked": "2026-11-30"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/lyswhut/lx-music-desktop/2.12.7/lyswhut.lx-music-desktop.installer.yaml",
+          "title": "winget manifest 2.12.7: arm64-Setup.exe",
+          "type": "release",
+          "checked": "2026-11-30"
+        }
+      ],
+      "addedAt": "2026-11-30",
+      "verifiedAt": "2026-11-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7098,7 +7274,7 @@
           "url": "https://developer.nvidia.com/topics/ai/local-ai/port-apps",
           "title": "NVIDIA: porting local AI apps",
           "type": "vendor",
-          "checked": "2026-11-03"
+          "checked": "2026-11-30"
         },
         {
           "url": "https://github.com/ollama/ollama/releases/expanded_assets/v0.40.15",
@@ -7108,7 +7284,7 @@
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-10",
+      "verifiedAt": "2026-11-30",
       "caveats": [
         {
           "en": "The Arm64 build ships as a ZIP; the release has no Arm64 OllamaSetup.exe.",
@@ -7245,11 +7421,11 @@
           "url": "https://docs.openclaw.ai/platforms/windows",
           "title": "OpenClaw on Windows",
           "type": "vendor",
-          "checked": "2026-11-13"
+          "checked": "2026-11-30"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-13",
+      "verifiedAt": "2026-11-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9338,6 +9514,40 @@
       "hasConflict": false
     },
     {
+      "id": "sourcegit",
+      "name": "SourceGit",
+      "vendor": "sourcegit-scm",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "medium",
+      "version": "2026.23",
+      "homepage": "https://github.com/sourcegit-scm/sourcegit",
+      "summary": {
+        "en": "Open-source Git client with a win-arm64 portable ZIP on its releases.",
+        "zh-TW": "開源 Git 用戶端，發行版提供 win-arm64 免安裝 ZIP。"
+      },
+      "caveats": [
+        {
+          "en": "Portable ZIP only. Source is a winget installer manifest listing an arm64 build; it does not test RTX Spark.",
+          "zh-TW": "僅提供免安裝 ZIP。來源為 winget 安裝程式清單，列有 arm64 版本；未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/sourcegit-scm/SourceGit/2026.23/sourcegit-scm.SourceGit.installer.yaml",
+          "title": "winget manifest 2026.23: sourcegit_2026.23.win-arm64.zip",
+          "type": "release",
+          "checked": "2026-11-30"
+        }
+      ],
+      "addedAt": "2026-11-30",
+      "verifiedAt": "2026-11-30",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "sparkle-llm-engine",
       "name": "Sparkle",
       "vendor": "thelogicalgate (community)",
@@ -10658,11 +10868,11 @@
           "url": "https://learn.microsoft.com/en-us/visualstudio/install/visual-studio-on-arm-devices",
           "title": "Visual Studio on Arm devices",
           "type": "vendor",
-          "checked": "2026-11-13"
+          "checked": "2026-11-30"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-13",
+      "verifiedAt": "2026-11-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10817,11 +11027,11 @@
           "url": "https://www.videolan.org/vlc/download-windows.html",
           "title": "VLC for Windows downloads",
           "type": "vendor",
-          "checked": "2026-11-13"
+          "checked": "2026-11-30"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-13",
+      "verifiedAt": "2026-11-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10883,11 +11093,11 @@
           "url": "https://github.com/SystemPanic/vllm-windows/releases/tag/v0.32.0_spark",
           "title": "SystemPanic/vllm-windows v0.32.0_spark",
           "type": "community",
-          "checked": "2026-11-13"
+          "checked": "2026-11-30"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-13",
+      "verifiedAt": "2026-11-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11146,6 +11356,40 @@
       "hasConflict": false
     },
     {
+      "id": "wecom",
+      "name": "WeCom (企业微信)",
+      "vendor": "Tencent",
+      "category": "communication",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "4.133.600",
+      "homepage": "https://work.weixin.qq.com/",
+      "summary": {
+        "en": "Tencent's enterprise messaging client; Linaro records it as running through emulation.",
+        "zh-TW": "騰訊的企業通訊軟體；Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (validated on Qualcomm hardware, last updated 2026-03-02); RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（於 Qualcomm 硬體驗證，最後更新 2026-03-02），未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: 企业微信 (WeCom), emulation, from 4.133.600",
+          "type": "aggregator",
+          "checked": "2026-11-30"
+        }
+      ],
+      "addedAt": "2026-11-30",
+      "verifiedAt": "2026-11-30",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "whatsapp",
       "name": "WhatsApp",
       "vendor": "Meta",
@@ -11161,11 +11405,11 @@
           "url": "https://learn.microsoft.com/surface/surface-arm-faq",
           "title": "Surface Arm FAQ",
           "type": "vendor",
-          "checked": "2026-11-13"
+          "checked": "2026-11-30"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-13",
+      "verifiedAt": "2026-11-30",
       "reportCount": 0,
       "hasConflict": false
     },
