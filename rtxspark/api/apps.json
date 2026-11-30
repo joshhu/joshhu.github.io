@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "apps": [
     {
       "id": "2345-browser",
@@ -1358,11 +1358,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Azure/StorageExplorer/1.47.1/Microsoft.Azure.StorageExplorer.installer.yaml",
           "title": "winget manifest: Azure Storage Explorer 1.47.1 (arm64 installer)",
           "type": "aggregator",
-          "checked": "2026-11-15"
+          "checked": "2026-12-01"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1450,6 +1450,40 @@
       "hasConflict": false
     },
     {
+      "id": "bandiview",
+      "name": "BandiView",
+      "vendor": "Bandisoft",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "8.05",
+      "homepage": "https://www.bandisoft.com/bandiview/",
+      "summary": {
+        "en": "Image viewer from Korea. The winget manifest lists an arm64 installer.",
+        "zh-TW": "韓國 Bandisoft 的看圖軟體。winget 清單列有 arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/Bandisoft/BandiView/8.05/Bandisoft.BandiView.installer.yaml",
+          "title": "winget manifest 8.05: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-01"
+        }
+      ],
+      "addedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "bandizip",
       "name": "Bandizip",
       "vendor": "Bandisoft",
@@ -1479,11 +1513,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: bandizip (native, 7.32)",
           "type": "aggregator",
-          "checked": "2026-11-14"
+          "checked": "2026-12-01"
         }
       ],
       "addedAt": "2026-11-14",
-      "verifiedAt": "2026-11-14",
+      "verifiedAt": "2026-12-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1817,6 +1851,44 @@
       ],
       "addedAt": "2026-11-02",
       "verifiedAt": "2026-11-17",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "bitwig-studio",
+      "name": "Bitwig Studio",
+      "vendor": "Bitwig GmbH",
+      "category": "creative",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "6.1.7",
+      "homepage": "https://www.bitwig.com",
+      "summary": {
+        "en": "Music production software. The winget manifest links the Windows Arm installer (released 2026-11-05).",
+        "zh-TW": "音樂製作軟體。winget 清單連結至 Windows Arm 安裝程式（2026-11-05 釋出）。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Audio interfaces and plug-ins are separate: x64-only VST plug-ins and drivers may not work.",
+          "zh-TW": "音訊介面與外掛是另外的問題：僅限 x64 的 VST 外掛與驅動程式可能無法使用。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/bitwig/bitwig/6.1.7/bitwig.bitwig.installer.yaml",
+          "title": "winget manifest 6.1.7: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-01"
+        }
+      ],
+      "addedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3523,11 +3595,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EuroOffice/DesktopEditors/9.3.8.0/EuroOffice.DesktopEditors.installer.yaml",
           "title": "winget manifest: Euro-Office Desktop Editors 9.3.8.0 (arm64 installer)",
           "type": "aggregator",
-          "checked": "2026-11-15"
+          "checked": "2026-12-01"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3562,6 +3634,44 @@
       "scope": "windows-on-arm",
       "addedAt": "2026-11-28",
       "verifiedAt": "2026-11-28",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "examn-browser",
+      "name": "examN Browser",
+      "vendor": "AllofE Solutions (eMedley)",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "10.7.1",
+      "homepage": "https://www.emedley.com/",
+      "summary": {
+        "en": "Secure exam browser from Japan. The winget manifest links setup-arm64.zip.",
+        "zh-TW": "日本的線上考試專用瀏覽器。winget 清單連結 setup-arm64.zip。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Exam proctoring software may add its own device checks; only the installer was verified.",
+          "zh-TW": "考試監考軟體可能另有裝置檢查；僅確認安裝程式有 arm64 版。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/eMedley/examNBrowser/10.7.1/eMedley.examNBrowser.installer.yaml",
+          "title": "winget manifest 10.7.1: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-01"
+        }
+      ],
+      "addedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3703,11 +3813,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: feishu (emulation, 7.38.6)",
           "type": "aggregator",
-          "checked": "2026-11-14"
+          "checked": "2026-12-01"
         }
       ],
       "addedAt": "2026-11-14",
-      "verifiedAt": "2026-11-14",
+      "verifiedAt": "2026-12-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4778,6 +4888,40 @@
       "hasConflict": false
     },
     {
+      "id": "hugo",
+      "name": "Hugo",
+      "vendor": "The Hugo Authors",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "0.170.1",
+      "homepage": "https://gohugo.io",
+      "summary": {
+        "en": "Static site generator. The release ships hugo_0.170.1_windows-arm64.zip.",
+        "zh-TW": "靜態網站產生器。官方釋出提供 hugo_0.170.1_windows-arm64.zip。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/Hugo/Hugo/0.170.1/Hugo.Hugo.installer.yaml",
+          "title": "winget manifest 0.170.1: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-01"
+        }
+      ],
+      "addedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "huya-client",
       "name": "Huya Live (虎牙直播)",
       "vendor": "Tencent",
@@ -5316,6 +5460,40 @@
       "hasConflict": false
     },
     {
+      "id": "lceda-pro",
+      "name": "LCEDA Pro (立創EDA專業版)",
+      "vendor": "JLC (嘉立創)",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "3.2.186",
+      "homepage": "https://lceda.cn",
+      "summary": {
+        "en": "PCB design tool from China. The winget manifest links lceda-pro-windows-arm64-3.2.186.exe.",
+        "zh-TW": "來自中國的 PCB 電路板設計工具。winget 清單連結 lceda-pro-windows-arm64-3.2.186.exe。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JLC/LCEDA/Pro/3.2.186/JLC.LCEDA.Pro.installer.yaml",
+          "title": "winget manifest 3.2.186: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-01"
+        }
+      ],
+      "addedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "league-of-legends",
       "name": "League of Legends",
       "vendor": "Riot Games",
@@ -5804,17 +5982,17 @@
     {
       "id": "mattermost-desktop",
       "name": "Mattermost Desktop",
-      "vendor": "Mattermost",
+      "vendor": "Mattermost, Inc.",
       "category": "communication",
       "status": "native",
       "scope": "windows-on-arm",
       "maturity": "stable",
-      "confidence": "high",
-      "version": "6.3.2",
-      "homepage": "https://mattermost.com",
+      "confidence": "medium",
+      "version": "6.4.0",
+      "homepage": "https://mattermost.com/apps/",
       "summary": {
-        "en": "Team chat desktop app with a Windows arm64 MSI on GitHub releases.",
-        "zh-TW": "團隊聊天桌面應用程式，GitHub 發行頁提供 Windows arm64 MSI。"
+        "en": "Team chat desktop app. The release ships mattermost-desktop-6.4.0-win-arm64.msi.",
+        "zh-TW": "團隊聊天桌面應用程式。官方釋出提供 mattermost-desktop-6.4.0-win-arm64.msi。"
       },
       "caveats": [
         {
@@ -5824,14 +6002,14 @@
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Mattermost/MattermostDesktop/6.3.2/Mattermost.MattermostDesktop.installer.yaml",
-          "title": "winget manifest 6.3.2: mattermost-desktop-6.3.2-win-arm64.msi",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Mattermost/MattermostDesktop/6.4.0/Mattermost.MattermostDesktop.installer.yaml",
+          "title": "winget manifest 6.4.0: arm64 installer",
           "type": "release",
-          "checked": "2026-11-21"
+          "checked": "2026-12-01"
         }
       ],
-      "addedAt": "2026-11-09",
-      "verifiedAt": "2026-11-21",
+      "addedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7320,11 +7498,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/ONLYOFFICE/DesktopEditors/10.0.0/ONLYOFFICE.DesktopEditors.installer.yaml",
           "title": "winget manifest: ONLYOFFICE Desktop Editors 10.0.0 (arm64 installer)",
           "type": "aggregator",
-          "checked": "2026-11-15"
+          "checked": "2026-12-01"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7565,11 +7743,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OpenVPNTechnologies/OpenVPN/2.7.901/OpenVPNTechnologies.OpenVPN.installer.yaml",
           "title": "winget manifest: OpenVPN 2.7.901 (arm64 MSI)",
           "type": "aggregator",
-          "checked": "2026-11-15"
+          "checked": "2026-12-01"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8837,11 +9015,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RoyalApps/RoyalTS/7/7.4.51113.0/RoyalApps.RoyalTS.7.installer.yaml",
           "title": "winget manifest: Royal TS 7.4.51113.0 (arm64 MSI)",
           "type": "aggregator",
-          "checked": "2026-11-15"
+          "checked": "2026-12-01"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8875,11 +9053,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RubyInstallerTeam/Ruby/4/0/4.0.9-1/RubyInstallerTeam.Ruby.4.0.installer.yaml",
           "title": "winget manifest: RubyInstaller 4.0.9-1 (arm64 installer)",
           "type": "aggregator",
-          "checked": "2026-11-15"
+          "checked": "2026-12-01"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10103,11 +10281,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tailscale/Tailscale/1.104.4/Tailscale.Tailscale.installer.yaml",
           "title": "winget manifest 1.104.4: tailscale-setup-1.104.4-arm64.msi",
           "type": "release",
-          "checked": "2026-11-13"
+          "checked": "2026-12-01"
         }
       ],
       "addedAt": "2026-11-02",
-      "verifiedAt": "2026-11-13",
+      "verifiedAt": "2026-12-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10610,11 +10788,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/u/Unity/UnityHub/3.22.6.65535/Unity.UnityHub.installer.yaml",
           "title": "winget manifest: Unity Hub 3.22.6 (arm64 installer)",
           "type": "aggregator",
-          "checked": "2026-11-15"
+          "checked": "2026-12-01"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10885,7 +11063,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
-      "version": "1.143.1",
+      "version": "1.148.0",
       "homepage": "https://code.visualstudio.com",
       "aliases": [
         "VS Code",
@@ -10903,10 +11081,16 @@
           "title": "VS Code downloads",
           "type": "vendor",
           "checked": "2026-11-20"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VisualStudioCode/1.148.0/Microsoft.VisualStudioCode.installer.yaml",
+          "title": "winget manifest 1.148.0: arm64 user and system installers",
+          "type": "release",
+          "checked": "2026-12-01"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11272,6 +11456,40 @@
       ],
       "addedAt": "2026-11-10",
       "verifiedAt": "2026-11-21",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "webex",
+      "name": "Webex",
+      "vendor": "Cisco",
+      "category": "communication",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "46.11.0.36194",
+      "homepage": "https://www.webex.com",
+      "summary": {
+        "en": "Meeting and calling client. The winget manifest lists a win-arm-64 Webex.msi.",
+        "zh-TW": "視訊會議與通話用戶端。winget 清單列有 win-arm-64 的 Webex.msi。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cisco/Webex/46.11.0.36194/Cisco.Webex.installer.yaml",
+          "title": "winget manifest 46.11.0.36194: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-01"
+        }
+      ],
+      "addedAt": "2026-12-01",
+      "verifiedAt": "2026-12-01",
       "reportCount": 0,
       "hasConflict": false
     },
