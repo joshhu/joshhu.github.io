@@ -1,7 +1,75 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "apps": [
+    {
+      "id": "115-browser",
+      "name": "115 Browser (115浏览器)",
+      "vendor": "115.com",
+      "category": "browser",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "35.8.0.1+",
+      "homepage": "https://pc.115.com/browser.html",
+      "summary": {
+        "en": "Chinese browser tied to the 115 cloud service; Linaro records it as running through emulation.",
+        "zh-TW": "結合 115 雲端服務的中國瀏覽器；Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (validated on Qualcomm hardware, last updated 2026-03-02); RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（於 Qualcomm 硬體驗證，最後更新 2026-03-02），未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: 115浏览器 (115 Browser), emulation, from 35.8.0.1",
+          "type": "aggregator",
+          "checked": "2026-12-02"
+        }
+      ],
+      "addedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "123-cloud-disk",
+      "name": "123 Cloud Disk (123云盘)",
+      "vendor": "123pan",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.3.2.0+",
+      "homepage": "https://www.123pan.com/Downloadclient",
+      "summary": {
+        "en": "Chinese cloud storage client; Linaro records it as running through emulation.",
+        "zh-TW": "中國雲端硬碟用戶端；Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (validated on Qualcomm hardware, last updated 2026-03-02); RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（於 Qualcomm 硬體驗證，最後更新 2026-03-02），未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: 123云盘 (123 Cloud Disk), emulation, from 2.3.2.0",
+          "type": "aggregator",
+          "checked": "2026-12-02"
+        }
+      ],
+      "addedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
     {
       "id": "2345-browser",
       "name": "2345 Browser",
@@ -75,6 +143,40 @@
       ],
       "addedAt": "2026-11-26",
       "verifiedAt": "2026-11-26",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "2345-pic-viewer",
+      "name": "2345 Pic Viewer (2345看图王)",
+      "vendor": "2345 Network Technology",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "11.5+",
+      "homepage": "https://pic.2345.cc/",
+      "summary": {
+        "en": "Chinese image viewer; Linaro records a native Arm64 build.",
+        "zh-TW": "中國圖片檢視器；Linaro 記錄有原生 Arm64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (validated on Qualcomm hardware, last updated 2026-03-02); RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（於 Qualcomm 硬體驗證，最後更新 2026-03-02），未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: 2345看图王 (2345 Pic Viewer), native, from 11.5",
+          "type": "aggregator",
+          "checked": "2026-12-02"
+        }
+      ],
+      "addedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -555,10 +657,16 @@
           "title": "Affinity downloads",
           "type": "vendor",
           "checked": "2026-11-15"
+        },
+        {
+          "url": "https://learn.microsoft.com/surface/surface-arm-faq",
+          "title": "Surface Arm FAQ",
+          "type": "vendor",
+          "checked": "2026-12-02"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1924,7 +2032,7 @@
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-14",
+      "verifiedAt": "2026-12-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2012,11 +2120,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/Oven-sh/Bun/1.4.4/Oven-sh.Bun.installer.yaml",
           "title": "winget manifest 1.4.4: bun-windows-aarch64.zip",
           "type": "release",
-          "checked": "2026-11-16"
+          "checked": "2026-12-02"
         }
       ],
       "addedAt": "2026-11-07",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2291,11 +2399,11 @@
           "url": "https://code.claude.com/docs/en/setup",
           "title": "Claude Code setup",
           "type": "vendor",
-          "checked": "2026-11-16"
+          "checked": "2026-12-02"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2510,11 +2618,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/Iterate/CyberduckCLI/9.6.0.46406/Iterate.CyberduckCLI.installer.yaml",
           "title": "winget manifest 9.6.0.46406: duck-9.6.0.46406-arm64.msi",
           "type": "release",
-          "checked": "2026-11-16"
+          "checked": "2026-12-02"
         }
       ],
       "addedAt": "2026-11-16",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2956,11 +3064,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Alibaba/DingTalkWorkspaceCLI/1.0.68/Alibaba.DingTalkWorkspaceCLI.installer.yaml",
           "title": "winget manifest 1.0.68: dws-windows-arm64.zip",
           "type": "release",
-          "checked": "2026-11-16"
+          "checked": "2026-12-02"
         }
       ],
       "addedAt": "2026-11-16",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3053,11 +3161,11 @@
           "url": "https://docs.docker.com/desktop/setup/install/windows-install/",
           "title": "Install Docker Desktop on Windows",
           "type": "vendor",
-          "checked": "2026-11-16"
+          "checked": "2026-12-02"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3875,11 +3983,11 @@
           "url": "https://www.figma.com/downloads/",
           "title": "Figma downloads",
           "type": "vendor",
-          "checked": "2026-11-16"
+          "checked": "2026-12-02"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6714,11 +6822,11 @@
           "url": "https://www.mozilla.org/en-US/firefox/all/desktop-release/",
           "title": "Firefox downloads",
           "type": "vendor",
-          "checked": "2026-11-16"
+          "checked": "2026-12-02"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6835,6 +6943,40 @@
       ],
       "addedAt": "2026-11-24",
       "verifiedAt": "2026-11-24",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "msys2",
+      "name": "MSYS2",
+      "vendor": "MSYS2 contributors",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "20260927",
+      "homepage": "https://www.msys2.org",
+      "summary": {
+        "en": "Unix-like build environment and package manager for Windows. The release ships msys2-arm64-20260927.exe.",
+        "zh-TW": "Windows 上的類 Unix 建置環境與套件管理員。官方釋出提供 msys2-arm64-20260927.exe。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/MSYS2/MSYS2/20260927/MSYS2.MSYS2.installer.yaml",
+          "title": "winget manifest 20260927: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-02"
+        }
+      ],
+      "addedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7433,6 +7575,40 @@
       ],
       "addedAt": "2026-11-13",
       "verifiedAt": "2026-11-27",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "oh-my-posh",
+      "name": "Oh My Posh",
+      "vendor": "Jan De Dobbeleer",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "33.4.1",
+      "homepage": "https://ohmyposh.dev",
+      "summary": {
+        "en": "Prompt theme engine for any shell. The release ships install-arm64.msix.",
+        "zh-TW": "適用任何 shell 的提示字元佈景引擎。官方釋出提供 install-arm64.msix。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JanDeDobbeleer/OhMyPosh/33.4.1/JanDeDobbeleer.OhMyPosh.installer.yaml",
+          "title": "winget manifest 33.4.1: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-02"
+        }
+      ],
+      "addedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8454,6 +8630,40 @@
       "hasConflict": false
     },
     {
+      "id": "proton-drive",
+      "name": "Proton Drive",
+      "vendor": "Proton",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "3.1.0",
+      "homepage": "https://proton.me/drive",
+      "summary": {
+        "en": "Encrypted cloud storage sync client. The installer manifest lists a separate arm64 download.",
+        "zh-TW": "加密雲端儲存同步用戶端。安裝程式清單列有獨立的 arm64 下載。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Proton/ProtonDrive/3.1.0/Proton.ProtonDrive.installer.yaml",
+          "title": "winget manifest 3.1.0: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-02"
+        }
+      ],
+      "addedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "proton-vpn",
       "name": "Proton VPN",
       "vendor": "Proton AG",
@@ -8945,6 +9155,40 @@
       "hasConflict": false
     },
     {
+      "id": "remote-desktop-manager",
+      "name": "Remote Desktop Manager",
+      "vendor": "Devolutions",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2026.3.13.0",
+      "homepage": "https://devolutions.net/remote-desktop-manager/",
+      "summary": {
+        "en": "Remote connection and credential manager. The release ships a win-arm64 MSI.",
+        "zh-TW": "遠端連線與認證管理工具。官方釋出提供 win-arm64 MSI。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Devolutions/RemoteDesktopManager/2026.3.13.0/Devolutions.RemoteDesktopManager.installer.yaml",
+          "title": "winget manifest 2026.3.13.0: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-02"
+        }
+      ],
+      "addedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "ripgrep",
       "name": "ripgrep",
       "vendor": "Andrew Gallant",
@@ -8982,6 +9226,40 @@
       ],
       "addedAt": "2026-11-25",
       "verifiedAt": "2026-11-25",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "rocket-chat",
+      "name": "Rocket.Chat",
+      "vendor": "Rocket.Chat",
+      "category": "communication",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "4.19.3",
+      "homepage": "https://rocket.chat",
+      "summary": {
+        "en": "Desktop client for the Rocket.Chat team messaging platform. The installer manifest lists arm64 builds.",
+        "zh-TW": "Rocket.Chat 團隊通訊平台的桌面用戶端。安裝程式清單列有 arm64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RocketChat/RocketChat/4.19.3/RocketChat.RocketChat.installer.yaml",
+          "title": "winget manifest 4.19.3: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-02"
+        }
+      ],
+      "addedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9096,6 +9374,74 @@
       ],
       "addedAt": "2026-11-29",
       "verifiedAt": "2026-11-29",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "rufus",
+      "name": "Rufus",
+      "vendor": "Pete Batard",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "4.16",
+      "homepage": "https://rufus.ie",
+      "summary": {
+        "en": "Bootable USB drive creator. The release ships rufus-4.16_arm64.exe.",
+        "zh-TW": "開機 USB 隨身碟製作工具。官方釋出提供 rufus-4.16_arm64.exe。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rufus/Rufus/4.16/Rufus.Rufus.installer.yaml",
+          "title": "winget manifest 4.16: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-02"
+        }
+      ],
+      "addedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "rust",
+      "name": "Rust (MSVC toolchain)",
+      "vendor": "The Rust Project",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.100.1",
+      "homepage": "https://www.rust-lang.org",
+      "summary": {
+        "en": "Rust compiler toolchain. The release ships rust-1.100.1-aarch64-pc-windows-msvc.msi.",
+        "zh-TW": "Rust 編譯器工具鏈。官方釋出提供 rust-1.100.1-aarch64-pc-windows-msvc.msi。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rustlang/Rust/MSVC/1.100.1/Rustlang.Rust.MSVC.installer.yaml",
+          "title": "winget manifest 1.100.1: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-02"
+        }
+      ],
+      "addedAt": "2026-12-02",
+      "verifiedAt": "2026-12-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9788,11 +10134,11 @@
           "url": "https://learn.microsoft.com/surface/surface-arm-faq",
           "title": "Surface Arm FAQ",
           "type": "vendor",
-          "checked": "2026-11-13"
+          "checked": "2026-12-02"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-13",
+      "verifiedAt": "2026-12-02",
       "reportCount": 0,
       "hasConflict": false
     },
