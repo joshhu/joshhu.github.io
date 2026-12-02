@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "apps": [
     {
       "id": "115-browser",
@@ -671,6 +671,78 @@
       "hasConflict": false
     },
     {
+      "id": "age",
+      "name": "age",
+      "vendor": "Filippo Valsorda",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.4.0",
+      "homepage": "https://github.com/FiloSottile/age",
+      "summary": {
+        "en": "File encryption tool. The release ships age-v1.4.0-windows-arm64.zip.",
+        "zh-TW": "檔案加密工具。官方釋出提供 age-v1.4.0-windows-arm64.zip。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/FiloSottile/age/1.4.0/FiloSottile.age.installer.yaml",
+          "title": "winget manifest 1.4.0: arm64 zip",
+          "type": "release",
+          "checked": "2026-12-03"
+        }
+      ],
+      "addedAt": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "agisoft-metashape",
+      "name": "Agisoft Metashape Professional",
+      "vendor": "Agisoft",
+      "category": "creative",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.3.2",
+      "homepage": "https://www.agisoft.com",
+      "summary": {
+        "en": "Photogrammetry software. The winget manifest lists metashape-pro_2_3_2_arm64.msi.",
+        "zh-TW": "攝影測量軟體。winget 資訊清單列有 metashape-pro_2_3_2_arm64.msi。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "GPU processing under CUDA on Windows on Arm was not checked.",
+          "zh-TW": "未確認 Windows on Arm 上的 CUDA GPU 運算。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Agisoft/Metashape/Professional/2.3.2/Agisoft.Metashape.Professional.installer.yaml",
+          "title": "winget manifest 2.3.2: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-03"
+        }
+      ],
+      "addedAt": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "ahnlab-safe-transaction",
       "name": "AhnLab Safe Transaction",
       "vendor": "AhnLab",
@@ -1056,11 +1128,11 @@
           "url": "https://learn.microsoft.com/microsoft-365/education/guide/1-windows/windows-arm",
           "title": "Microsoft: Windows on Arm guide",
           "type": "vendor",
-          "checked": "2026-11-15"
+          "checked": "2026-12-03"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-03",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1437,6 +1509,44 @@
       ],
       "addedAt": "2026-11-18",
       "verifiedAt": "2026-11-18",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "azure-functions-core-tools",
+      "name": "Azure Functions Core Tools",
+      "vendor": "Microsoft",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "4.16.1",
+      "homepage": "https://github.com/Azure/azure-functions-core-tools",
+      "summary": {
+        "en": "CLI for local Azure Functions development. The release ships a win-arm64 portable zip.",
+        "zh-TW": "本機開發 Azure Functions 的命令列工具。官方釋出提供 win-arm64 免安裝 zip。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the portable zip has an Arm64 build; the MSI is x86/x64.",
+          "zh-TW": "僅免安裝 zip 有 Arm64 版本；MSI 為 x86/x64。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Azure/FunctionsCoreTools/4.16.1/Microsoft.Azure.FunctionsCoreTools.installer.yaml",
+          "title": "winget manifest 4.16.1: arm64 portable zip",
+          "type": "release",
+          "checked": "2026-12-03"
+        }
+      ],
+      "addedAt": "2026-12-03",
+      "verifiedAt": "2026-12-03",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2037,6 +2147,44 @@
       "hasConflict": false
     },
     {
+      "id": "boxplayer",
+      "name": "BoxPlayer",
+      "vendor": "gaozhangmin",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "6.0.0",
+      "homepage": "https://github.com/gaozhangmin/boxplayer",
+      "summary": {
+        "en": "Media player popular in China. The release ships boxplayer-6.0.0-win-arm64.exe.",
+        "zh-TW": "中國常用的媒體播放器。官方釋出提供 boxplayer-6.0.0-win-arm64.exe。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Unofficial community project; popularity not measured.",
+          "zh-TW": "社群專案；使用人數未經確認。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/gaozhangmin/BoxPlayer/6.0.0/gaozhangmin.BoxPlayer.installer.yaml",
+          "title": "winget manifest 6.0.0: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-03"
+        }
+      ],
+      "addedAt": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "brave",
       "name": "Brave",
       "vendor": "Brave Software",
@@ -2536,6 +2684,40 @@
       "hasConflict": false
     },
     {
+      "id": "cubepdf-utility",
+      "name": "CubePDF Utility",
+      "vendor": "CubeSoft",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "4.7.0",
+      "homepage": "https://www.cube-soft.jp",
+      "summary": {
+        "en": "PDF editing utility from Japan. The winget manifest lists cubepdf-utility-4.7.0-arm64.exe.",
+        "zh-TW": "日本 CubeSoft 的 PDF 編輯工具。winget 資訊清單列有 cubepdf-utility-4.7.0-arm64.exe。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CubeSoft/CubePDFUtility/4.7.0/CubeSoft.CubePDFUtility.installer.yaml",
+          "title": "winget manifest 4.7.0: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-03"
+        }
+      ],
+      "addedAt": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "cuda-toolkit",
       "name": "CUDA Toolkit",
       "vendor": "NVIDIA",
@@ -2560,11 +2742,11 @@
           "url": "https://forums.developer.nvidia.com/t/rtx-spark-getting-started-with-development/385976",
           "title": "NVIDIA: getting started with RTX Spark development",
           "type": "vendor",
-          "checked": "2026-11-15"
+          "checked": "2026-12-03"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-03",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3892,6 +4074,40 @@
       "hasConflict": false
     },
     {
+      "id": "fd",
+      "name": "fd",
+      "vendor": "sharkdp",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "10.5.2",
+      "homepage": "https://github.com/sharkdp/fd",
+      "summary": {
+        "en": "Fast file finder. The release ships fd-v10.5.2-aarch64-pc-windows-msvc.zip.",
+        "zh-TW": "快速檔案搜尋工具。官方釋出提供 fd-v10.5.2-aarch64-pc-windows-msvc.zip。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/sharkdp/fd/10.5.2/sharkdp.fd.installer.yaml",
+          "title": "winget manifest 10.5.2: aarch64 zip",
+          "type": "release",
+          "checked": "2026-12-03"
+        }
+      ],
+      "addedAt": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "feishu",
       "name": "Feishu (Lark)",
       "vendor": "ByteDance",
@@ -4080,11 +4296,11 @@
           "url": "https://www.xda-developers.com/tested-two-decades-of-windows-gaming-history-on-arm-rtx-spark-nvidia/",
           "title": "XDA: two decades of Windows games on RTX Spark",
           "type": "review",
-          "checked": "2026-11-14"
+          "checked": "2026-12-03"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-14",
+      "verifiedAt": "2026-12-03",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4193,11 +4409,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/GeminiAPICLI/0.4.6/Google.GeminiAPICLI.installer.yaml",
           "title": "winget manifest 0.4.6: gemini-api_Windows_arm64.zip",
           "type": "release",
-          "checked": "2026-11-16"
+          "checked": "2026-12-03"
         }
       ],
       "addedAt": "2026-11-16",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-03",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5171,6 +5387,40 @@
       "hasConflict": false
     },
     {
+      "id": "jetbrains-toolbox",
+      "name": "JetBrains Toolbox",
+      "vendor": "JetBrains",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "3.10.0.0",
+      "homepage": "https://www.jetbrains.com/toolbox-app/",
+      "summary": {
+        "en": "IDE manager. The winget manifest lists jetbrains-toolbox-3.10.0.90010-arm64.exe.",
+        "zh-TW": "IDE 管理工具。winget 資訊清單列有 jetbrains-toolbox-3.10.0.90010-arm64.exe。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/Toolbox/3.10.0.0/JetBrains.Toolbox.installer.yaml",
+          "title": "winget manifest 3.10.0.0: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-03"
+        }
+      ],
+      "addedAt": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "just-pdf-6",
       "name": "JUST PDF 6",
       "vendor": "JUSTSYSTEMS",
@@ -6049,11 +6299,11 @@
           "url": "https://www.xda-developers.com/tested-two-decades-of-windows-gaming-history-on-arm-rtx-spark-nvidia/",
           "title": "XDA: two decades of Windows games on RTX Spark",
           "type": "review",
-          "checked": "2026-11-14"
+          "checked": "2026-12-03"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-14",
+      "verifiedAt": "2026-12-03",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6283,11 +6533,11 @@
           "url": "https://learn.microsoft.com/surface/surface-pro-arm-app-management",
           "title": "Surface Pro on Arm app management",
           "type": "vendor",
-          "checked": "2026-11-15"
+          "checked": "2026-12-03"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-03",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6321,11 +6571,11 @@
           "url": "https://learn.microsoft.com/surface/surface-arm-faq",
           "title": "Surface Arm FAQ",
           "type": "vendor",
-          "checked": "2026-11-16"
+          "checked": "2026-12-03"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-03",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6547,11 +6797,11 @@
           "url": "https://learn.microsoft.com/surface/surface-arm-faq",
           "title": "Surface Arm FAQ",
           "type": "vendor",
-          "checked": "2026-11-16"
+          "checked": "2026-12-03"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-03",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6649,11 +6899,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/x/Xiaomi/MiMoCode/0.1.17/Xiaomi.MiMoCode.installer.yaml",
           "title": "winget manifest 0.1.17: mimocode-windows-arm64.zip",
           "type": "release",
-          "checked": "2026-11-16"
+          "checked": "2026-12-03"
         }
       ],
       "addedAt": "2026-11-16",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-03",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7243,11 +7493,17 @@
           "url": "https://nodejs.org/dist/latest/",
           "title": "Node.js latest downloads",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-03"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OpenJS/NodeJS/LTS/26.14.0/OpenJS.NodeJS.LTS.installer.yaml",
+          "title": "winget manifest 26.14.0: node-v26.14.0-arm64.msi",
+          "type": "release",
+          "checked": "2026-12-03"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-03",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8892,11 +9148,11 @@
           "url": "https://forums.developer.nvidia.com/t/rtx-spark-getting-started-with-development/385976",
           "title": "NVIDIA: getting started with RTX Spark development",
           "type": "vendor",
-          "checked": "2026-11-15"
+          "checked": "2026-12-03"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-03",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10345,11 +10601,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/w/WiresharkFoundation/Stratoshark/0.10.4/WiresharkFoundation.Stratoshark.installer.yaml",
           "title": "winget manifest 0.10.4: Stratoshark-0.10.4-arm64.exe",
           "type": "release",
-          "checked": "2026-11-16"
+          "checked": "2026-12-03"
         }
       ],
       "addedAt": "2026-11-16",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-03",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11318,11 +11574,11 @@
           "url": "https://www.xda-developers.com/tested-two-decades-of-windows-gaming-history-on-arm-rtx-spark-nvidia/",
           "title": "XDA: two decades of Windows games on RTX Spark",
           "type": "review",
-          "checked": "2026-11-14"
+          "checked": "2026-12-03"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-14",
+      "verifiedAt": "2026-12-03",
       "reportCount": 0,
       "hasConflict": false
     },
