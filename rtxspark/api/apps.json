@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "apps": [
     {
       "id": "115-browser",
@@ -961,6 +961,44 @@
       "hasConflict": false
     },
     {
+      "id": "amazon-kindle-for-pc",
+      "name": "Amazon Kindle for PC",
+      "vendor": "Amazon",
+      "category": "productivity",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "x64 2.3.5",
+      "homepage": "https://www.amazon.com/kindle-dbs/fd/kcp",
+      "summary": {
+        "en": "E-book reader. Linaro records it as running through emulation.",
+        "zh-TW": "電子書閱讀程式。Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the Linaro catalog (validated on Qualcomm hardware, last updated 2026-03-02); the vendor page was not read.",
+          "zh-TW": "結果依據 Linaro 目錄（於 Qualcomm 硬體驗證，最後更新 2026-03-02），未讀取原廠頁面。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Amazon Kindle for PC 2.3.5, emulation",
+          "type": "aggregator",
+          "checked": "2026-12-04"
+        }
+      ],
+      "addedAt": "2026-12-04",
+      "verifiedAt": "2026-12-04",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "android-studio",
       "name": "Android Studio",
       "vendor": "Google",
@@ -1103,6 +1141,40 @@
       ],
       "addedAt": "2026-11-20",
       "verifiedAt": "2026-11-20",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "apifox",
+      "name": "Apifox",
+      "vendor": "Apifox (广州睿狐科技)",
+      "category": "developer",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "x64 2.7.44",
+      "homepage": "https://www.apifox.cn",
+      "summary": {
+        "en": "Chinese API design, testing and documentation tool. Linaro records it as running through emulation.",
+        "zh-TW": "中國的 API 設計、測試與文件工具。Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Apifox 2.7.44, emulation",
+          "type": "aggregator",
+          "checked": "2026-12-04"
+        }
+      ],
+      "addedAt": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3285,6 +3357,44 @@
       "hasConflict": false
     },
     {
+      "id": "diskgenius",
+      "name": "DiskGenius",
+      "vendor": "Eassos (秦皇岛易之数)",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "x64 5.6.1.158",
+      "homepage": "https://www.diskgenius.cn",
+      "summary": {
+        "en": "Chinese disk partition and data recovery tool. Linaro records it as running through emulation.",
+        "zh-TW": "中國的磁碟分割與資料救援工具。Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Disk tools use low-level drivers; partition or recovery features on a physical disk were not tested here.",
+          "zh-TW": "磁碟工具會用到低階驅動程式；此處未測試實體磁碟的分割與救援功能。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: DiskGenius 5.6.1.158, emulation",
+          "type": "aggregator",
+          "checked": "2026-12-04"
+        }
+      ],
+      "addedAt": "2026-12-04",
+      "verifiedAt": "2026-12-04",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "docker-cli",
       "name": "Docker CLI",
       "vendor": "Docker",
@@ -4350,6 +4460,44 @@
       "hasConflict": false
     },
     {
+      "id": "freedom-scientific-fusion",
+      "name": "Fusion (Freedom Scientific)",
+      "vendor": "Freedom Scientific",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2026.2609.14.400",
+      "homepage": "https://www.freedomscientific.com",
+      "summary": {
+        "en": "Screen reader and magnifier bundle for low-vision users. The 2026 build has an Arm64 offline installer.",
+        "zh-TW": "為低視能使用者設計的讀屏與放大工具組。2026 版提供 Arm64 離線安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Assistive software relies on drivers and system hooks; test with your own hardware before relying on it.",
+          "zh-TW": "輔助技術軟體依賴驅動程式與系統掛鉤，請先以自己的裝置實測再依賴。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/FreedomScientific/Fusion/2026/2026.2609.14.400/FreedomScientific.Fusion.2026.installer.yaml",
+          "title": "winget manifest 2026.2609.14.400: Offline-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-04"
+        }
+      ],
+      "addedAt": "2026-12-04",
+      "verifiedAt": "2026-12-04",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "fzf",
       "name": "fzf",
       "vendor": "Junegunn Choi",
@@ -4612,11 +4760,11 @@
           "url": "https://github.com/git-for-windows/git/releases/tag/v2.56.0.windows.4",
           "title": "Git for Windows 2.56.0 release",
           "type": "release",
-          "checked": "2026-11-17"
+          "checked": "2026-12-04"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-17",
+      "verifiedAt": "2026-12-04",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4936,6 +5084,40 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-11-30",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "gopass",
+      "name": "Gopass",
+      "vendor": "Gopass contributors",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.17.5",
+      "homepage": "https://github.com/gopasspw/gopass",
+      "summary": {
+        "en": "Command line password manager. The release ships gopass-1.17.5-windows-arm64.zip.",
+        "zh-TW": "命令列密碼管理工具。官方釋出提供 gopass-1.17.5-windows-arm64.zip。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/gopass/gopass/1.17.5/gopass.gopass.installer.yaml",
+          "title": "winget manifest 1.17.5: windows-arm64.zip (the MSI is x64 only)",
+          "type": "release",
+          "checked": "2026-12-04"
+        }
+      ],
+      "addedAt": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5310,6 +5492,44 @@
       ],
       "addedAt": "2026-11-30",
       "verifiedAt": "2026-11-30",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "inkling-2-mini-rtx-spark",
+      "name": "Inkling 2 Mini NVFP4 (RTX Spark)",
+      "vendor": "edisonchan",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "version": "2026.12.03",
+      "homepage": "https://github.com/edisonchan/Inkling-2-Mini-NVFP4-RTX-Spark",
+      "summary": {
+        "en": "Community local LLM setup with a prebuilt native Windows 11 ARM64 engine, run by its author on an ASUS ProArt GR1X (RTX Spark).",
+        "zh-TW": "社群製作的本機 LLM 執行環境，提供預先建置的原生 Windows 11 ARM64 引擎，作者在 ASUS ProArt GR1X（RTX Spark）上執行。"
+      },
+      "caveats": [
+        {
+          "en": "Measurements are self-reported by the author and not controlled benchmarks; no independent verification.",
+          "zh-TW": "效能數據由作者自行回報，並非受控基準測試，未經獨立驗證。"
+        },
+        {
+          "en": "Only the README was read; the release assets were not listed.",
+          "zh-TW": "僅讀取 README，未列出發行檔案。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/edisonchan/Inkling-2-Mini-NVFP4-RTX-Spark/main/README.md",
+          "title": "README: prebuilt Windows ARM64 zip 2026.12.03, verified on ASUS ProArt GR1X",
+          "type": "community",
+          "checked": "2026-12-04"
+        }
+      ],
+      "addedAt": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5775,11 +5995,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/ByteDance/LarkCLI/1.0.100/ByteDance.LarkCLI.installer.yaml",
           "title": "winget manifest 1.0.100: lark-cli-1.0.100-windows-arm64.zip",
           "type": "release",
-          "checked": "2026-11-16"
+          "checked": "2026-12-04"
         }
       ],
       "addedAt": "2026-11-16",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-04",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6062,11 +6282,11 @@
           "url": "https://lmstudio.ai/docs/app/system-requirements",
           "title": "LM Studio system requirements",
           "type": "vendor",
-          "checked": "2026-11-16"
+          "checked": "2026-12-04"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-04",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6598,11 +6818,11 @@
           "url": "https://learn.microsoft.com/surface/surface-arm-faq",
           "title": "Surface Arm FAQ",
           "type": "vendor",
-          "checked": "2026-11-16"
+          "checked": "2026-12-04"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-04",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6626,11 +6846,11 @@
           "url": "https://learn.microsoft.com/surface/surface-arm-faq",
           "title": "Surface Arm FAQ",
           "type": "vendor",
-          "checked": "2026-11-16"
+          "checked": "2026-12-04"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-04",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6694,11 +6914,11 @@
           "url": "https://learn.microsoft.com/surface/surface-arm-faq",
           "title": "Surface Arm FAQ",
           "type": "vendor",
-          "checked": "2026-11-16"
+          "checked": "2026-12-04"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-04",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6831,11 +7051,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VCRedist/2015+/arm64/14.52.37029.0/Microsoft.VCRedist.2015+.arm64.installer.yaml",
           "title": "winget manifest 14.52.37029.0: VC_redist.arm64.exe",
           "type": "release",
-          "checked": "2026-11-16"
+          "checked": "2026-12-04"
         }
       ],
       "addedAt": "2026-11-16",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-04",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6865,11 +7085,11 @@
           "url": "https://learn.microsoft.com/surface/surface-arm-faq",
           "title": "Surface Arm FAQ",
           "type": "vendor",
-          "checked": "2026-11-16"
+          "checked": "2026-12-04"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-04",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8549,11 +8769,11 @@
           "url": "https://github.com/EasyIME/PIME/releases",
           "title": "PIME releases: v2.0.0-beta4 \"Windows 11 ARM64 原生支援\"",
           "type": "release",
-          "checked": "2026-11-15"
+          "checked": "2026-12-04"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-04",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9153,6 +9373,40 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "qodana-cli",
+      "name": "Qodana CLI",
+      "vendor": "JetBrains",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2026.3.2",
+      "homepage": "https://github.com/JetBrains/qodana-cli",
+      "summary": {
+        "en": "JetBrains code-quality command line tool. The release ships qodana_windows_arm64.zip.",
+        "zh-TW": "JetBrains 程式碼品質檢查命令列工具。官方釋出提供 qodana_windows_arm64.zip。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/QodanaCLI/2026.3.2/JetBrains.QodanaCLI.installer.yaml",
+          "title": "winget manifest 2026.3.2: qodana_windows_arm64.zip",
+          "type": "release",
+          "checked": "2026-12-04"
+        }
+      ],
+      "addedAt": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11756,11 +12010,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VisualStudioCode/Insiders/1.146.0/Microsoft.VisualStudioCode.Insiders.installer.yaml",
           "title": "winget manifest 1.146.0: VSCodeSetup-arm64-1.146.0-insider.exe",
           "type": "release",
-          "checked": "2026-11-16"
+          "checked": "2026-12-04"
         }
       ],
       "addedAt": "2026-11-16",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-12-04",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12672,6 +12926,40 @@
       "hasConflict": false
     },
     {
+      "id": "xmake",
+      "name": "Xmake",
+      "vendor": "Xmake",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "3.1.3",
+      "homepage": "https://xmake.io",
+      "summary": {
+        "en": "Cross-platform C/C++ build tool. The release ships an arm64 installer and portable bundle.",
+        "zh-TW": "跨平台 C/C++ 建置工具。官方釋出提供 arm64 安裝程式與可攜版。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/x/Xmake-io/Xmake/3.1.3+20261202/Xmake-io.Xmake.installer.yaml",
+          "title": "winget manifest 3.1.3: xmake-v3.1.3.arm64.exe and arm64 bundle",
+          "type": "release",
+          "checked": "2026-12-04"
+        }
+      ],
+      "addedAt": "2026-12-04",
+      "verifiedAt": "2026-12-04",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "yayoi-accounting",
       "name": "Yayoi Accounting 弥生会計",
       "vendor": "Yayoi",
@@ -13397,11 +13685,11 @@
           "url": "https://github.com/chewing/windows-chewing-tsf/releases",
           "title": "windows-chewing-tsf releases: v26.11.724 \"Windows on Arm 支援\"",
           "type": "release",
-          "checked": "2026-11-15"
+          "checked": "2026-12-04"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-04",
       "reportCount": 0,
       "hasConflict": false
     },
