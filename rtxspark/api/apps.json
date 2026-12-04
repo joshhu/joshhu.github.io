@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "apps": [
     {
       "id": "115-browser",
@@ -386,11 +386,11 @@
           "url": "https://helpx.adobe.com/download-install/apps/system-requirements/apps-compatibility-copilot.html",
           "title": "Adobe: app compatibility on Copilot+ PCs",
           "type": "vendor",
-          "checked": "2026-10-31"
+          "checked": "2026-12-05"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-10-31",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -400,7 +400,7 @@
       "vendor": "Adobe",
       "category": "adobe",
       "status": "native",
-      "scope": "windows-on-arm",
+      "scope": "rtx-spark",
       "maturity": "stable",
       "confidence": "high",
       "version": "26.0+",
@@ -410,8 +410,12 @@
       ],
       "caveats": [
         {
-          "en": "x64 plug-ins do not load. MKV import and some hardware-accelerated exports are still missing.",
-          "zh-TW": "x64 外掛無法載入，MKV 匯入和部分硬體加速匯出仍未支援。"
+          "en": "Native on Snapdragon X from 26.0. Native support on NVIDIA RTX Spark arrived with 27.0.",
+          "zh-TW": "26.0 起原生支援 Snapdragon X，NVIDIA RTX Spark 的原生支援則從 27.0 開始。"
+        },
+        {
+          "en": "x64 plug-ins do not load, and hardware-accelerated export for some formats is still missing.",
+          "zh-TW": "x64 外掛無法載入，部分格式的硬體加速匯出仍未支援。"
         }
       ],
       "evidence": [
@@ -419,11 +423,11 @@
           "url": "https://helpx.adobe.com/x-productkb/multi/windows-arm-support.html",
           "title": "Adobe: Windows on Arm support",
           "type": "vendor",
-          "checked": "2026-10-31"
+          "checked": "2026-12-05"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-10-31",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -432,19 +436,18 @@
       "name": "Adobe Illustrator",
       "vendor": "Adobe",
       "category": "adobe",
-      "status": "prism",
+      "status": "native",
       "scope": "windows-on-arm",
-      "maturity": "beta",
+      "maturity": "stable",
       "confidence": "medium",
-      "version": "28.7 beta+",
       "homepage": "https://www.adobe.com/products/illustrator.html",
       "aliases": [
         "AI"
       ],
       "caveats": [
         {
-          "en": "Only the beta runs on Arm. A community expert says the beta has since gone native, but Adobe hasn't confirmed this.",
-          "zh-TW": "Arm 上只有 Beta 版可用。社群專家稱 Beta 已改為原生，但 Adobe 尚未證實。"
+          "en": "Adobe's Copilot+ PC page lists Illustrator as native but names no version, and does not mention RTX Spark.",
+          "zh-TW": "Adobe 的 Copilot+ PC 頁面將 Illustrator 列為原生，但未寫明版本，也未提及 RTX Spark。"
         }
       ],
       "evidence": [
@@ -452,11 +455,11 @@
           "url": "https://helpx.adobe.com/download-install/apps/system-requirements/apps-compatibility-copilot.html",
           "title": "Adobe: app compatibility on Copilot+ PCs",
           "type": "vendor",
-          "checked": "2026-10-31"
+          "checked": "2026-12-05"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-10-31",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -467,17 +470,17 @@
       "category": "adobe",
       "status": "native",
       "scope": "windows-on-arm",
-      "maturity": "beta",
-      "confidence": "medium",
-      "version": "22.0 beta+",
+      "maturity": "stable",
+      "confidence": "high",
+      "version": "22.0+",
       "homepage": "https://www.adobe.com/products/indesign.html",
       "aliases": [
         "ID"
       ],
       "caveats": [
         {
-          "en": "Beta only. Adobe's stated minimum requirements name Snapdragon only.",
-          "zh-TW": "僅限 Beta 版，Adobe 的最低需求只列 Snapdragon。"
+          "en": "Adobe's stated minimum requirements name Snapdragon X only, not RTX Spark.",
+          "zh-TW": "Adobe 的最低需求只列 Snapdragon X，未提及 RTX Spark。"
         }
       ],
       "evidence": [
@@ -485,11 +488,11 @@
           "url": "https://helpx.adobe.com/indesign/desktop/get-started/system-and-product-info/support-for-windows-arm.html",
           "title": "Adobe: InDesign support for Windows on Arm",
           "type": "vendor",
-          "checked": "2026-10-31"
+          "checked": "2026-12-05"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-10-31",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -517,11 +520,11 @@
           "url": "https://helpx.adobe.com/download-install/apps/system-requirements/apps-compatibility-copilot.html",
           "title": "Adobe: app compatibility on Copilot+ PCs",
           "type": "vendor",
-          "checked": "2026-10-31"
+          "checked": "2026-12-05"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-10-31",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -543,11 +546,11 @@
           "url": "https://helpx.adobe.com/lightroom-classic/desktop/introduction-to-lightroom-classic/system-requirements.html",
           "title": "Adobe: Lightroom Classic system requirements",
           "type": "vendor",
-          "checked": "2026-10-31"
+          "checked": "2026-12-05"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-10-31",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -604,12 +607,12 @@
       ],
       "caveats": [
         {
-          "en": "RTX Spark support is in the beta release.",
-          "zh-TW": "RTX Spark 支援在 Beta 版。"
+          "en": "Native on RTX Spark from 27.0 (Adobe), earlier builds were beta. x64 plug-ins do not load.",
+          "zh-TW": "Adobe 表示 27.0 起原生支援 RTX Spark（先前為 Beta），x64 外掛無法載入。"
         },
         {
-          "en": "x64 plug-ins do not load. MKV and several RAW video formats are still missing.",
-          "zh-TW": "x64 外掛無法載入，MKV 和多種 RAW 影片格式仍未支援。"
+          "en": "Apple ProRes RAW is not supported on RTX Spark, and a few features such as AVID EUCON control and Sony X-OCN import are missing.",
+          "zh-TW": "RTX Spark 不支援 Apple ProRes RAW，AVID EUCON 控制與 Sony X-OCN 匯入等功能也尚未提供。"
         }
       ],
       "evidence": [
@@ -623,7 +626,7 @@
           "url": "https://helpx.adobe.com/x-productkb/multi/windows-arm-support.html",
           "title": "Adobe: Windows on Arm support",
           "type": "vendor",
-          "checked": "2026-10-31"
+          "checked": "2026-12-05"
         },
         {
           "url": "https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs",
@@ -633,7 +636,7 @@
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-17",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1736,6 +1739,44 @@
       ],
       "addedAt": "2026-11-17",
       "verifiedAt": "2026-11-17",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "bandicam",
+      "name": "Bandicam",
+      "vendor": "Bandisoft",
+      "category": "creative",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "x64 7.0.1.2132",
+      "homepage": "https://www.bandicam.com/",
+      "summary": {
+        "en": "Korean screen recorder. Linaro records it as running through emulation, with Qualcomm and NVIDIA validation.",
+        "zh-TW": "南韓的螢幕錄影軟體。Linaro 記錄為透過模擬執行，並列有 Qualcomm 與 NVIDIA 驗證標記。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Screen capture and game recording rely on graphics hooks; behaviour on RTX Spark was not confirmed.",
+          "zh-TW": "螢幕與遊戲錄影依賴圖形掛鉤，在 RTX Spark 上的表現未經確認。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Bandicam 7.0.1.2132, emulation",
+          "type": "aggregator",
+          "checked": "2026-12-05"
+        }
+      ],
+      "addedAt": "2026-12-05",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5076,14 +5117,14 @@
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/Chrome/157.0.8103.79/Google.Chrome.installer.yaml",
-          "title": "winget manifest 157.0.8103.39: googlechromestandaloneenterprise_arm64.msi",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/Chrome/158.0.8127.108/Google.Chrome.installer.yaml",
+          "title": "winget manifest 158.0.8127.108: googlechromestandaloneenterprise_arm64.msi",
           "type": "release",
-          "checked": "2026-11-30"
+          "checked": "2026-12-05"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5598,11 +5639,11 @@
           "url": "https://www.jetbrains.com/help/idea/installation-guide.html",
           "title": "IntelliJ IDEA installation guide",
           "type": "vendor",
-          "checked": "2026-11-17"
+          "checked": "2026-12-05"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-17",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6549,11 +6590,11 @@
           "url": "https://www.mathworks.com/matlabcentral/answers/2182415-is-matlab-supported-on-windows-on-arm-devices",
           "title": "MathWorks: MATLAB on Windows on Arm",
           "type": "vendor",
-          "checked": "2026-11-17"
+          "checked": "2026-12-05"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-17",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6796,6 +6837,40 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "onedrive",
+      "name": "Microsoft OneDrive",
+      "vendor": "Microsoft",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "26.204.1019.0009",
+      "homepage": "https://www.microsoft.com/microsoft-365/onedrive/download",
+      "summary": {
+        "en": "Cloud storage sync client. The winget manifest 26.204.1019.0009 (2026-11-13) lists an arm64 installer from Microsoft's host.",
+        "zh-TW": "雲端儲存同步用戶端。winget 清單 26.204.1019.0009（2026-11-13）提供來自微軟下載站的 arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/OneDrive/26.204.1019.0009/Microsoft.OneDrive.installer.yaml",
+          "title": "winget manifest 26.204.1019.0009: arm64 installer listed",
+          "type": "release",
+          "checked": "2026-12-05"
+        }
+      ],
+      "addedAt": "2026-12-05",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7206,6 +7281,39 @@
       "hasConflict": false
     },
     {
+      "id": "mkvtoolnix-win-arm64",
+      "name": "MKVToolNix (unofficial Arm64 build)",
+      "vendor": "tordona",
+      "category": "creative",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "low",
+      "homepage": "https://github.com/tordona/mkvtoolnix-win-arm64",
+      "summary": {
+        "en": "Unofficial automated Windows on Arm builds of MKVToolNix. The README lists Snapdragon and RTX Spark N1X among the target devices, with GitHub build provenance attestations.",
+        "zh-TW": "非官方的 MKVToolNix Windows on Arm 自動建置版本。README 將 Snapdragon 與 RTX Spark N1X 列為目標裝置，並附 GitHub 建置來源證明。"
+      },
+      "caveats": [
+        {
+          "en": "Unofficial and unsigned. The README names RTX Spark as a target but gives no test result, so the scope stays Windows on Arm.",
+          "zh-TW": "非官方且未簽章。README 將 RTX Spark 列為目標裝置，但未提供測試結果，因此範圍維持 Windows on Arm。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/tordona/mkvtoolnix-win-arm64/main/README.md",
+          "title": "README: unofficial MKVToolNix builds for Windows on ARM",
+          "type": "community",
+          "checked": "2026-12-05"
+        }
+      ],
+      "addedAt": "2026-12-05",
+      "verifiedAt": "2026-12-05",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "mothx",
       "name": "MothX",
       "vendor": "OSCHINA",
@@ -7481,6 +7589,40 @@
       ],
       "addedAt": "2026-11-09",
       "verifiedAt": "2026-11-21",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "mumu-player",
+      "name": "MuMu Emulator",
+      "vendor": "NetEase",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.6.16.0",
+      "homepage": "https://mumu.163.com",
+      "summary": {
+        "en": "NetEase's Android emulator. Linaro records an Arm64-native build, 1.6.16.0, validated on Qualcomm.",
+        "zh-TW": "網易的 Android 模擬器。Linaro 記錄為原生 Arm64 版本 1.6.16.0，驗證平台為 Qualcomm。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: MuMu Emulator 1.6.16.0, native",
+          "type": "aggregator",
+          "checked": "2026-12-05"
+        }
+      ],
+      "addedAt": "2026-12-05",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8227,6 +8369,40 @@
       ],
       "addedAt": "2026-11-13",
       "verifiedAt": "2026-11-27",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "openai-codex-cli",
+      "name": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "category": "ai",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "0.173.0",
+      "homepage": "https://github.com/openai/codex",
+      "summary": {
+        "en": "Coding agent for the terminal. The winget manifest 0.173.0 (2026-12-02) lists codex-aarch64-pc-windows-msvc.exe for arm64.",
+        "zh-TW": "終端機上的程式開發代理工具。winget 清單 0.173.0（2026-12-02）的 arm64 項目提供 codex-aarch64-pc-windows-msvc.exe。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OpenAI/Codex/0.173.0/OpenAI.Codex.installer.yaml",
+          "title": "winget manifest 0.173.0: arm64 codex-aarch64-pc-windows-msvc.exe",
+          "type": "release",
+          "checked": "2026-12-05"
+        }
+      ],
+      "addedAt": "2026-12-05",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9335,11 +9511,11 @@
           "url": "https://www.python.org/downloads/windows/",
           "title": "Python downloads for Windows",
           "type": "vendor",
-          "checked": "2026-11-17"
+          "checked": "2026-12-05"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-17",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9522,6 +9698,40 @@
       "hasConflict": false
     },
     {
+      "id": "qq-browser",
+      "name": "QQ Browser",
+      "vendor": "Tencent",
+      "category": "browser",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "x64 13.6.6321.400",
+      "homepage": "https://browser.qq.com/",
+      "summary": {
+        "en": "Tencent's Chinese browser. Linaro records it as running through emulation, and lists an NVIDIA validation.",
+        "zh-TW": "騰訊的中國瀏覽器。Linaro 記錄為透過模擬執行，並列有 NVIDIA 驗證標記。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: QQ Browser 13.6.6321.400, emulation",
+          "type": "aggregator",
+          "checked": "2026-12-05"
+        }
+      ],
+      "addedAt": "2026-12-05",
+      "verifiedAt": "2026-12-05",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "qq-music",
       "name": "QQ Music (QQ音乐)",
       "vendor": "Tencent",
@@ -9589,6 +9799,39 @@
       ],
       "addedAt": "2026-11-03",
       "verifiedAt": "2026-11-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "tf-qwen4-35b-dflash2-rtx-spark",
+      "name": "Qwen4-35B NVFP4 + DFlash2 on RTX Spark (TensorFold)",
+      "vendor": "hhackbarth",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "homepage": "https://github.com/hhackbarth/TF-Qwen4-35B-NVFP4-DFlash2-RTX-Spark",
+      "summary": {
+        "en": "Community Windows port that serves Qwen4-35B-A3B with the native TensorFold CUDA engine on RTX Spark under Windows 11 on Arm. The author reports measurements from an MSI RTX Spark on 2026-12-04.",
+        "zh-TW": "社群製作的 Windows 移植版，在 Windows 11 on Arm 的 RTX Spark 上以原生 TensorFold CUDA 引擎提供 Qwen4-35B-A3B。作者回報於 2026-12-04 在 MSI RTX Spark 上的實測數據。"
+      },
+      "caveats": [
+        {
+          "en": "Measurements are self-reported by the author; no independent verification. Only the README was read.",
+          "zh-TW": "效能數據由作者自行回報，未經獨立驗證，且僅讀取 README。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/hhackbarth/TF-Qwen4-35B-NVFP4-DFlash2-RTX-Spark/main/README.md",
+          "title": "README: native Windows build measured on an MSI RTX Spark N1X, 2026-12-04",
+          "type": "community",
+          "checked": "2026-12-05"
+        }
+      ],
+      "addedAt": "2026-12-05",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10987,6 +11230,39 @@
       ],
       "addedAt": "2026-11-23",
       "verifiedAt": "2026-11-23",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "surface-ultra-local-ai",
+      "name": "Surface Ultra Local AI",
+      "vendor": "kingjones30",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "homepage": "https://github.com/kingjones30/surface-ultra-local-ai",
+      "summary": {
+        "en": "Community local-AI app and model recipes for the Surface Laptop Ultra (RTX Spark N1X). Its README offers nightly Windows on Arm64 installers and reports measurements from that machine.",
+        "zh-TW": "社群製作的本機 AI 應用程式與模型設定，針對 Surface Laptop Ultra（RTX Spark N1X）。README 提供 Windows on Arm64 夜間版安裝程式，並回報該機器上的實測數據。"
+      },
+      "caveats": [
+        {
+          "en": "Nightly installers are not code-signed, so SmartScreen warns on first run. Measurements are self-reported; only the README was read.",
+          "zh-TW": "夜間版安裝程式未簽章，首次執行時 SmartScreen 會警告。數據由作者自行回報，且僅讀取 README。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/kingjones30/surface-ultra-local-ai/main/README.md",
+          "title": "README: Windows on Arm64 nightly installers, measured on Windows 11 Pro ARM64 build 28000",
+          "type": "community",
+          "checked": "2026-12-05"
+        }
+      ],
+      "addedAt": "2026-12-05",
+      "verifiedAt": "2026-12-05",
       "reportCount": 0,
       "hasConflict": false
     },
