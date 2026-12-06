@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "apps": [
     {
       "id": "115-browser",
@@ -1318,11 +1318,11 @@
           "url": "https://www.nvidia.com/en-us/geforce/news/rtx-spark-dlss-reflex-ray-tracing-games/",
           "title": "NVIDIA: RTX Spark launch games and anti-cheat roadmap (Oct 13, 2026)",
           "type": "vendor",
-          "checked": "2026-11-18"
+          "checked": "2026-12-07"
         }
       ],
       "addedAt": "2026-11-03",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1590,11 +1590,11 @@
           "url": "https://github.com/Linaro/works-on-woa/blob/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog",
           "type": "aggregator",
-          "checked": "2026-11-15"
+          "checked": "2026-12-07"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1662,11 +1662,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Azure/AZCopy/10/10.34.2/Microsoft.Azure.AZCopy.10.installer.yaml",
           "title": "winget manifest 10.34.2: azcopy_windows_arm64_10.34.2.zip",
           "type": "release",
-          "checked": "2026-11-18"
+          "checked": "2026-12-07"
         }
       ],
       "addedAt": "2026-11-18",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2145,11 +2145,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Bicep/0.49.2/Microsoft.Bicep.installer.yaml",
           "title": "winget manifest 0.49.2: bicep-win-arm64.exe",
           "type": "release",
-          "checked": "2026-11-18"
+          "checked": "2026-12-07"
         }
       ],
       "addedAt": "2026-11-18",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2193,6 +2193,39 @@
       ],
       "addedAt": "2026-11-20",
       "verifiedAt": "2026-11-20",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "bilibili-live-studio",
+      "name": "Bilibili Live Studio",
+      "vendor": "Bilibili",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "homepage": "https://live.bilibili.com/",
+      "summary": {
+        "en": "Bilibili's live-streaming tool. Linaro records a native Arm64 build.",
+        "zh-TW": "Bilibili 的直播工具。Linaro 記錄為原生 Arm64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Bilibili Live Studio, native",
+          "type": "aggregator",
+          "checked": "2026-12-07"
+        }
+      ],
+      "addedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3117,11 +3150,11 @@
           "url": "https://www.windowscentral.com/hardware/nvidia/rtx-spark-review-benchmarks-2026",
           "title": "Windows Central: RTX Spark review",
           "type": "review",
-          "checked": "2026-11-14"
+          "checked": "2026-12-07"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-14",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3151,11 +3184,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/DartSDK/3.13.6/Google.DartSDK.installer.yaml",
           "title": "winget manifest 3.13.6: dartsdk-windows-arm64-release.zip",
           "type": "release",
-          "checked": "2026-11-18"
+          "checked": "2026-12-07"
         }
       ],
       "addedAt": "2026-11-18",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3544,11 +3577,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Docker/DockerCLI/29.10.0/Docker.DockerCLI.installer.yaml",
           "title": "winget manifest 29.10.0: arm64 docker-29.10.0.zip (aarch64)",
           "type": "release",
-          "checked": "2026-11-18"
+          "checked": "2026-12-07"
         }
       ],
       "addedAt": "2026-11-18",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3582,6 +3615,40 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "doctl",
+      "name": "doctl",
+      "vendor": "DigitalOcean",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.14.0",
+      "homepage": "https://github.com/digitalocean/doctl",
+      "summary": {
+        "en": "Official DigitalOcean command line tool; version 2.14.0 publishes a Windows arm64 zip.",
+        "zh-TW": "DigitalOcean 官方命令列工具；2.14.0 版提供 Windows arm64 壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source is the winget manifest, which lists an Arm64 installer; not tested on RTX Spark.",
+          "zh-TW": "來源為 winget 資訊清單，其中列有 Arm64 安裝程式；未在 RTX Spark 上測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/DigitalOcean/Doctl/2.14.0",
+          "title": "winget DigitalOcean.Doctl 2.14.0: doctl-2.14.0-windows-arm64.zip",
+          "type": "aggregator",
+          "checked": "2026-12-07"
+        }
+      ],
+      "addedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4539,6 +4606,40 @@
       "hasConflict": false
     },
     {
+      "id": "foundry-local-cli",
+      "name": "Foundry Local CLI",
+      "vendor": "Microsoft Corporation",
+      "category": "ai",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "preview",
+      "confidence": "medium",
+      "version": "0.14.0",
+      "homepage": "https://github.com/microsoft/Foundry-Local",
+      "summary": {
+        "en": "Command line tool that runs small language models locally; the cli-preview 0.14.0 release includes a Windows arm64 MSIX.",
+        "zh-TW": "在本機執行小型語言模型的命令列工具；cli-preview 0.14.0 版附有 Windows arm64 MSIX。"
+      },
+      "caveats": [
+        {
+          "en": "Source is the winget manifest, which lists an Arm64 installer; not tested on RTX Spark.",
+          "zh-TW": "來源為 winget 資訊清單，其中列有 Arm64 安裝程式；未在 RTX Spark 上測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/FoundryLocal/0.14.0.0",
+          "title": "winget Microsoft.FoundryLocal 0.14.0.0: foundry-0.14.0-win-arm64.msix (cli-preview)",
+          "type": "aggregator",
+          "checked": "2026-12-07"
+        }
+      ],
+      "addedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "fudemame-28",
       "name": "Fudemame 28",
       "vendor": "Sourcenext",
@@ -4866,6 +4967,40 @@
       "hasConflict": false
     },
     {
+      "id": "git-credential-manager",
+      "name": "Git Credential Manager",
+      "vendor": "GitHub",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "3.0.2",
+      "homepage": "https://github.com/git-ecosystem/git-credential-manager",
+      "summary": {
+        "en": "Credential helper for Git that signs in to GitHub, Azure DevOps and other hosts; version 3.0.2 ships Arm64 installers.",
+        "zh-TW": "Git 的認證輔助工具，可登入 GitHub、Azure DevOps 等服務；3.0.2 版提供 Arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source is the winget manifest, which lists an Arm64 installer; not tested on RTX Spark.",
+          "zh-TW": "來源為 winget 資訊清單，其中列有 Arm64 安裝程式；未在 RTX Spark 上測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Git/GCM/3.0.2",
+          "title": "winget Git.GCM 3.0.2: arm64 installers (inno and zip)",
+          "type": "aggregator",
+          "checked": "2026-12-07"
+        }
+      ],
+      "addedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "git-for-windows",
       "name": "Git for Windows",
       "vendor": "Git for Windows",
@@ -5029,6 +5164,40 @@
       "scope": "windows-on-arm",
       "addedAt": "2026-11-06",
       "verifiedAt": "2026-11-29",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "gitlab-runner",
+      "name": "GitLab Runner",
+      "vendor": "GitLab Inc.",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "19.6.0",
+      "homepage": "https://gitlab.com/gitlab-org/gitlab-runner",
+      "summary": {
+        "en": "Agent that runs GitLab CI/CD jobs; version 19.6.0 publishes a Windows arm64 binary.",
+        "zh-TW": "執行 GitLab CI/CD 工作的代理程式；19.6.0 版提供 Windows arm64 執行檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source is the winget manifest, which lists an Arm64 installer; not tested on RTX Spark.",
+          "zh-TW": "來源為 winget 資訊清單，其中列有 Arm64 安裝程式；未在 RTX Spark 上測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Gitlab/Runner/19.6.0",
+          "title": "winget Gitlab.Runner 19.6.0: gitlab-runner-windows-arm64.exe",
+          "type": "aggregator",
+          "checked": "2026-12-07"
+        }
+      ],
+      "addedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5582,6 +5751,40 @@
       ],
       "addedAt": "2026-11-29",
       "verifiedAt": "2026-11-29",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "ichitaro",
+      "name": "Ichitaro",
+      "vendor": "JustSystems",
+      "category": "productivity",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "x64 0.3.3511",
+      "homepage": "https://www.justsystems.com/jp/download/trial/ichitaro/",
+      "summary": {
+        "en": "Japanese word processor from JustSystems. Linaro records it as running through emulation.",
+        "zh-TW": "JustSystems 的日文文書處理軟體。Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Ichitaro 0.3.3511, emulation",
+          "type": "aggregator",
+          "checked": "2026-12-07"
+        }
+      ],
+      "addedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6712,6 +6915,39 @@
       ],
       "addedAt": "2026-12-01",
       "verifiedAt": "2026-12-01",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "meari",
+      "name": "Meari",
+      "vendor": "ajh1004ajh00",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "homepage": "https://github.com/ajh1004ajh00/meari",
+      "summary": {
+        "en": "Community lecture and meeting recorder with on-device transcription; the README says every binary is ARM64 with no WSL or x64 emulation, on an RTX Spark laptop.",
+        "zh-TW": "社群的課堂與會議錄音工具，在裝置上轉錄；README 表示所有執行檔皆為 ARM64，不使用 WSL 或 x64 模擬，於 RTX Spark 筆電執行。"
+      },
+      "caveats": [
+        {
+          "en": "Build from source, no release. The repository description mentions vLLM/WSL2, which conflicts with the README's no-WSL claim. Tested only on the author's machine.",
+          "zh-TW": "需從原始碼建置，沒有發行版。儲存庫說明提到 vLLM/WSL2，與 README 宣稱不使用 WSL 互相矛盾。僅在作者的機器上測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/ajh1004ajh00/meari",
+          "title": "README: Windows ARM64-native lecture and meeting recorder with on-device transcription, author's RTX Spark laptop",
+          "type": "community",
+          "checked": "2026-12-07"
+        }
+      ],
+      "addedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9992,6 +10228,39 @@
       "hasConflict": false
     },
     {
+      "id": "qwen-asr-med-courses",
+      "name": "Qwen-ASR for medical courses",
+      "vendor": "eavictor",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "homepage": "https://github.com/eavictor/Qwen-ASR-for-med-courses",
+      "summary": {
+        "en": "Community tool that turns course videos into Traditional Chinese .srt subtitles with Qwen3-ASR, run on native ARM64 Python with CUDA on an RTX Spark laptop.",
+        "zh-TW": "社群工具，以 Qwen3-ASR 將課程影片轉成繁體中文 .srt 字幕，在 RTX Spark 筆電上用原生 ARM64 Python 與 CUDA 執行。"
+      },
+      "caveats": [
+        {
+          "en": "Runs from source with native ARM64 Python and needs workarounds for packages without Windows ARM64 wheels; tested only on an ASUS ProArt P16; no release.",
+          "zh-TW": "需從原始碼執行，部分套件沒有 Windows ARM64 版本，要自行處理；僅在 ASUS ProArt P16 測試，沒有發行版。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/eavictor/Qwen-ASR-for-med-courses",
+          "title": "README: batch subtitle tool using native ARM64 Python on ASUS ProArt P16 RTX Spark",
+          "type": "community",
+          "checked": "2026-12-07"
+        }
+      ],
+      "addedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "tf-qwen4-35b-dflash2-rtx-spark",
       "name": "Qwen4-35B NVFP4 + DFlash2 on RTX Spark (TensorFold)",
       "vendor": "hhackbarth",
@@ -10093,6 +10362,40 @@
       "scope": "windows-on-arm",
       "addedAt": "2026-11-05",
       "verifiedAt": "2026-11-27",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "remote-desktop-client",
+      "name": "Remote Desktop (Windows client)",
+      "vendor": "Microsoft Corporation",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.2.7430.0",
+      "homepage": "https://learn.microsoft.com/azure/virtual-desktop/users/connect-windows",
+      "summary": {
+        "en": "Microsoft's Windows client for Azure Virtual Desktop and Remote Desktop; 1.2.7430 ships an ARM64 MSI.",
+        "zh-TW": "Microsoft 的 Windows 版遠端桌面用戶端（Azure Virtual Desktop）；1.2.7430 版提供 ARM64 MSI。"
+      },
+      "caveats": [
+        {
+          "en": "Source is the winget manifest, which lists an Arm64 installer; not tested on RTX Spark.",
+          "zh-TW": "來源為 winget 資訊清單，其中列有 Arm64 安裝程式；未在 RTX Spark 上測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/RemoteDesktopClient/1.2.7430.0",
+          "title": "winget Microsoft.RemoteDesktopClient 1.2.7430.0: RemoteDesktop_1.2.7430.0_ARM64.msi",
+          "type": "aggregator",
+          "checked": "2026-12-07"
+        }
+      ],
+      "addedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11795,6 +12098,40 @@
       "hasConflict": false
     },
     {
+      "id": "tencent-codebuddy",
+      "name": "Tencent CodeBuddy",
+      "vendor": "Tencent",
+      "category": "developer",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "x64 4.6.1",
+      "homepage": "https://www.codebuddy.cn/ide/",
+      "summary": {
+        "en": "Tencent's AI coding IDE. Linaro records it as running through emulation.",
+        "zh-TW": "騰訊的 AI 程式開發 IDE。Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Tencent CodeBuddy 4.6.1, emulation",
+          "type": "aggregator",
+          "checked": "2026-12-07"
+        }
+      ],
+      "addedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "tencent-docs",
       "name": "Tencent Docs (腾讯文档)",
       "vendor": "Tencent",
@@ -11902,6 +12239,40 @@
       "scope": "windows-on-arm",
       "addedAt": "2026-11-28",
       "verifiedAt": "2026-11-28",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "tensorfold-win-arm64",
+      "name": "TensorFold for Windows ARM64",
+      "vendor": "TheJeff",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "version": "engine 1.2.7",
+      "homepage": "https://github.com/TheJeff/tensorfold-win-arm64",
+      "summary": {
+        "en": "Community port of the TensorFold inference engine to native Windows ARM64 (no WSL or Docker), with a Win32 control GUI, measured on an RTX Spark N1X laptop.",
+        "zh-TW": "社群將 TensorFold 推論引擎移植為原生 Windows ARM64（不需 WSL 或 Docker），附 Win32 控制介面，並在 RTX Spark N1X 筆電上實測。"
+      },
+      "caveats": [
+        {
+          "en": "Source-build project, not an installer. Only sm_121 is validated, on one machine; FFmpeg video is not built yet.",
+          "zh-TW": "需自行從原始碼建置，沒有安裝程式。只在一台機器上驗證 sm_121；尚未支援 FFmpeg 影片。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/TheJeff/tensorfold-win-arm64",
+          "title": "README: native Windows ARM64 TensorFold engine 1.2.7 and Win32 GUI, validated on one RTX Spark N1X laptop (sm_121)",
+          "type": "community",
+          "checked": "2026-12-07"
+        }
+      ],
+      "addedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12579,6 +12950,39 @@
       "hasConflict": false
     },
     {
+      "id": "vllm-rtx-spark-custom",
+      "name": "vLLM for RTX Spark (custom build)",
+      "vendor": "edisonchan",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "homepage": "https://github.com/edisonchan/vllm-for-rtx-spark-custom",
+      "summary": {
+        "en": "Community build of vLLM for native Windows ARM64 on RTX Spark N1X (sm_121), with an installer and a desktop monitor.",
+        "zh-TW": "社群製作的 vLLM 版本，在 RTX Spark N1X（sm_121）上以原生 Windows ARM64 執行，附安裝程式與桌面監控工具。"
+      },
+      "caveats": [
+        {
+          "en": "Unofficial overlay on devjeonghwan's vLLM release. Benchmarks are the author's own, on an ASUS ProArt GR1X; no release tag.",
+          "zh-TW": "非官方，建立在 devjeonghwan 的 vLLM 發行版之上。效能數字為作者自測（ASUS ProArt GR1X），沒有發行標籤。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/edisonchan/vllm-for-rtx-spark-custom",
+          "title": "README: native Windows ARM64 vLLM for RTX Spark N1X, benchmarked on ASUS ProArt GR1X",
+          "type": "community",
+          "checked": "2026-12-07"
+        }
+      ],
+      "addedAt": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "vllm-devjeonghwan",
       "name": "vLLM for RTX Spark (devjeonghwan)",
       "vendor": "devjeonghwan",
@@ -12603,11 +13007,11 @@
           "url": "https://github.com/devjeonghwan/vllm-for-rtx-spark",
           "title": "devjeonghwan/vllm-for-rtx-spark",
           "type": "community",
-          "checked": "2026-11-15"
+          "checked": "2026-12-07"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-15",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13283,7 +13687,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
-      "version": "4.6.9",
+      "version": "5.0.0",
       "homepage": "https://www.wireshark.org",
       "summary": {
         "en": "Network protocol analyzer with an official Windows Arm64 installer.",
@@ -13298,13 +13702,13 @@
       "evidence": [
         {
           "url": "https://www.wireshark.org/download.html",
-          "title": "Wireshark download page (Wireshark-4.6.9-arm64.exe)",
+          "title": "Wireshark download page (stable 5.0.0, Wireshark-5.0.0-arm64.exe)",
           "type": "vendor",
-          "checked": "2026-11-17"
+          "checked": "2026-12-07"
         }
       ],
       "addedAt": "2026-11-03",
-      "verifiedAt": "2026-11-17",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13669,11 +14073,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/y/yt-dlp/yt-dlp/2026.10.26/yt-dlp.yt-dlp.installer.yaml",
           "title": "winget manifest 2026.10.26: yt-dlp_arm64.exe",
           "type": "release",
-          "checked": "2026-11-17"
+          "checked": "2026-12-07"
         }
       ],
       "addedAt": "2026-11-17",
-      "verifiedAt": "2026-11-17",
+      "verifiedAt": "2026-12-07",
       "reportCount": 0,
       "hasConflict": false
     },
