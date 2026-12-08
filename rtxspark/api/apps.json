@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "apps": [
     {
       "id": "115-browser",
@@ -147,6 +147,44 @@
       "hasConflict": false
     },
     {
+      "id": "2345-pdf-reader",
+      "name": "2345 PDF Reader",
+      "vendor": "2345 (Shanghai 2345 Network Technology)",
+      "category": "productivity",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 2.9.0.830",
+      "homepage": "https://pic.2345.cc/pdf/index.html",
+      "summary": {
+        "en": "PDF reader; the Linaro catalog lists the x64 build as working under emulation.",
+        "zh-TW": "PDF 閱讀器；Linaro 目錄列為 x64 版可在模擬下運作。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: 2345pdf2345pdfreader (emulation, 2.9.0.830, last updated 2026-03-02)",
+          "type": "aggregator",
+          "checked": "2026-12-09"
+        }
+      ],
+      "addedAt": "2026-12-09",
+      "verifiedAt": "2026-12-09",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "2345-pic-viewer",
       "name": "2345 Pic Viewer (2345看图王)",
       "vendor": "2345 Network Technology",
@@ -216,6 +254,82 @@
       "hasConflict": false
     },
     {
+      "id": "360-antivirus",
+      "name": "360 Antivirus",
+      "vendor": "360 Security Technology",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 7.0.0.106",
+      "homepage": "https://sd.360.cn/",
+      "summary": {
+        "en": "Chinese-market antivirus; the Linaro catalog lists the x64 build as working under emulation.",
+        "zh-TW": "中國市場防毒軟體；Linaro 目錄列為 x64 版可在模擬下運作。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: 360360antivirus (emulation, 7.0.0.106, last updated 2026-03-02)",
+          "type": "aggregator",
+          "checked": "2026-12-09"
+        }
+      ],
+      "addedAt": "2026-12-09",
+      "verifiedAt": "2026-12-09",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "360-safe-browser",
+      "name": "360 Safe Browser",
+      "vendor": "360 Security Technology",
+      "category": "browser",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 15.3.6440.64",
+      "homepage": "https://browser.360.cn/",
+      "summary": {
+        "en": "Chinese-market web browser; the Linaro catalog lists the x64 build as working under emulation.",
+        "zh-TW": "中國市場網頁瀏覽器；Linaro 目錄列為 x64 版可在模擬下運作。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: 360360safebrowser (emulation, 15.3.6440.64, last updated 2026-03-02)",
+          "type": "aggregator",
+          "checked": "2026-12-09"
+        }
+      ],
+      "addedAt": "2026-12-09",
+      "verifiedAt": "2026-12-09",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "360-security-guard",
       "name": "360 Security Guard (360安全卫士)",
       "vendor": "Qihoo 360",
@@ -277,11 +391,11 @@
           "url": "https://www.7-zip.org/download.html",
           "title": "7-Zip downloads",
           "type": "vendor",
-          "checked": "2026-11-20"
+          "checked": "2026-12-09"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-09",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1473,17 +1587,17 @@
           "url": "https://www.audacityteam.org/download/windows/",
           "title": "Audacity download page: ARM64 MSI and portable, version 4.0.2",
           "type": "vendor",
-          "checked": "2026-11-20"
+          "checked": "2026-12-09"
         },
         {
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Audacity/Audacity/4.0.2.263060742/Audacity.Audacity.installer.yaml",
           "title": "winget manifest: audacity-win-4.0.2-arm64.msi",
           "type": "release",
-          "checked": "2026-11-11"
+          "checked": "2026-12-09"
         }
       ],
       "addedAt": "2026-11-04",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-09",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2849,6 +2963,40 @@
       "hasConflict": false
     },
     {
+      "id": "clion",
+      "name": "CLion",
+      "vendor": "JetBrains",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2026.2.4",
+      "homepage": "https://www.jetbrains.com/clion/",
+      "summary": {
+        "en": "C and C++ IDE. The winget manifest lists an aarch64 installer (aarch64 .exe).",
+        "zh-TW": "C／C++ 整合開發環境。winget 資訊清單列有 aarch64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/CLion/2026.2.4/JetBrains.CLion.installer.yaml",
+          "title": "winget manifest 2026.2.4: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-09"
+        }
+      ],
+      "addedAt": "2026-12-09",
+      "verifiedAt": "2026-12-09",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "clouddrive2",
       "name": "CloudDrive2",
       "vendor": "Waytech",
@@ -3231,6 +3379,40 @@
       "hasConflict": false
     },
     {
+      "id": "datagrip",
+      "name": "DataGrip",
+      "vendor": "JetBrains",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2026.3.1",
+      "homepage": "https://www.jetbrains.com/datagrip/",
+      "summary": {
+        "en": "Database IDE. The winget manifest lists an aarch64 installer (aarch64 .exe).",
+        "zh-TW": "資料庫整合開發環境。winget 資訊清單列有 aarch64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/DataGrip/2026.3.1/JetBrains.DataGrip.installer.yaml",
+          "title": "winget manifest 2026.3.1: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-09"
+        }
+      ],
+      "addedAt": "2026-12-09",
+      "verifiedAt": "2026-12-09",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "davinci-resolve",
       "name": "DaVinci Resolve",
       "vendor": "Blackmagic Design",
@@ -3437,11 +3619,17 @@
           "url": "https://github.com/denoland/deno/releases/tag/v2.9.8",
           "title": "Deno v2.9.8 release (deno-aarch64-pc-windows-msvc.zip)",
           "type": "release",
-          "checked": "2026-11-19"
+          "checked": "2026-12-09"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DenoLand/Deno/2.9.8/DenoLand.Deno.installer.yaml",
+          "title": "winget manifest 2.9.8: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-09"
         }
       ],
       "addedAt": "2026-11-07",
-      "verifiedAt": "2026-11-19",
+      "verifiedAt": "2026-12-09",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3530,7 +3718,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "1.0.61",
+      "version": "1.0.63",
       "homepage": "https://discord.com",
       "caveats": [
         {
@@ -3543,11 +3731,11 @@
           "url": "https://discord.com/api/downloads/distributions/app/installers/latest?arch=arm64&channel=stable&platform=win",
           "title": "Discord Arm64 installer (starts a download)",
           "type": "vendor",
-          "checked": "2026-11-20"
+          "checked": "2026-12-09"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-09",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4786,11 +4974,11 @@
           "url": "https://github.com/junegunn/fzf/releases/tag/v0.75.0",
           "title": "fzf 0.75.0 release (fzf-0.75.0-windows_arm64.msi, .zip)",
           "type": "release",
-          "checked": "2026-11-19"
+          "checked": "2026-12-09"
         }
       ],
       "addedAt": "2026-11-07",
-      "verifiedAt": "2026-11-19",
+      "verifiedAt": "2026-12-09",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4996,11 +5184,11 @@
           "url": "https://www.gimp.org/downloads/",
           "title": "GIMP downloads (3.2.8, x86_64 and ARM64 installer)",
           "type": "vendor",
-          "checked": "2026-11-20"
+          "checked": "2026-12-09"
         }
       ],
       "addedAt": "2026-11-03",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-09",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5346,6 +5534,40 @@
       ],
       "addedAt": "2026-11-20",
       "verifiedAt": "2026-11-20",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "goland",
+      "name": "GoLand",
+      "vendor": "JetBrains",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2026.3.0.1",
+      "homepage": "https://www.jetbrains.com/go/",
+      "summary": {
+        "en": "Go IDE. The winget manifest lists an aarch64 installer (aarch64 .exe).",
+        "zh-TW": "Go 整合開發環境。winget 資訊清單列有 aarch64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/GoLand/2026.3.0.1/JetBrains.GoLand.installer.yaml",
+          "title": "winget manifest 2026.3.0.1: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-09"
+        }
+      ],
+      "addedAt": "2026-12-09",
+      "verifiedAt": "2026-12-09",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7972,11 +8194,11 @@
           "url": "https://github.com/mpv-player/mpv/releases/tag/v0.42.0",
           "title": "mpv v0.42.0 release: mpv-v0.42.0-aarch64-pc-windows-msvc.zip and aarch64-w64-mingw32 builds",
           "type": "release",
-          "checked": "2026-11-19"
+          "checked": "2026-12-09"
         }
       ],
       "addedAt": "2026-11-19",
-      "verifiedAt": "2026-11-19",
+      "verifiedAt": "2026-12-09",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9485,6 +9707,40 @@
       "hasConflict": false
     },
     {
+      "id": "phpstorm",
+      "name": "PhpStorm",
+      "vendor": "JetBrains",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2026.3.1",
+      "homepage": "https://www.jetbrains.com/phpstorm/",
+      "summary": {
+        "en": "PHP IDE. The winget manifest lists an aarch64 installer (aarch64 .exe).",
+        "zh-TW": "PHP 整合開發環境。winget 資訊清單列有 aarch64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/PhpStorm/2026.3.1/JetBrains.PhpStorm.installer.yaml",
+          "title": "winget manifest 2026.3.1: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-09"
+        }
+      ],
+      "addedAt": "2026-12-09",
+      "verifiedAt": "2026-12-09",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "pime",
       "name": "PIME 輸入法平台",
       "vendor": "EasyIME 社群",
@@ -9982,11 +10238,17 @@
           "url": "https://github.com/pulumi/pulumi/releases/tag/v3.274.1",
           "title": "Pulumi v3.274.1 release (pulumi-v3.274.1-windows-arm64.zip)",
           "type": "release",
-          "checked": "2026-11-19"
+          "checked": "2026-12-09"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Pulumi/Pulumi/3.274.1/Pulumi.Pulumi.installer.yaml",
+          "title": "winget manifest 3.274.1: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-09"
         }
       ],
       "addedAt": "2026-11-07",
-      "verifiedAt": "2026-11-19",
+      "verifiedAt": "2026-12-09",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10612,6 +10874,40 @@
       "hasConflict": false
     },
     {
+      "id": "rider",
+      "name": "Rider",
+      "vendor": "JetBrains",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2026.2.4.1",
+      "homepage": "https://www.jetbrains.com/rider/",
+      "summary": {
+        "en": ".NET and game-dev IDE. The winget manifest lists an aarch64 installer (aarch64 .exe).",
+        "zh-TW": ".NET 與遊戲開發整合開發環境。winget 資訊清單列有 aarch64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/Rider/2026.2.4.1/JetBrains.Rider.installer.yaml",
+          "title": "winget manifest 2026.2.4.1: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-09"
+        }
+      ],
+      "addedAt": "2026-12-09",
+      "verifiedAt": "2026-12-09",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "ripgrep",
       "name": "ripgrep",
       "vendor": "Andrew Gallant",
@@ -10759,6 +11055,40 @@
       ],
       "addedAt": "2026-11-15",
       "verifiedAt": "2026-12-01",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "rubymine",
+      "name": "RubyMine",
+      "vendor": "JetBrains",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2026.3.1",
+      "homepage": "https://www.jetbrains.com/ruby/",
+      "summary": {
+        "en": "Ruby and Rails IDE. The winget manifest lists an aarch64 installer (aarch64 .exe).",
+        "zh-TW": "Ruby 與 Rails 整合開發環境。winget 資訊清單列有 aarch64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/RubyMine/2026.3.1/JetBrains.RubyMine.installer.yaml",
+          "title": "winget manifest 2026.3.1: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-09"
+        }
+      ],
+      "addedAt": "2026-12-09",
+      "verifiedAt": "2026-12-09",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10943,6 +11273,40 @@
       ],
       "addedAt": "2026-11-26",
       "verifiedAt": "2026-11-26",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "rustrover",
+      "name": "RustRover",
+      "vendor": "JetBrains",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2026.3.1.1",
+      "homepage": "https://www.jetbrains.com/rust/",
+      "summary": {
+        "en": "Rust IDE. The winget manifest lists an aarch64 installer (aarch64 .exe).",
+        "zh-TW": "Rust 整合開發環境。winget 資訊清單列有 aarch64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/RustRover/2026.3.1.1/JetBrains.RustRover.installer.yaml",
+          "title": "winget manifest 2026.3.1.1: arm64 installer",
+          "type": "release",
+          "checked": "2026-12-09"
+        }
+      ],
+      "addedAt": "2026-12-09",
+      "verifiedAt": "2026-12-09",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11195,11 +11559,11 @@
           "url": "https://github.com/mltframework/shotcut/releases",
           "title": "Shotcut v26.11.15 release: shotcut-win_ARM-26.11.15.exe",
           "type": "release",
-          "checked": "2026-11-19"
+          "checked": "2026-12-09"
         }
       ],
       "addedAt": "2026-11-19",
-      "verifiedAt": "2026-11-19",
+      "verifiedAt": "2026-12-09",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11915,17 +12279,17 @@
           "url": "https://github.com/sumatrapdfreader/sumatrapdf/releases/tag/3.5rel",
           "title": "SumatraPDF 3.5 release notes: Arm 64-bit builds",
           "type": "release",
-          "checked": "2026-11-19"
+          "checked": "2026-12-09"
         },
         {
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: sumatrapdf (native, 3.5.2)",
           "type": "aggregator",
-          "checked": "2026-11-19"
+          "checked": "2026-12-09"
         }
       ],
       "addedAt": "2026-11-19",
-      "verifiedAt": "2026-11-19",
+      "verifiedAt": "2026-12-09",
       "reportCount": 0,
       "hasConflict": false
     },
