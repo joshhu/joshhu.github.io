@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "apps": [
     {
       "id": "115-browser",
@@ -396,6 +396,44 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-09",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "acer-sense",
+      "name": "AcerSense",
+      "vendor": "Acer",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "5.0.2068",
+      "homepage": "https://www.acer.com",
+      "aliases": [
+        "Acer Sense",
+        "宏碁"
+      ],
+      "summary": {
+        "en": "Acer's system-care app ships a separate Windows 11 ARM64 package.",
+        "zh-TW": "宏碁的系統維護軟體提供獨立的 Windows 11 ARM64 安裝包。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Acer/AcerSense/ARM64/5.0.2068/Acer.AcerSense.ARM64.installer.yaml",
+          "title": "winget manifest 5.0.2068: AcerSense_Acer_5.0.2068_W11ARM64 package (MSIX)",
+          "type": "release",
+          "checked": "2026-12-10"
+        }
+      ],
+      "addedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1224,7 +1262,7 @@
           "url": "https://developer.android.com/studio",
           "title": "Android Studio downloads: Windows 64-bit installers only, no Arm64 (2026.2.2)",
           "type": "vendor",
-          "checked": "2026-11-20"
+          "checked": "2026-12-10"
         },
         {
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
@@ -1234,7 +1272,7 @@
         }
       ],
       "addedAt": "2026-11-20",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-10",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3778,6 +3816,40 @@
       "hasConflict": false
     },
     {
+      "id": "docker-agent",
+      "name": "Docker Agent",
+      "vendor": "Docker",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.168.0",
+      "homepage": "https://github.com/docker/docker-agent",
+      "summary": {
+        "en": "Docker Agent publishes a windows-arm64 binary.",
+        "zh-TW": "Docker Agent 發佈 windows-arm64 執行檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Docker/Agent/v1.168.0/Docker.Agent.installer.yaml",
+          "title": "winget manifest v1.168.0: docker-agent-windows-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-10"
+        }
+      ],
+      "addedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "docker-cli",
       "name": "Docker CLI",
       "vendor": "Docker",
@@ -5334,7 +5406,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
-      "version": "1.0.107",
+      "version": "1.0.124",
       "homepage": "https://github.com/features/copilot/cli",
       "summary": {
         "en": "Terminal AI coding agent with Windows Arm64 zip and MSI packages.",
@@ -5348,14 +5420,14 @@
       ],
       "evidence": [
         {
-          "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.107",
-          "title": "GitHub Copilot CLI v1.0.107 release (copilot-win32-arm64.zip, copilot-arm64.msi)",
+          "url": "https://github.com/github/copilot-cli/releases/expanded_assets/v1.0.124",
+          "title": "Copilot CLI 1.0.124 release assets: copilot-win32-arm64.zip, copilot-arm64.msi",
           "type": "release",
-          "checked": "2026-11-19"
+          "checked": "2026-12-10"
         }
       ],
       "addedAt": "2026-11-07",
-      "verifiedAt": "2026-11-19",
+      "verifiedAt": "2026-12-10",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5737,11 +5809,11 @@
           "url": "https://handbrake.fr/downloads.php",
           "title": "HandBrake downloads",
           "type": "vendor",
-          "checked": "2026-11-20"
+          "checked": "2026-12-10"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-10",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6231,6 +6303,74 @@
       "hasConflict": false
     },
     {
+      "id": "jetbrains-dataspell",
+      "name": "JetBrains DataSpell",
+      "vendor": "JetBrains",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2026.1.3.2",
+      "homepage": "https://www.jetbrains.com/dataspell/",
+      "summary": {
+        "en": "DataSpell ships an aarch64 Windows installer.",
+        "zh-TW": "DataSpell 提供 aarch64 的 Windows 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/DataSpell/2026.1.3.2/JetBrains.DataSpell.installer.yaml",
+          "title": "winget manifest 2026.1.3.2: dataspell-2026.1.3.2-aarch64.exe",
+          "type": "release",
+          "checked": "2026-12-10"
+        }
+      ],
+      "addedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "jetbrains-gateway",
+      "name": "JetBrains Gateway",
+      "vendor": "JetBrains",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2026.3.1",
+      "homepage": "https://www.jetbrains.com/remote-development/gateway/",
+      "summary": {
+        "en": "JetBrains Gateway ships an aarch64 Windows installer.",
+        "zh-TW": "JetBrains Gateway 提供 aarch64 的 Windows 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JetBrains/Gateway/2026.3.1/JetBrains.Gateway.installer.yaml",
+          "title": "winget manifest 2026.3.1: JetBrainsGateway-2026.3.1-aarch64.exe",
+          "type": "release",
+          "checked": "2026-12-10"
+        }
+      ],
+      "addedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "jetbrains-ides",
       "name": "JetBrains IDEs",
       "vendor": "JetBrains",
@@ -6442,11 +6582,11 @@
           "url": "https://github.com/keepassxreboot/keepassxc/releases/expanded_assets/2.8.0",
           "title": "KeePassXC 2.8.0 release assets (KeePassXC-2.8.0-ARM64.msi)",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-10"
         }
       ],
       "addedAt": "2026-11-03",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-10",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6881,11 +7021,11 @@
           "url": "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XPFCC4CD725961?Market=US&Locale=en-US",
           "title": "Microsoft Store package manifest: LINE",
           "type": "release",
-          "checked": "2026-11-25"
+          "checked": "2026-12-10"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-10",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7356,6 +7496,40 @@
       "hasConflict": false
     },
     {
+      "id": "dotnet-desktop-runtime",
+      "name": "Microsoft .NET Desktop Runtime",
+      "vendor": "Microsoft",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "10.0.16",
+      "homepage": "https://dotnet.microsoft.com",
+      "summary": {
+        "en": "The .NET 10 Windows Desktop Runtime ships a win-arm64 installer.",
+        "zh-TW": ".NET 10 Windows Desktop Runtime 提供 win-arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/DotNet/DesktopRuntime/10/10.0.16/Microsoft.DotNet.DesktopRuntime.10.installer.yaml",
+          "title": "winget manifest 10.0.16: windowsdesktop-runtime-10.0.16-win-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-10"
+        }
+      ],
+      "addedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "dotnet-sdk",
       "name": "Microsoft .NET SDK",
       "vendor": "Microsoft",
@@ -7420,6 +7594,40 @@
       ],
       "addedAt": "2026-11-14",
       "verifiedAt": "2026-11-29",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "dotnet-aspnet-core-runtime",
+      "name": "Microsoft ASP.NET Core Runtime",
+      "vendor": "Microsoft",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "10.0.15",
+      "homepage": "https://dotnet.microsoft.com",
+      "summary": {
+        "en": "The ASP.NET Core 10 runtime ships a win-arm64 installer.",
+        "zh-TW": "ASP.NET Core 10 Runtime 提供 win-arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/DotNet/AspNetCore/10/10.0.15/Microsoft.DotNet.AspNetCore.10.installer.yaml",
+          "title": "winget manifest 10.0.15: aspnetcore-runtime-10.0.15-win-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-10"
+        }
+      ],
+      "addedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8686,11 +8894,11 @@
           "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/latest",
           "title": "Notepad++ 8.9.9 release assets (npp.8.9.9.Installer.arm64.exe)",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-10"
         }
       ],
       "addedAt": "2026-11-02",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-10",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8710,11 +8918,11 @@
           "url": "https://www.notion.com/desktop",
           "title": "Notion desktop downloads",
           "type": "vendor",
-          "checked": "2026-11-20"
+          "checked": "2026-12-10"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-10",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8778,11 +8986,11 @@
           "url": "https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-app/",
           "title": "NVIDIA Broadcast app",
           "type": "vendor",
-          "checked": "2026-11-20"
+          "checked": "2026-12-10"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-10",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9392,11 +9600,11 @@
           "url": "https://www.opera.com/download",
           "title": "Opera downloads",
           "type": "vendor",
-          "checked": "2026-11-20"
+          "checked": "2026-12-10"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-10",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10007,7 +10215,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
-      "version": "7.7.0",
+      "version": "7.7.1",
       "homepage": "https://github.com/PowerShell/PowerShell",
       "summary": {
         "en": "PowerShell 7 ships a native win-arm64 MSI and zip.",
@@ -10024,11 +10232,11 @@
           "url": "https://github.com/PowerShell/PowerShell/releases/latest",
           "title": "PowerShell 7.6.9 release (PowerShell-7.6.9-win-arm64.msi)",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-10"
         }
       ],
       "addedAt": "2026-11-02",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-10",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10494,32 +10702,31 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "1.1.97+",
+      "version": "1.1.103",
       "homepage": "https://qoder.com.cn",
+      "aliases": [
+        "Qoder"
+      ],
       "summary": {
-        "en": "China edition of Alibaba's terminal AI coding assistant; 1.1.97 ships a qoderclicn-windows-arm64 zip.",
-        "zh-TW": "阿里巴巴終端機 AI 編碼助手的中國版，1.1.97 版提供 qoderclicn-windows-arm64 壓縮檔。"
+        "en": "The China edition of Qoder CLI publishes a windows-arm64 build.",
+        "zh-TW": "Qoder CLI 中國版提供 windows-arm64 版本。"
       },
       "caveats": [
         {
           "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
           "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
-        },
-        {
-          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
-          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
         }
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Alibaba/QoderCLI/CN/1.1.97/Alibaba.QoderCLI.CN.installer.yaml",
-          "title": "winget manifest 1.1.97: qoderclicn-windows-arm64.zip",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Alibaba/QoderCLI/CN/1.1.103/Alibaba.QoderCLI.CN.installer.yaml",
+          "title": "winget manifest 1.1.103: qoderclicn-windows-arm64.zip",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-10"
         }
       ],
-      "addedAt": "2026-11-27",
-      "verifiedAt": "2026-11-27",
+      "addedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11698,11 +11905,11 @@
           "url": "https://slack.com/downloads/windows",
           "title": "Slack for Windows downloads",
           "type": "vendor",
-          "checked": "2026-11-20"
+          "checked": "2026-12-10"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-10",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13095,6 +13302,48 @@
       "hasConflict": false
     },
     {
+      "id": "tuba-tools",
+      "name": "Tuba Tools (图吧工具箱 WinUI 3)",
+      "vendor": "luolangaga (community)",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "medium",
+      "version": "1.9.1",
+      "homepage": "https://github.com/luolangaga/tubatools",
+      "aliases": [
+        "图吧工具箱",
+        "圖吧工具箱"
+      ],
+      "summary": {
+        "en": "A community WinUI 3 rebuild of the popular Chinese 图吧工具箱 hardware toolkit, with an arm64 installer.",
+        "zh-TW": "廣受中國使用者喜愛的「图吧工具箱」硬體工具箱之社群 WinUI 3 重製版，提供 arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Unofficial rebuild by a community author, not the original toolbox.",
+          "zh-TW": "為社群作者的非官方重製版，並非原版工具箱。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/luolangaga/tubatools/1.9.1/luolangaga.tubatools.installer.yaml",
+          "title": "winget manifest 1.9.1: TubaWinUi3_Setup_1.9.1_arm64.exe",
+          "type": "release",
+          "checked": "2026-12-10"
+        }
+      ],
+      "addedAt": "2026-12-10",
+      "verifiedAt": "2026-12-10",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "typora",
       "name": "Typora",
       "vendor": "Typora",
@@ -13558,11 +13807,11 @@
           "url": "https://vivaldi.com/download/",
           "title": "Vivaldi downloads",
           "type": "vendor",
-          "checked": "2026-11-20"
+          "checked": "2026-12-10"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-10",
       "reportCount": 0,
       "hasConflict": false
     },
