@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "apps": [
     {
       "id": "115-browser",
@@ -580,6 +580,40 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-05",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "adobe-dng-converter",
+      "name": "Adobe DNG Converter",
+      "vendor": "Adobe",
+      "category": "adobe",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "19.0",
+      "homepage": "https://helpx.adobe.com/camera-raw/using/adobe-dng-converter.html",
+      "summary": {
+        "en": "Converts camera raw files to DNG.",
+        "zh-TW": "將相機 RAW 檔轉換為 DNG。"
+      },
+      "caveats": [
+        {
+          "en": "Result comes from the winget manifest's Arm64 installer, not a test on RTX Spark.",
+          "zh-TW": "結果來自 winget 資訊清單中的 Arm64 安裝程式，並非在 RTX Spark 上實測。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Adobe/DNGConverter/19.0/Adobe.DNGConverter.installer.yaml",
+          "title": "winget manifest 19.0: arm64 installer AdobeDNGConverter_arm64_19_0.exe",
+          "type": "release",
+          "checked": "2026-12-12"
+        }
+      ],
+      "addedAt": "2026-12-12",
+      "verifiedAt": "2026-12-12",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1374,11 +1408,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: anydesk (x64 emulation)",
           "type": "aggregator",
-          "checked": "2026-11-20"
+          "checked": "2026-12-12"
         }
       ],
       "addedAt": "2026-11-20",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-12",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1668,11 +1702,11 @@
           "url": "https://github.com/Linaro/works-on-woa/blob/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog",
           "type": "aggregator",
-          "checked": "2026-11-19"
+          "checked": "2026-12-12"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-19",
+      "verifiedAt": "2026-12-12",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1705,11 +1739,11 @@
           "url": "https://github.com/Linaro/works-on-woa/blob/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog",
           "type": "aggregator",
-          "checked": "2026-11-19"
+          "checked": "2026-12-12"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-19",
+      "verifiedAt": "2026-12-12",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1974,6 +2008,44 @@
       ],
       "addedAt": "2026-11-17",
       "verifiedAt": "2026-12-06",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "baidu-wenku",
+      "name": "Baidu Wenku",
+      "vendor": "Baidu",
+      "category": "productivity",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 3.3.1",
+      "homepage": "https://wenku.baidu.com",
+      "summary": {
+        "en": "Baidu's document-sharing and reading app.",
+        "zh-TW": "百度文庫文件分享與閱讀應用程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: baiduwenku (emulation, 3.3.1)",
+          "type": "aggregator",
+          "checked": "2026-12-12"
+        }
+      ],
+      "addedAt": "2026-12-12",
+      "verifiedAt": "2026-12-12",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2737,6 +2809,40 @@
       "hasConflict": false
     },
     {
+      "id": "caddy",
+      "name": "Caddy",
+      "vendor": "Caddy",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.11.9",
+      "homepage": "https://caddyserver.com",
+      "summary": {
+        "en": "Web server with automatic HTTPS.",
+        "zh-TW": "具自動 HTTPS 的網頁伺服器。"
+      },
+      "caveats": [
+        {
+          "en": "Result comes from the winget manifest's Arm64 installer, not a test on RTX Spark.",
+          "zh-TW": "結果來自 winget 資訊清單中的 Arm64 安裝程式，並非在 RTX Spark 上實測。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CaddyServer/Caddy/2.11.9/CaddyServer.Caddy.installer.yaml",
+          "title": "winget manifest 2.11.9: arm64 installer caddy_2.11.9_windows_arm64.zip",
+          "type": "release",
+          "checked": "2026-12-12"
+        }
+      ],
+      "addedAt": "2026-12-12",
+      "verifiedAt": "2026-12-12",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "call-of-duty",
       "name": "Call of Duty (Black Ops 7, Warzone)",
       "vendor": "Activision",
@@ -2989,6 +3095,40 @@
       ],
       "addedAt": "2026-11-14",
       "verifiedAt": "2026-11-29",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "citrix-workspace",
+      "name": "Citrix Workspace app",
+      "vendor": "Citrix",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "26.7.1.4",
+      "homepage": "https://www.citrix.com/downloads/workspace-app/",
+      "summary": {
+        "en": "Client for Citrix virtual apps and desktops (LTSR release).",
+        "zh-TW": "Citrix 虛擬應用程式與桌面的用戶端（LTSR 版）。"
+      },
+      "caveats": [
+        {
+          "en": "Result comes from the winget manifest's Arm64 installer, not a test on RTX Spark.",
+          "zh-TW": "結果來自 winget 資訊清單中的 Arm64 安裝程式，並非在 RTX Spark 上實測。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Citrix/Workspace/LTSR/26.7.1.4/Citrix.Workspace.LTSR.installer.yaml",
+          "title": "winget manifest 26.7.1.4: arm64 installer CitrixWorkspaceApp_arm64_26.7.1.4.exe",
+          "type": "release",
+          "checked": "2026-12-12"
+        }
+      ],
+      "addedAt": "2026-12-12",
+      "verifiedAt": "2026-12-12",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3279,6 +3419,40 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "curl",
+      "name": "cURL",
+      "vendor": "cURL",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "8.24.0.1",
+      "homepage": "https://curl.se/windows/",
+      "summary": {
+        "en": "Command-line tool for transferring data over URLs.",
+        "zh-TW": "以網址傳輸資料的命令列工具。"
+      },
+      "caveats": [
+        {
+          "en": "Result comes from the winget manifest's Arm64 installer, not a test on RTX Spark.",
+          "zh-TW": "結果來自 winget 資訊清單中的 Arm64 安裝程式，並非在 RTX Spark 上實測。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/cURL/cURL/8.24.0.1/cURL.cURL.installer.yaml",
+          "title": "winget manifest 8.24.0.1: arm64 installer curl-8.24.0_1-win64a-mingw.zip",
+          "type": "release",
+          "checked": "2026-12-12"
+        }
+      ],
+      "addedAt": "2026-12-12",
+      "verifiedAt": "2026-12-12",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5798,11 +5972,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: gommediaplayer (emulation, 2.3.108.5378)",
           "type": "aggregator",
-          "checked": "2026-11-19"
+          "checked": "2026-12-12"
         }
       ],
       "addedAt": "2026-11-19",
-      "verifiedAt": "2026-11-19",
+      "verifiedAt": "2026-12-12",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5997,17 +6171,17 @@
           "url": "https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs",
           "title": "NVIDIA: RTX Spark PCs available today",
           "type": "vendor",
-          "checked": "2026-11-18"
+          "checked": "2026-12-12"
         },
         {
           "url": "https://github.com/Linaro/works-on-woa/blob/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog",
           "type": "aggregator",
-          "checked": "2026-10-31"
+          "checked": "2026-12-12"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-12",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11190,6 +11364,40 @@
       "hasConflict": false
     },
     {
+      "id": "qwen4-rtx-spark-deploy",
+      "name": "Qwen4-35B-A3B RTX Spark deploy kit",
+      "vendor": "feb212",
+      "category": "ai",
+      "status": "prism",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "version": "x64 Strata",
+      "homepage": "https://github.com/feb212/qwen4-rtx-spark-deploy",
+      "summary": {
+        "en": "Community PowerShell kit for serving Qwen4-35B-A3B on a 64GB RTX Spark laptop; the default Strata base is an x64 build run under emulation, with a native CUDA Arm64 llama.cpp fallback.",
+        "zh-TW": "社群的 PowerShell 部署套件，在 64GB RTX Spark 筆電上提供 Qwen4-35B-A3B；預設的 Strata 底座是以模擬方式執行的 x64 版本，備用方案為原生 CUDA Arm64 的 llama.cpp。"
+      },
+      "caveats": [
+        {
+          "en": "The README promises no throughput figures and lists unverified items; the LoRA fine-tuning scripts are experimental.",
+          "zh-TW": "README 不保證任何吞吐量數字並列出未核實項目；LoRA 微調腳本屬實驗性質。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/feb212/qwen4-rtx-spark-deploy",
+          "title": "README: default Strata x64 base runs under emulation on Windows 11 on Arm64 RTX Spark; llama.cpp CUDA Arm64 fallback",
+          "type": "community",
+          "checked": "2026-12-12"
+        }
+      ],
+      "addedAt": "2026-12-12",
+      "verifiedAt": "2026-12-12",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "rclone",
       "name": "rclone",
       "vendor": "rclone",
@@ -12130,11 +12338,11 @@
           "url": "https://github.com/Linaro/works-on-woa/blob/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog",
           "type": "aggregator",
-          "checked": "2026-11-19"
+          "checked": "2026-12-12"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-19",
+      "verifiedAt": "2026-12-12",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12344,11 +12552,11 @@
           "url": "https://github.com/Linaro/works-on-woa/blob/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog",
           "type": "aggregator",
-          "checked": "2026-11-19"
+          "checked": "2026-12-12"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-19",
+      "verifiedAt": "2026-12-12",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12826,6 +13034,40 @@
       ],
       "addedAt": "2026-11-23",
       "verifiedAt": "2026-11-23",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "surface-offline-coding",
+      "name": "Surface RTX Spark offline coding kit",
+      "vendor": "shanselman",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "version": "llama.cpp b13146",
+      "homepage": "https://github.com/shanselman/surface-offline-coding",
+      "summary": {
+        "en": "Community setup scripts that restore a Windows ARM64 CUDA llama.cpp stack, four local models, a browser chat and OpenCode on a Surface RTX Spark PC.",
+        "zh-TW": "社群安裝腳本，在 Surface RTX Spark 電腦上還原 Windows ARM64 CUDA 版 llama.cpp、四個本機模型、瀏覽器聊天介面與 OpenCode。"
+      },
+      "caveats": [
+        {
+          "en": "Tested on one machine (driver 621.24, 128 GiB memory). Needs about 215 GiB of free disk for all four models.",
+          "zh-TW": "只在一台機器（驅動程式 621.24、128 GiB 記憶體）上測試；完整還原四個模型需約 215 GiB 可用空間。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/shanselman/surface-offline-coding",
+          "title": "README: Windows ARM64 CUDA stack tested on an RTX Spark Surface (llama.cpp b13146, OpenCode 1.19.6)",
+          "type": "community",
+          "checked": "2026-12-12"
+        }
+      ],
+      "addedAt": "2026-12-12",
+      "verifiedAt": "2026-12-12",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13551,6 +13793,40 @@
       ],
       "addedAt": "2026-11-29",
       "verifiedAt": "2026-11-29",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "todoist",
+      "name": "Todoist",
+      "vendor": "Doist",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "9.37.0",
+      "homepage": "https://todoist.com",
+      "summary": {
+        "en": "Task manager desktop app.",
+        "zh-TW": "待辦事項管理桌面應用程式。"
+      },
+      "caveats": [
+        {
+          "en": "Result comes from the winget manifest's Arm64 installer, not a test on RTX Spark.",
+          "zh-TW": "結果來自 winget 資訊清單中的 Arm64 安裝程式，並非在 RTX Spark 上實測。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Doist/Todoist/9.37.0/Doist.Todoist.installer.yaml",
+          "title": "winget manifest 9.37.0: arm64 installer Todoist-win32-9.37.0-arm64-latest.exe",
+          "type": "release",
+          "checked": "2026-12-12"
+        }
+      ],
+      "addedAt": "2026-12-12",
+      "verifiedAt": "2026-12-12",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -14513,6 +14789,44 @@
       "hasConflict": false
     },
     {
+      "id": "wechat-developer-tools",
+      "name": "WeChat Developer Tools",
+      "vendor": "Tencent",
+      "category": "developer",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 1.06.241",
+      "homepage": "https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html",
+      "summary": {
+        "en": "IDE for developing WeChat mini programs.",
+        "zh-TW": "開發微信小程式的整合開發環境。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: wechatdevelopertools (emulation, 1.06.241)",
+          "type": "aggregator",
+          "checked": "2026-12-12"
+        }
+      ],
+      "addedAt": "2026-12-12",
+      "verifiedAt": "2026-12-12",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "wechat-ime",
       "name": "WeChat Input Method (微信输入法)",
       "vendor": "Tencent",
@@ -14740,11 +15054,11 @@
           "url": "https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs",
           "title": "NVIDIA: RTX Spark PCs available today",
           "type": "vendor",
-          "checked": "2026-11-18"
+          "checked": "2026-12-12"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-12",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -14985,17 +15299,17 @@
           "url": "https://www.wowhead.com/news/windows-10-arm64-support-on-the-patch-9-1-ptr-322303",
           "title": "Wowhead: Arm64 support in the patch 9.1 PTR",
           "type": "community",
-          "checked": "2026-10-31"
+          "checked": "2026-11-17"
         },
         {
           "url": "https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs",
           "title": "NVIDIA: RTX Spark PCs available today",
           "type": "vendor",
-          "checked": "2026-11-17"
+          "checked": "2026-12-12"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-17",
+      "verifiedAt": "2026-12-12",
       "reportCount": 0,
       "hasConflict": false
     },
