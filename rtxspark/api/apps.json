@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "apps": [
     {
       "id": "115-browser",
@@ -1345,6 +1345,44 @@
       "hasConflict": false
     },
     {
+      "id": "another-redis-desktop-manager",
+      "name": "Another Redis Desktop Manager",
+      "vendor": "qishibo",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.7.6",
+      "homepage": "https://github.com/qishibo/AnotherRedisDesktopManager",
+      "summary": {
+        "en": "Redis GUI client; the 1.7.6 winget manifest lists a separate win-1.7.6-arm64.exe installer.",
+        "zh-TW": "Redis 圖形化用戶端；1.7.6 版 winget 資訊清單列有獨立的 win-1.7.6-arm64.exe 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/q/qishibo/AnotherRedisDesktopManager/1.7.6/qishibo.AnotherRedisDesktopManager.installer.yaml",
+          "title": "winget manifest 1.7.6: Another-Redis-Desktop-Manager-win-1.7.6-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-13"
+        }
+      ],
+      "addedAt": "2026-12-13",
+      "verifiedAt": "2026-12-13",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "antigravity-ide",
       "name": "Antigravity IDE",
       "vendor": "Google",
@@ -1626,6 +1664,44 @@
       ],
       "addedAt": "2026-11-09",
       "verifiedAt": "2026-11-24",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "atuin",
+      "name": "Atuin",
+      "vendor": "Atuin",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "18.27.0+",
+      "homepage": "https://github.com/atuinsh/atuin",
+      "summary": {
+        "en": "Shell history sync and search tool; the 18.27.0 winget manifest lists an aarch64-pc-windows-msvc zip.",
+        "zh-TW": "終端機歷史紀錄同步與搜尋工具；18.27.0 版 winget 資訊清單列有 aarch64-pc-windows-msvc 壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Atuinsh/Atuin/18.27.0/Atuinsh.Atuin.installer.yaml",
+          "title": "winget manifest 18.27.0: atuin-aarch64-pc-windows-msvc.zip",
+          "type": "release",
+          "checked": "2026-12-13"
+        }
+      ],
+      "addedAt": "2026-12-13",
+      "verifiedAt": "2026-12-13",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2450,11 +2526,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: bilibili (native)",
           "type": "aggregator",
-          "checked": "2026-11-20"
+          "checked": "2026-12-13"
         }
       ],
       "addedAt": "2026-11-20",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-13",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2873,7 +2949,7 @@
           "url": "https://www.nvidia.com/en-us/geforce/news/rtx-spark-dlss-reflex-ray-tracing-games/",
           "title": "NVIDIA: RTX Spark launch games and anti-cheat roadmap (Oct 13, 2026)",
           "type": "vendor",
-          "checked": "2026-11-18"
+          "checked": "2026-12-13"
         },
         {
           "url": "https://support.activision.com/black-ops-7/articles/pc-system-requirements-for-black-ops-7",
@@ -2883,7 +2959,7 @@
         }
       ],
       "addedAt": "2026-11-03",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-13",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3876,11 +3952,11 @@
           "url": "https://www.nvidia.com/en-us/geforce/news/rtx-spark-dlss-reflex-ray-tracing-games/",
           "title": "NVIDIA: RTX Spark launch games and anti-cheat roadmap (Oct 13, 2026)",
           "type": "vendor",
-          "checked": "2026-11-18"
+          "checked": "2026-12-13"
         }
       ],
       "addedAt": "2026-11-03",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-13",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5874,12 +5950,12 @@
       "status": "native",
       "scope": "windows-on-arm",
       "maturity": "stable",
-      "confidence": "low",
-      "version": "4.3+",
+      "confidence": "medium",
+      "version": "4.8",
       "homepage": "https://godotengine.org",
       "summary": {
-        "en": "Game engine. Linaro lists it as native Arm64 (checked 2026-03-02).",
-        "zh-TW": "遊戲引擎。Linaro 列為原生 Arm64（2026-03-02 檢查）。"
+        "en": "Game engine. The 4.8 winget manifest lists a windows_arm64 build; Linaro also lists it as native Arm64.",
+        "zh-TW": "遊戲引擎。4.8 版 winget 資訊清單列有 windows_arm64 版本；Linaro 也列為原生 Arm64。"
       },
       "caveats": [
         {
@@ -5887,20 +5963,26 @@
           "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
         },
         {
-          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
-          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
         }
       ],
       "evidence": [
         {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GodotEngine/GodotEngine/4.8/GodotEngine.GodotEngine.installer.yaml",
+          "title": "winget manifest 4.8: Godot_v4.8-stable_windows_arm64.exe.zip",
+          "type": "release",
+          "checked": "2026-12-13"
+        },
+        {
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: godot (native)",
           "type": "aggregator",
-          "checked": "2026-11-20"
+          "checked": "2026-12-13"
         }
       ],
       "addedAt": "2026-11-20",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-13",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6038,6 +6120,44 @@
       ],
       "addedAt": "2026-12-04",
       "verifiedAt": "2026-12-04",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "grpcurl",
+      "name": "gRPCurl",
+      "vendor": "Fullstory",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.9.4",
+      "homepage": "https://github.com/fullstorydev/grpcurl",
+      "summary": {
+        "en": "Command-line tool for calling gRPC servers; the 1.9.4 winget manifest lists a windows_arm64 zip.",
+        "zh-TW": "呼叫 gRPC 伺服器的命令列工具；1.9.4 版 winget 資訊清單列有 windows_arm64 壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/fullstorydev/grpcurl/1.9.4/fullstorydev.grpcurl.installer.yaml",
+          "title": "winget manifest 1.9.4: grpcurl_1.9.4_windows_arm64.zip",
+          "type": "release",
+          "checked": "2026-12-13"
+        }
+      ],
+      "addedAt": "2026-12-13",
+      "verifiedAt": "2026-12-13",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6271,11 +6391,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: hidemaru-editor (x64 emulation)",
           "type": "aggregator",
-          "checked": "2026-11-20"
+          "checked": "2026-12-13"
         }
       ],
       "addedAt": "2026-11-20",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-13",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6594,6 +6714,44 @@
       ],
       "addedAt": "2026-12-08",
       "verifiedAt": "2026-12-08",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "jackett",
+      "name": "Jackett",
+      "vendor": "Jackett",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "0.25.136",
+      "homepage": "https://github.com/Jackett/Jackett",
+      "summary": {
+        "en": "Torrent indexer proxy; the 0.25.136 winget manifest lists a Jackett.Installer.WindowsARM64.exe installer.",
+        "zh-TW": "BitTorrent 索引代理程式；0.25.136 版 winget 資訊清單列有 Jackett.Installer.WindowsARM64.exe 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/Jackett/Jackett/0.25.136/Jackett.Jackett.installer.yaml",
+          "title": "winget manifest 0.25.136: Jackett.Installer.WindowsARM64.exe",
+          "type": "release",
+          "checked": "2026-12-13"
+        }
+      ],
+      "addedAt": "2026-12-13",
+      "verifiedAt": "2026-12-13",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7021,11 +7179,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: krita (x64 emulation)",
           "type": "aggregator",
-          "checked": "2026-11-20"
+          "checked": "2026-12-13"
         }
       ],
       "addedAt": "2026-11-20",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-13",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7060,6 +7218,44 @@
       ],
       "addedAt": "2026-11-17",
       "verifiedAt": "2026-12-08",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "kubelogin",
+      "name": "kubelogin (int128)",
+      "vendor": "int128",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.36.5",
+      "homepage": "https://github.com/int128/kubelogin",
+      "summary": {
+        "en": "kubectl plugin for OpenID Connect login; the 1.36.5 winget manifest lists a kubelogin_windows_arm64 zip.",
+        "zh-TW": "kubectl 的 OpenID Connect 登入外掛；1.36.5 版 winget 資訊清單列有 kubelogin_windows_arm64 壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/int128/kubelogin/1.36.5/int128.kubelogin.installer.yaml",
+          "title": "winget manifest 1.36.5: kubelogin_windows_arm64.zip",
+          "type": "release",
+          "checked": "2026-12-13"
+        }
+      ],
+      "addedAt": "2026-12-13",
+      "verifiedAt": "2026-12-13",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9008,11 +9204,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: naver-vaccine (x64 emulation)",
           "type": "aggregator",
-          "checked": "2026-11-20"
+          "checked": "2026-12-13"
         }
       ],
       "addedAt": "2026-11-20",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-13",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9246,6 +9442,44 @@
       ],
       "addedAt": "2026-12-06",
       "verifiedAt": "2026-12-06",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "notepad-next",
+      "name": "Notepad Next",
+      "vendor": "Notepad Next contributors",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "0.15",
+      "homepage": "https://github.com/dail8859/NotepadNext",
+      "summary": {
+        "en": "Cross-platform Notepad++-style editor; the 0.15 winget manifest lists a NotepadNext-v0.15-Installer-arm64.exe installer.",
+        "zh-TW": "跨平台、類似 Notepad++ 的文字編輯器；0.15 版 winget 資訊清單列有 NotepadNext-v0.15-Installer-arm64.exe 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/dail8859/NotepadNext/0.15/dail8859.NotepadNext.installer.yaml",
+          "title": "winget manifest 0.15: NotepadNext-v0.15-Installer-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-13"
+        }
+      ],
+      "addedAt": "2026-12-13",
+      "verifiedAt": "2026-12-13",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10128,11 +10362,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: paintnet (native)",
           "type": "aggregator",
-          "checked": "2026-11-20"
+          "checked": "2026-12-13"
         }
       ],
       "addedAt": "2026-11-20",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-13",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11260,11 +11494,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: qqqqmusic (native)",
           "type": "aggregator",
-          "checked": "2026-11-20"
+          "checked": "2026-12-13"
         }
       ],
       "addedAt": "2026-11-20",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-13",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12041,11 +12275,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: sakuraeditor (x64 emulation)",
           "type": "aggregator",
-          "checked": "2026-11-20"
+          "checked": "2026-12-13"
         }
       ],
       "addedAt": "2026-11-20",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-13",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12991,11 +13225,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: sunloginclient (native)",
           "type": "aggregator",
-          "checked": "2026-11-20"
+          "checked": "2026-12-13"
         }
       ],
       "addedAt": "2026-11-20",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-13",
       "reportCount": 0,
       "hasConflict": false
     },
