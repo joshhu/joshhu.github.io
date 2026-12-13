@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "apps": [
     {
       "id": "115-browser",
@@ -2597,11 +2597,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/q/Qiyuey/BingWallpaperNow/1.6.2/Qiyuey.BingWallpaperNow.installer.yaml",
           "title": "winget manifest: Qiyuey.BingWallpaperNow (arm64 installer Bing.Wallpaper.Now_1.6.2_arm64_zh-CN.msi)",
           "type": "release",
-          "checked": "2026-11-21"
+          "checked": "2026-12-14"
         }
       ],
       "addedAt": "2026-11-21",
-      "verifiedAt": "2026-11-21",
+      "verifiedAt": "2026-12-14",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3880,11 +3880,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JanProchazka/dbgate/7.3.6/JanProchazka.dbgate.installer.yaml",
           "title": "winget manifest: JanProchazka.dbgate (arm64 installer dbgate-7.3.6-win_arm64.exe)",
           "type": "release",
-          "checked": "2026-11-21"
+          "checked": "2026-12-14"
         }
       ],
       "addedAt": "2026-11-21",
-      "verifiedAt": "2026-11-21",
+      "verifiedAt": "2026-12-14",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4342,11 +4342,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JGraph/Draw/32.6.10/JGraph.Draw.installer.yaml",
           "title": "winget manifest: JGraph.Draw 32.6.10 (arm64 installer draw.io-arm64-32.6.10-windows-arm64-installer.exe)",
           "type": "release",
-          "checked": "2026-11-21"
+          "checked": "2026-12-14"
         }
       ],
       "addedAt": "2026-11-10",
-      "verifiedAt": "2026-11-21",
+      "verifiedAt": "2026-12-14",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4414,11 +4414,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DuckDB/cli/2.0.1/DuckDB.cli.installer.yaml",
           "title": "winget manifest 2.0.1: arm64 installer duckdb-cli-windows-arm64.zip",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-14"
         }
       ],
       "addedAt": "2026-11-22",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-14",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5174,6 +5174,44 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "fl-studio",
+      "name": "FL Studio",
+      "vendor": "Image-Line",
+      "category": "creative",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 21.1.1.3750",
+      "homepage": "https://www.image-line.com/fl-studio-download/",
+      "summary": {
+        "en": "Music production software. Linaro lists the x64 build running under emulation, validated by Qualcomm and NVIDIA.",
+        "zh-TW": "音樂製作軟體。Linaro 列為 x64 版本透過模擬執行，並經 Qualcomm 與 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: fl-studio (x64 emulation)",
+          "type": "aggregator",
+          "checked": "2026-12-14"
+        }
+      ],
+      "addedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6684,6 +6722,43 @@
       "hasConflict": false
     },
     {
+      "id": "insomnia",
+      "name": "Insomnia",
+      "vendor": "Kong",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "homepage": "https://insomnia.rest",
+      "summary": {
+        "en": "API client. Linaro lists a native Arm64 build, validated by NVIDIA.",
+        "zh-TW": "API 用戶端。Linaro 列為原生 Arm64 版本，並經 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: insomnia (native)",
+          "type": "aggregator",
+          "checked": "2026-12-14"
+        }
+      ],
+      "addedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "intellij-idea",
       "name": "IntelliJ IDEA",
       "vendor": "JetBrains",
@@ -6889,6 +6964,43 @@
       ],
       "addedAt": "2026-12-03",
       "verifiedAt": "2026-12-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "joplin",
+      "name": "Joplin",
+      "vendor": "Joplin",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "homepage": "https://joplinapp.org",
+      "summary": {
+        "en": "Open-source note-taking app. Linaro lists a native Arm64 build, validated by NVIDIA.",
+        "zh-TW": "開源筆記應用程式。Linaro 列為原生 Arm64 版本，並經 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: joplin (native)",
+          "type": "aggregator",
+          "checked": "2026-12-14"
+        }
+      ],
+      "addedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8132,11 +8244,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/DotNet/SDK/10/10.0.114/Microsoft.DotNet.SDK.10.installer.yaml",
           "title": "winget manifest 10.0.114: dotnet-sdk-10.0.114-win-arm64.exe",
           "type": "release",
-          "checked": "2026-11-21"
+          "checked": "2026-12-14"
         }
       ],
       "addedAt": "2026-11-09",
-      "verifiedAt": "2026-11-21",
+      "verifiedAt": "2026-12-14",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8904,11 +9016,11 @@
           "url": "https://www.mozilla.org/en-US/firefox/all/desktop-release/",
           "title": "Firefox downloads",
           "type": "vendor",
-          "checked": "2026-12-02"
+          "checked": "2026-12-14"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-14",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10405,6 +10517,44 @@
       "hasConflict": false
     },
     {
+      "id": "parsec",
+      "name": "Parsec",
+      "vendor": "Parsec Cloud",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64",
+      "homepage": "https://parsec.app",
+      "summary": {
+        "en": "Remote desktop and game streaming client. Linaro lists the x64 build running under emulation, validated by NVIDIA.",
+        "zh-TW": "遠端桌面與遊戲串流用戶端。Linaro 列為 x64 版本透過模擬執行，並經 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: parsec (x64 emulation)",
+          "type": "aggregator",
+          "checked": "2026-12-14"
+        }
+      ],
+      "addedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "trend-micro-pc-cillin",
       "name": "PC-cillin 雲端版 (Trend Micro Maximum Security)",
       "vendor": "Trend Micro 趨勢科技",
@@ -10745,11 +10895,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RedHat/Podman-Desktop/1.30.5/RedHat.Podman-Desktop.installer.yaml",
           "title": "winget manifest: RedHat.Podman-Desktop 1.30.5 (podman-desktop-1.30.5-setup-arm64.exe)",
           "type": "release",
-          "checked": "2026-11-21"
+          "checked": "2026-12-14"
         }
       ],
       "addedAt": "2026-11-10",
-      "verifiedAt": "2026-11-21",
+      "verifiedAt": "2026-12-14",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11241,11 +11391,11 @@
           "url": "https://www.python.org/downloads/windows/",
           "title": "Python downloads for Windows",
           "type": "vendor",
-          "checked": "2026-12-05"
+          "checked": "2026-12-14"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-12-05",
+      "verifiedAt": "2026-12-14",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13145,6 +13295,44 @@
       "hasConflict": false
     },
     {
+      "id": "sublime-text",
+      "name": "Sublime Text",
+      "vendor": "Sublime HQ",
+      "category": "developer",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 4169",
+      "homepage": "https://www.sublimetext.com/download",
+      "summary": {
+        "en": "Text and code editor. Linaro lists the x64 build running under emulation, validated by Qualcomm and NVIDIA.",
+        "zh-TW": "文字與程式碼編輯器。Linaro 列為 x64 版本透過模擬執行，並經 Qualcomm 與 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: sublimetext (x64 emulation)",
+          "type": "aggregator",
+          "checked": "2026-12-14"
+        }
+      ],
+      "addedAt": "2026-12-14",
+      "verifiedAt": "2026-12-14",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "sumatra-pdf",
       "name": "SumatraPDF",
       "vendor": "Krzysztof Kowalczyk",
@@ -14360,11 +14548,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/2/2dust/v2rayN/7.25.6/2dust.v2rayN.installer.yaml",
           "title": "winget manifest: 2dust.v2rayN (arm64 installer v2rayN-windows-arm64.zip)",
           "type": "release",
-          "checked": "2026-11-21"
+          "checked": "2026-12-14"
         }
       ],
       "addedAt": "2026-11-21",
-      "verifiedAt": "2026-11-21",
+      "verifiedAt": "2026-12-14",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16308,11 +16496,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JLC/LCEDA/Pro/3.2.186/JLC.LCEDA.Pro.installer.yaml",
           "title": "winget manifest 3.2.186: arm64 installer lceda-pro-windows-arm64-3.2.186.exe",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-14"
         }
       ],
       "addedAt": "2026-11-22",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-14",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16553,11 +16741,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/ByteDance/Doubao/2.36.10/ByteDance.Doubao.installer.yaml",
           "title": "winget manifest 2.36.10: arm64 installer Doubao_Arm64_installer_2.36.10.exe",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-14"
         }
       ],
       "addedAt": "2026-11-22",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-14",
       "aliases": [
         "Doubao",
         "豆包"
@@ -16591,11 +16779,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/ByteDance/DoubaoWork/2.32.14/ByteDance.DoubaoWork.installer.yaml",
           "title": "winget manifest 2.32.14: DoubaoWork_Arm64_installer_2.32.14.exe",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-14"
         }
       ],
       "addedAt": "2026-11-11",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-14",
       "aliases": [
         "Doubao Work",
         "豆包"
