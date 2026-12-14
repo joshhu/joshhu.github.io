@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "apps": [
     {
       "id": "115-browser",
@@ -67,6 +67,48 @@
       ],
       "addedAt": "2026-12-02",
       "verifiedAt": "2026-12-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "1password",
+      "name": "1Password",
+      "vendor": "AgileBits Inc.",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "8.10.27+",
+      "homepage": "https://1password.com",
+      "summary": {
+        "en": "Password manager. Linaro's catalog lists the Windows desktop app as native Arm64.",
+        "zh-TW": "密碼管理工具。Linaro 目錄列為原生 Arm64 的 Windows 桌面版。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the Linaro catalog record alone; the vendor page could not be read from this environment.",
+          "zh-TW": "結果僅依據 Linaro 目錄紀錄；此環境無法讀取原廠頁面。"
+        },
+        {
+          "en": "Linaro's catalog also lists an NVIDIA validation for this program.",
+          "zh-TW": "Linaro 目錄同時列有此程式的 NVIDIA 驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: 1password (native)",
+          "type": "aggregator",
+          "checked": "2026-12-15"
+        }
+      ],
+      "addedAt": "2026-12-15",
+      "verifiedAt": "2026-12-15",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1178,11 +1220,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: alsee (emulation)",
           "type": "aggregator",
-          "checked": "2026-11-23"
+          "checked": "2026-12-15"
         }
       ],
       "addedAt": "2026-11-23",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-15",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1224,11 +1266,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: alzip (emulation)",
           "type": "aggregator",
-          "checked": "2026-11-23"
+          "checked": "2026-12-15"
         }
       ],
       "addedAt": "2026-11-23",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-15",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2236,6 +2278,44 @@
       "hasConflict": false
     },
     {
+      "id": "basalt-qwen4-n1x-recipe",
+      "name": "Basalt Qwen4 recipe for RTX Spark N1X",
+      "vendor": "Albin0903",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "version": "engine build 2256142468",
+      "homepage": "https://github.com/Albin0903/rtx-spark-n1x-qwen4-basalt",
+      "summary": {
+        "en": "Community recipe and scripts for running Qwen4-35B-A3B natively on Windows 11 ARM64 with CUDA on an RTX Spark N1X laptop, with benchmark and test results from the author.",
+        "zh-TW": "社群提供的食譜與腳本，可在 RTX Spark N1X 筆電的 Windows 11 ARM64 上以 CUDA 原生執行 Qwen4-35B-A3B，附作者實測的效能與測試結果。"
+      },
+      "caveats": [
+        {
+          "en": "Self-reported by the author on one machine; the README calls it a recipe for that host, not a promise for another driver or build. Cold runs varied noticeably.",
+          "zh-TW": "結果由作者在單一機器上自行回報；說明文件稱其僅適用於該主機，不保證其他驅動或版本。冷啟動結果差異明顯。"
+        },
+        {
+          "en": "No prebuilt binary: you build the engine yourself with an ARM64 MSVC toolchain and bring your own model weights.",
+          "zh-TW": "未提供預先編譯的檔案：須自行以 ARM64 MSVC 工具鏈建置引擎，並自備模型權重。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/Albin0903/rtx-spark-n1x-qwen4-basalt",
+          "title": "README: native Windows 11 ARM64, CUDA 13.5, decode and prefill results, 16/16 ctest suites pass (build dated 2026-12-11)",
+          "type": "community",
+          "checked": "2026-12-15"
+        }
+      ],
+      "addedAt": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "basalt-rtx-spark",
       "name": "Basalt RTX Spark",
       "vendor": "SuperDistance",
@@ -2710,6 +2790,54 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "bopomola",
+      "name": "BopoMola 善解輸入法",
+      "vendor": "Nanako0129",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "medium",
+      "version": "1.2.2",
+      "homepage": "https://github.com/Nanako0129/BopoMola",
+      "aliases": [
+        "善解輸入法",
+        "BopoMola"
+      ],
+      "summary": {
+        "en": "Open-source Traditional Chinese input method (Zhuyin, Shuangpin, Hanyu Pinyin) with separate Windows x64 and ARM64 installers.",
+        "zh-TW": "開源繁體中文輸入法（注音、雙拼、漢語拼音），Windows 版分別提供 x64 與 ARM64 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested. The project's own page states the support; I did not install it.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。支援情形為專案頁面所述，未實際安裝。"
+        },
+        {
+          "en": "The README gives no Windows ARM64 test results; its benchmarks ran on Apple Silicon Macs. The release page lists an ARM64 setup.exe and MSI for v1.2.2.",
+          "zh-TW": "說明文件未提供 Windows ARM64 測試結果，其效能測試在 Apple Silicon Mac 上進行。v1.2.2 發行頁列有 ARM64 的 setup.exe 與 MSI。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/Nanako0129/BopoMola",
+          "title": "BopoMola README: Windows 10 22H2/11 x64 and ARM64 installers",
+          "type": "community",
+          "checked": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Nanako0129/BopoMola/releases",
+          "title": "Release v1.2.2 (2026-12-13): bopomola-1.2.2-arm64-setup.exe and arm64.msi",
+          "type": "release",
+          "checked": "2026-12-15"
+        }
+      ],
+      "addedAt": "2026-12-15",
+      "verifiedAt": "2026-12-15",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3368,6 +3496,48 @@
       "hasConflict": false
     },
     {
+      "id": "cloudflare-warp",
+      "name": "Cloudflare WARP",
+      "vendor": "Cloudflare",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "24.3.409.0+",
+      "homepage": "https://one.one.one.one/",
+      "summary": {
+        "en": "VPN-style DNS and network client. Linaro's catalog lists it as native Arm64.",
+        "zh-TW": "VPN 式 DNS 與網路用戶端。Linaro 目錄列為原生 Arm64。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the Linaro catalog record alone; the vendor page could not be read from this environment.",
+          "zh-TW": "結果僅依據 Linaro 目錄紀錄；此環境無法讀取原廠頁面。"
+        },
+        {
+          "en": "Linaro's catalog also lists an NVIDIA validation for this program.",
+          "zh-TW": "Linaro 目錄同時列有此程式的 NVIDIA 驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: cloudflarewarp (native)",
+          "type": "aggregator",
+          "checked": "2026-12-15"
+        }
+      ],
+      "addedAt": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "cmake",
       "name": "CMake",
       "vendor": "Kitware",
@@ -3428,6 +3598,48 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-11-30",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "cpu-z",
+      "name": "CPU-Z",
+      "vendor": "CPUID",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "2.08.0+",
+      "homepage": "https://www.cpuid.com/softwares/cpu-z.html",
+      "summary": {
+        "en": "Hardware information utility. Linaro's catalog lists an Arm64 native build.",
+        "zh-TW": "硬體資訊檢測工具。Linaro 目錄列有原生 Arm64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the Linaro catalog record alone; the vendor page could not be read from this environment.",
+          "zh-TW": "結果僅依據 Linaro 目錄紀錄；此環境無法讀取原廠頁面。"
+        },
+        {
+          "en": "Linaro's catalog also lists an NVIDIA validation for this program.",
+          "zh-TW": "Linaro 目錄同時列有此程式的 NVIDIA 驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: cpuz (native)",
+          "type": "aggregator",
+          "checked": "2026-12-15"
+        }
+      ],
+      "addedAt": "2026-12-15",
+      "verifiedAt": "2026-12-15",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3746,6 +3958,48 @@
       "hasConflict": false
     },
     {
+      "id": "dashlane",
+      "name": "Dashlane",
+      "vendor": "Dashlane",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "Arm64",
+      "homepage": "https://www.dashlane.com",
+      "summary": {
+        "en": "Password manager. Linaro's catalog lists the Windows app as native Arm64.",
+        "zh-TW": "密碼管理工具。Linaro 目錄列為原生 Arm64 的 Windows 版。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the Linaro catalog record alone; the vendor page could not be read from this environment.",
+          "zh-TW": "結果僅依據 Linaro 目錄紀錄；此環境無法讀取原廠頁面。"
+        },
+        {
+          "en": "Linaro's catalog also lists an NVIDIA validation for this program.",
+          "zh-TW": "Linaro 目錄同時列有此程式的 NVIDIA 驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: dashlane (native)",
+          "type": "aggregator",
+          "checked": "2026-12-15"
+        }
+      ],
+      "addedAt": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "datagrip",
       "name": "DataGrip",
       "vendor": "JetBrains",
@@ -3997,6 +4251,55 @@
       ],
       "addedAt": "2026-11-07",
       "verifiedAt": "2026-12-09",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "dime",
+      "name": "DIME",
+      "vendor": "jrywu",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "medium",
+      "version": "1.3.644",
+      "homepage": "https://github.com/jrywu/DIME",
+      "aliases": [
+        "DIME 輸入法",
+        "大易輸入法",
+        "行列輸入法"
+      ],
+      "summary": {
+        "en": "Open-source Traditional Chinese input method (Dayi, Array, Traditional Zhuyin, custom .cin) whose README states x86, x64 and ARM64 support.",
+        "zh-TW": "開源繁體中文輸入法（大易、行列、傳統注音、自建 .cin），專案說明載明支援 x86、x64 與 ARM64。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested. The project's own page states the support; I did not install it.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。支援情形為專案頁面所述，未實際安裝。"
+        },
+        {
+          "en": "The core is built as ARM64EC, so it works with both ARM64-native and x64 (emulated) apps. Latest stable is v1.3.644 (2026-05-08); a newer development build exists.",
+          "zh-TW": "輸入法核心為 ARM64EC，可同時支援 ARM64 原生與 x64（模擬）程式。最新穩定版為 v1.3.644（2026-05-08），另有較新的開發版。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/jrywu/DIME",
+          "title": "DIME README: one codebase for Windows x86/x64/ARM64; ARM64EC input method core",
+          "type": "community",
+          "checked": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/jrywu/DIME/releases",
+          "title": "DIME releases: v1.3.644, DIME-Universal.exe and 64-bit MSI for x64/ARM64",
+          "type": "release",
+          "checked": "2026-12-15"
+        }
+      ],
+      "addedAt": "2026-12-15",
+      "verifiedAt": "2026-12-15",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6162,6 +6465,44 @@
       "hasConflict": false
     },
     {
+      "id": "gopeed",
+      "name": "Gopeed",
+      "vendor": "monkeyWie",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.0.0",
+      "homepage": "https://github.com/GopeedLab/gopeed",
+      "summary": {
+        "en": "Open-source download manager with a Windows arm64 release archive.",
+        "zh-TW": "開源下載管理工具，提供 Windows arm64 發行壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the winget manifest, which lists an Arm64 installer; I did not run the build.",
+          "zh-TW": "結果依據 winget 資訊清單所列的 Arm64 安裝檔；未實際執行該版本。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/monkeyWie/Gopeed/2.0.0/monkeyWie.Gopeed.installer.yaml",
+          "title": "winget manifest 2.0.0: arm64 installer Gopeed-v2.0.0-windows-arm64.zip",
+          "type": "release",
+          "checked": "2026-12-15"
+        }
+      ],
+      "addedAt": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "grpcurl",
       "name": "gRPCurl",
       "vendor": "Fullstory",
@@ -7842,11 +8183,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/tstack/lnav/0.14.1/tstack.lnav.installer.yaml",
           "title": "winget manifest 0.14.1: arm64 installer lnav-0.14.1-windows-arm64.zip",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-15"
         }
       ],
       "addedAt": "2026-11-22",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-15",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8176,11 +8517,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/MediaArea/MediaInfo/GUI/26.10/MediaArea.MediaInfo.GUI.installer.yaml",
           "title": "winget manifest 26.10: arm64 installer MediaInfo_GUI_26.10_Windows_ARM64.exe",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-15"
         }
       ],
       "addedAt": "2026-11-22",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-15",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8888,11 +9229,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/MiniMax/MiniMaxCode/3.1.17/MiniMax.MiniMaxCode.installer.yaml",
           "title": "winget manifest 3.1.17: arm64 installer MiniMax Code Setup 3.1.17-arm64.exe",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-15"
         }
       ],
       "addedAt": "2026-11-22",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-15",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9057,11 +9398,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: mozillathunderbird (x64 emulation)",
           "type": "aggregator",
-          "checked": "2026-11-20"
+          "checked": "2026-12-15"
         }
       ],
       "addedAt": "2026-11-20",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-15",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12784,11 +13125,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/shader-slang/slang/2026.21/shader-slang.slang.installer.yaml",
           "title": "winget manifest 2026.21: arm64 installer slang-2026.21-windows-aarch64.zip",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-15"
         }
       ],
       "addedAt": "2026-11-22",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-15",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13013,6 +13354,44 @@
       "hasConflict": false
     },
     {
+      "id": "sparkdroid",
+      "name": "SPARKDROID",
+      "vendor": "derrickyau9",
+      "category": "utility",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "preview",
+      "confidence": "low",
+      "version": "0.1.0",
+      "homepage": "https://github.com/derrickyau9/SPARKDROID",
+      "summary": {
+        "en": "Experimental Android compatibility tooling for Windows ARM64 on RTX Spark: an ARM64 launcher plus WSA and QEMU/WHPX with Redroid backends.",
+        "zh-TW": "實驗性的 Android 相容工具，適用於 RTX Spark 的 Windows ARM64：含 ARM64 啟動器，以及 WSA 與 QEMU/WHPX 搭配 Redroid 兩種後端。"
+      },
+      "caveats": [
+        {
+          "en": "Experimental and not a one-click installer; no published release. Android graphics use software rendering on the QEMU path, and the VirGL path produced black frames.",
+          "zh-TW": "屬實驗性質，並非一鍵安裝，也沒有正式發行版。QEMU 路徑的 Android 圖形採軟體算繪，VirGL 路徑出現黑畫面。"
+        },
+        {
+          "en": "The author lists unfinished parts: microphone, camera, location, native notifications and broad Chinese app compatibility. Results are self-reported.",
+          "zh-TW": "作者列出尚未完成的部分：麥克風、相機、定位、原生通知與廣泛的中文 App 相容性。結果為作者自行回報。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/derrickyau9/SPARKDROID",
+          "title": "README: built and tested on Windows ARM64 RTX Spark N1X; measured results and limitations",
+          "type": "community",
+          "checked": "2026-12-15"
+        }
+      ],
+      "addedAt": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "sparkle-llm-engine",
       "name": "Sparkle",
       "vendor": "thelogicalgate (community)",
@@ -13080,6 +13459,44 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "sql-arena-rtx-spark",
+      "name": "SQL Arena (Phi-4 NL2SQL fine-tuning)",
+      "vendor": "robkerr",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "version": "source",
+      "homepage": "https://github.com/robkerr/rtx-spark-sql-fine-tuning",
+      "summary": {
+        "en": "Open-source project that fine-tunes Phi-4-mini for NL2SQL with LoRA, training, evaluating and serving locally on Windows 11 on Arm with an RTX Spark laptop.",
+        "zh-TW": "開源專案，以 LoRA 微調 Phi-4-mini 做 NL2SQL，在搭載 RTX Spark 的 Windows 11 on Arm 筆電上於本機訓練、評估與服務。"
+      },
+      "caveats": [
+        {
+          "en": "The README says native ARM64 builds of Python and Node are required, because x64 builds under emulation do not work with the CUDA PyTorch build.",
+          "zh-TW": "說明文件指出必須使用原生 ARM64 版的 Python 與 Node，因為模擬的 x64 版無法搭配 CUDA 版 PyTorch。"
+        },
+        {
+          "en": "Source only, no installer. The reported accuracy figures are the author's own.",
+          "zh-TW": "僅提供原始碼，無安裝檔。回報的準確率為作者自行測得。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/robkerr/rtx-spark-sql-fine-tuning",
+          "title": "README: Windows 11 on Arm, RTX Spark laptop, native ARM64 Python and Node, CUDA PyTorch",
+          "type": "community",
+          "checked": "2026-12-15"
+        }
+      ],
+      "addedAt": "2026-12-15",
+      "verifiedAt": "2026-12-15",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13561,6 +13978,44 @@
       "hasConflict": false
     },
     {
+      "id": "syncthing-tray",
+      "name": "Syncthing Tray",
+      "vendor": "Martchus",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.1.10",
+      "homepage": "https://github.com/Martchus/syncthingtray",
+      "summary": {
+        "en": "System tray front end for Syncthing with a Windows arm64 (aarch64) build.",
+        "zh-TW": "Syncthing 的系統匣操作介面，提供 Windows arm64（aarch64）版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the winget manifest, which lists an Arm64 installer; I did not run the build.",
+          "zh-TW": "結果依據 winget 資訊清單所列的 Arm64 安裝檔；未實際執行該版本。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Martchus/syncthingtray/2.1.10/Martchus.syncthingtray.installer.yaml",
+          "title": "winget manifest 2.1.10: arm64 installer syncthingtray-2.1.10-aarch64-w64-mingw32.exe.zip",
+          "type": "release",
+          "checked": "2026-12-15"
+        }
+      ],
+      "addedAt": "2026-12-15",
+      "verifiedAt": "2026-12-15",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "sysinternals-suite",
       "name": "Sysinternals Suite",
       "vendor": "Microsoft",
@@ -13633,11 +14088,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Eugeny/Tabby/1.0.238/Eugeny.Tabby.installer.yaml",
           "title": "winget manifest 1.0.238: arm64 installer tabby-1.0.238-setup-arm64.exe",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-15"
         }
       ],
       "addedAt": "2026-11-22",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-15",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -15620,11 +16075,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: winrar (x64 emulation)",
           "type": "aggregator",
-          "checked": "2026-11-20"
+          "checked": "2026-12-15"
         }
       ],
       "addedAt": "2026-11-20",
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-15",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16576,11 +17031,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/luolangaga/tubatools/1.9.1/luolangaga.tubatools.installer.yaml",
           "title": "winget manifest 1.9.1: arm64 installer TubaWinUi3_Setup_1.9.1_arm64.exe",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-15"
         }
       ],
       "addedAt": "2026-11-22",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-15",
       "reportCount": 0,
       "hasConflict": false
     },
