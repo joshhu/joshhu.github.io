@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "apps": [
     {
       "id": "115-browser",
@@ -1105,6 +1105,40 @@
       "hasConflict": false
     },
     {
+      "id": "alacritty",
+      "name": "Alacritty",
+      "vendor": "Alacritty contributors",
+      "category": "developer",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 0.17.0",
+      "homepage": "https://alacritty.org",
+      "summary": {
+        "en": "GPU-accelerated terminal whose Windows release has no Arm64 asset, so it runs under Prism.",
+        "zh-TW": "GPU 加速終端機，Windows 發行版沒有 Arm64 檔案，因此透過 Prism 執行。"
+      },
+      "caveats": [
+        {
+          "en": "No Arm64 asset in the release; the Prism result comes from the Linaro index record and was not tested on RTX Spark.",
+          "zh-TW": "發行頁沒有 Arm64 檔案；Prism 結果來自 Linaro 索引紀錄，未在 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/alacritty/alacritty/releases/tag/v0.17.0",
+          "title": "Alacritty v0.17.0 release: Windows MSI and portable exe, no Arm64 asset",
+          "type": "release",
+          "checked": "2026-12-17"
+        }
+      ],
+      "addedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "aliyun-drive",
       "name": "Alibaba Cloud Drive (aDrive)",
       "vendor": "Alibaba",
@@ -1535,6 +1569,40 @@
       "hasConflict": false
     },
     {
+      "id": "anythingllm",
+      "name": "AnythingLLM",
+      "vendor": "Mintplex Labs",
+      "category": "ai",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "high",
+      "version": "1.21.0",
+      "homepage": "https://anythingllm.com",
+      "summary": {
+        "en": "Desktop app for chatting with local and hosted LLMs; the release ships a Windows Arm64 installer.",
+        "zh-TW": "桌面版 LLM 對話與知識庫應用程式，發行版提供 Windows Arm64 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "The release lists the Arm64 installer by filename; GPU use on RTX Spark was not tested.",
+          "zh-TW": "發行頁以檔名列出 Arm64 安裝檔；尚未測試 RTX Spark 的 GPU 加速。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0",
+          "title": "AnythingLLM Desktop v1.21.0 release: AnythingLLMDesktop-Arm64.exe asset",
+          "type": "release",
+          "checked": "2026-12-17"
+        }
+      ],
+      "addedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "apifox",
       "name": "Apifox",
       "vendor": "Apifox (广州睿狐科技)",
@@ -1595,6 +1663,40 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "arduino-ide",
+      "name": "Arduino IDE",
+      "vendor": "Arduino",
+      "category": "developer",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 2.3.11",
+      "homepage": "https://www.arduino.cc/en/software",
+      "summary": {
+        "en": "Arduino IDE ships only 64-bit x86 Windows builds, so it runs under Prism.",
+        "zh-TW": "Arduino IDE 只提供 x86 64 位元的 Windows 版本，因此透過 Prism 執行。"
+      },
+      "caveats": [
+        {
+          "en": "No Arm64 asset in the release; the Prism result comes from the Linaro index record. USB board drivers were not checked.",
+          "zh-TW": "發行頁沒有 Arm64 檔案；Prism 結果來自 Linaro 索引紀錄，未檢查 USB 開發板驅動程式。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/arduino/arduino-ide/releases/tag/2.3.11",
+          "title": "Arduino IDE 2.3.11 release: Windows 64bit .exe/.msi/.zip only, no Arm64 asset",
+          "type": "release",
+          "checked": "2026-12-17"
+        }
+      ],
+      "addedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2206,6 +2308,40 @@
       "hasConflict": false
     },
     {
+      "id": "bambu-studio",
+      "name": "Bambu Studio",
+      "vendor": "Bambu Lab",
+      "category": "creative",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 02.09.02.65",
+      "homepage": "https://bambulab.com/en/download/studio",
+      "summary": {
+        "en": "3D-printing slicer that ships only an x64 Windows installer, so it runs under Prism.",
+        "zh-TW": "3D 列印切片軟體，官方僅提供 x64 的 Windows 安裝檔，因此透過 Prism 執行。"
+      },
+      "caveats": [
+        {
+          "en": "No Arm64 asset in the release; the Prism result comes from the Linaro index record and was not tested on RTX Spark.",
+          "zh-TW": "發行頁沒有 Arm64 檔案；Prism 結果來自 Linaro 索引紀錄，未在 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.65",
+          "title": "Bambu Studio 02.09.02.65 release: Windows .exe and .zip only, no Arm64 asset",
+          "type": "release",
+          "checked": "2026-12-17"
+        }
+      ],
+      "addedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "bandicam",
       "name": "Bandicam",
       "vendor": "Bandisoft",
@@ -2470,6 +2606,40 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-11-28",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "bazel",
+      "name": "Bazel",
+      "vendor": "Bazel Authors",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "high",
+      "version": "9.3.3",
+      "homepage": "https://bazel.build",
+      "summary": {
+        "en": "Build system whose release ships native Windows arm64 binaries.",
+        "zh-TW": "建置工具，發行版提供原生 Windows arm64 執行檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/bazelbuild/bazel/releases/tag/9.3.3",
+          "title": "Bazel 9.3.3 release assets: bazel-9.3.3-windows-arm64.exe and .zip",
+          "type": "release",
+          "checked": "2026-12-17"
+        }
+      ],
+      "addedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3413,6 +3583,40 @@
       "hasConflict": false
     },
     {
+      "id": "clash-nyanpasu",
+      "name": "Clash Nyanpasu",
+      "vendor": "libnyanpasu",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "high",
+      "version": "2.0.1",
+      "homepage": "https://github.com/libnyanpasu/clash-nyanpasu",
+      "summary": {
+        "en": "Chinese-community proxy client with native Windows Arm64 installers.",
+        "zh-TW": "中文社群開發的代理用戶端，提供原生 Windows Arm64 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested. Network drivers may behave differently.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試；網路驅動程式的行為可能不同。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/libnyanpasu/clash-nyanpasu/releases/tag/v2.0.1",
+          "title": "Clash Nyanpasu v2.0.1 release: Clash.Nyanpasu_2.0.1_arm64-setup.exe",
+          "type": "release",
+          "checked": "2026-12-17"
+        }
+      ],
+      "addedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "clash-verge-rev",
       "name": "Clash Verge Rev",
       "vendor": "Clash Verge Rev",
@@ -3639,11 +3843,11 @@
           "url": "https://github.com/Kitware/CMake/releases/expanded_assets/v4.4.5",
           "title": "CMake 4.4.5 release assets (cmake-4.4.5-windows-arm64.msi)",
           "type": "release",
-          "checked": "2026-11-23"
+          "checked": "2026-12-17"
         }
       ],
       "addedAt": "2026-11-03",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-17",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6162,14 +6366,14 @@
           "url": "https://github.com/x-motemen/ghq/releases/tag/v1.12.0",
           "title": "ghq v1.12.0 release (ghq_windows_arm64.zip)",
           "type": "release",
-          "checked": "2026-11-23"
+          "checked": "2026-12-17"
         }
       ],
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
       "addedAt": "2026-11-08",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-17",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8259,14 +8463,14 @@
           "url": "https://github.com/rmcrackan/Libation/releases/tag/v14.2.5",
           "title": "Libation v14.2.5 release (windows-chardonnay-arm64 setup and zip)",
           "type": "release",
-          "checked": "2026-11-23"
+          "checked": "2026-12-17"
         }
       ],
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
       "addedAt": "2026-11-08",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-17",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10587,11 +10791,11 @@
           "url": "https://github.com/obsproject/obs-studio/releases/tag/33.0.1",
           "title": "OBS Studio 33.0.1 release",
           "type": "release",
-          "checked": "2026-11-23"
+          "checked": "2026-12-17"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-17",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10918,11 +11122,11 @@
           "url": "https://github.com/anomalyco/opencode/releases/tag/v1.19.5",
           "title": "OpenCode v1.19.5 release (opencode-windows-arm64.zip, opencode-desktop-win-arm64.exe)",
           "type": "release",
-          "checked": "2026-11-19"
+          "checked": "2026-12-17"
         }
       ],
       "addedAt": "2026-11-07",
-      "verifiedAt": "2026-11-19",
+      "verifiedAt": "2026-12-17",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11089,14 +11293,14 @@
           "url": "https://github.com/SoftFever/OrcaSlicer/releases/tag/v2.5.0",
           "title": "OrcaSlicer v2.5.0 release (arm64 installer and portable zip)",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-17"
         }
       ],
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
       "addedAt": "2026-11-08",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-17",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12808,6 +13012,40 @@
       "hasConflict": false
     },
     {
+      "id": "rime-weasel",
+      "name": "Rime Weasel (小狼毫)",
+      "vendor": "RIME contributors",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 0.17.4",
+      "homepage": "https://rime.im",
+      "summary": {
+        "en": "Open-source Chinese input method (supports Zhuyin and Cangjie schemas) that ships a single x86 Windows installer.",
+        "zh-TW": "開源中文輸入法（可用注音、倉頡等方案），只提供單一 x86 Windows 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "No Arm64 asset in the release; as an input method it loads into other apps, so check that it works in Arm64 apps. Not tested on RTX Spark.",
+          "zh-TW": "發行頁沒有 Arm64 檔案；輸入法會載入其他程式，需確認在 Arm64 原生程式中是否可用。未在 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/rime/weasel/releases/tag/0.17.4",
+          "title": "Rime Weasel 0.17.4 release: weasel-0.17.4.0-installer.exe only, no Arm64 asset",
+          "type": "release",
+          "checked": "2026-12-17"
+        }
+      ],
+      "addedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "ripgrep",
       "name": "ripgrep",
       "vendor": "Andrew Gallant",
@@ -13508,6 +13746,40 @@
       ],
       "addedAt": "2026-11-26",
       "verifiedAt": "2026-11-26",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "siyuan",
+      "name": "SiYuan",
+      "vendor": "SiYuan (思源筆記)",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "high",
+      "version": "3.9.0",
+      "homepage": "https://b3log.org/siyuan/",
+      "summary": {
+        "en": "Chinese-developed note-taking and knowledge-base app with a native Windows Arm64 installer.",
+        "zh-TW": "中國團隊開發的筆記與知識庫應用程式，提供原生 Windows Arm64 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.0",
+          "title": "SiYuan v3.9.0 release: siyuan-3.9.0-win-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-17"
+        }
+      ],
+      "addedAt": "2026-12-17",
+      "verifiedAt": "2026-12-17",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -14717,11 +14989,11 @@
           "url": "https://github.com/telegramdesktop/tdesktop/releases/expanded_assets/v7.3.3",
           "title": "Telegram Desktop v7.3.3 release assets (td-setup-win-arm-7.3.3.exe)",
           "type": "release",
-          "checked": "2026-11-23"
+          "checked": "2026-12-17"
         }
       ],
       "addedAt": "2026-11-03",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-17",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16552,14 +16824,14 @@
           "url": "https://github.com/microsoft/WinAppCli/releases/tag/v0.8.0",
           "title": "WinAppCli v0.8.0 release (winappcli_arm64.msix, winappcli-arm64.zip)",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-17"
         }
       ],
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
       "addedAt": "2026-11-08",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-17",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16699,11 +16971,11 @@
           "url": "https://github.com/winmerge/winmerge/releases/expanded_assets/v2.16.60",
           "title": "WinMerge 2.16.60 release assets (WinMerge-2.16.60-ARM64-Setup.exe)",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-17"
         }
       ],
       "addedAt": "2026-11-02",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-17",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16802,14 +17074,14 @@
           "url": "https://github.com/RoderickQiu/wnr/releases/tag/v1.35.0-patch",
           "title": "wnr v1.35.0-patch release notes (arm64 installer note)",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-17"
         }
       ],
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
       "addedAt": "2026-11-08",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-17",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -17352,11 +17624,11 @@
           "url": "https://github.com/zed-industries/zed/releases/tag/v1.27.0",
           "title": "Zed v1.27.0 release (Zed-aarch64.exe)",
           "type": "release",
-          "checked": "2026-11-19"
+          "checked": "2026-12-17"
         }
       ],
       "addedAt": "2026-11-07",
-      "verifiedAt": "2026-11-19",
+      "verifiedAt": "2026-12-17",
       "reportCount": 0,
       "hasConflict": false
     },
