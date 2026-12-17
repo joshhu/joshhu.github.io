@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "apps": [
     {
       "id": "115-browser",
@@ -1841,11 +1841,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: atok-passport (native)",
           "type": "aggregator",
-          "checked": "2026-11-24"
+          "checked": "2026-12-18"
         }
       ],
       "addedAt": "2026-11-09",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2072,11 +2072,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Amazon/AWSVPNClient/6.3.1/Amazon.AWSVPNClient.installer.yaml",
           "title": "winget manifest 6.3.1: arm64 installer AWS_VPN_Client_ARM64.msi",
           "type": "release",
-          "checked": "2026-11-24"
+          "checked": "2026-12-18"
         }
       ],
       "addedAt": "2026-11-24",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4659,11 +4659,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: dingtalk (emulation, from 7.6.45)",
           "type": "aggregator",
-          "checked": "2026-11-24"
+          "checked": "2026-12-18"
         }
       ],
       "addedAt": "2026-11-10",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5282,7 +5282,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "2.0.0.3364",
+      "version": "2.1.0.3791",
       "homepage": "https://www.elgato.com/s/downloads",
       "summary": {
         "en": "Elgato capture and camera app with a separate arm64 MSIX package.",
@@ -5300,14 +5300,14 @@
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Elgato/Studio/2.0.0.3364/Elgato.Studio.installer.yaml",
-          "title": "winget manifest 2.0.0.3364: Elgato.Studio_2.0.0.3364_arm64.msix",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Elgato/Studio/2.1.0.3791/Elgato.Studio.installer.yaml",
+          "title": "winget manifest 2.1.0.3791: Elgato.Studio_2.1.0.3791_arm64.msix",
           "type": "release",
-          "checked": "2026-11-24"
+          "checked": "2026-12-18"
         }
       ],
       "addedAt": "2026-11-12",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5349,7 +5349,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "3.4.0.4650",
+      "version": "3.5.0.5259",
       "homepage": "https://www.elgato.com/s/downloads",
       "summary": {
         "en": "Elgato audio mixing app for streamers with a separate arm64 MSIX package.",
@@ -5367,14 +5367,14 @@
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Elgato/WaveLink/3.4.0.4650/Elgato.WaveLink.installer.yaml",
-          "title": "winget manifest 3.4.0.4650: Elgato.WaveLink_3.4.0.4650_arm64.msix",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/Elgato/WaveLink/3.5.0.5259/Elgato.WaveLink.installer.yaml",
+          "title": "winget manifest 3.5.0.5259: Elgato.WaveLink_3.5.0.5259_arm64.msix",
           "type": "release",
-          "checked": "2026-11-24"
+          "checked": "2026-12-18"
         }
       ],
       "addedAt": "2026-11-12",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5387,7 +5387,7 @@
       "scope": "rtx-spark",
       "maturity": "community",
       "confidence": "low",
-      "version": "v0.2.0",
+      "version": "v1.0.0",
       "homepage": "https://github.com/BenGoldfeder17/Emerald",
       "summary": {
         "en": "Local LLM inference platform with a prebuilt Windows ARM64 zip, measured by its author on an RTX Spark (N1X) laptop.",
@@ -5395,24 +5395,24 @@
       },
       "caveats": [
         {
-          "en": "All measurements come from one laptop and are self-reported by the author; no independent verification.",
-          "zh-TW": "所有測量皆來自同一台筆電，由作者自行回報，未經獨立驗證。"
+          "en": "Most measurements come from one laptop and are self-reported by the author; community runs on other N1X laptops are linked but not independently verified.",
+          "zh-TW": "多數測量來自同一台筆電，由作者自行回報；README 連結了其他 N1X 筆電上的社群測試，但未經獨立驗證。"
         },
         {
-          "en": "Executables are not code-signed; some models are unavailable on ARM64.",
-          "zh-TW": "執行檔未經程式碼簽署；部分模型在 ARM64 上無法使用。"
+          "en": "Executables are not code-signed, so Windows may warn; v1.0.0 ships a single model (Qwen4-35B-A3B).",
+          "zh-TW": "執行檔未經程式碼簽署，Windows 可能出現警告；v1.0.0 僅附單一模型（Qwen4-35B-A3B）。"
         }
       ],
       "evidence": [
         {
           "url": "https://github.com/BenGoldfeder17/Emerald",
-          "title": "Emerald README: emerald-v0.2.0-windows-arm64.zip, tested on RTX Spark N1X",
+          "title": "Emerald README: emerald-v1.0.0-windows-arm64.zip, tested on RTX Spark N1X",
           "type": "community",
-          "checked": "2026-11-24"
+          "checked": "2026-12-18"
         }
       ],
       "addedAt": "2026-11-24",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5557,6 +5557,40 @@
       "scope": "windows-on-arm",
       "addedAt": "2026-11-28",
       "verifiedAt": "2026-11-28",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "examdiff-pro",
+      "name": "ExamDiff Pro",
+      "vendor": "PrestoSoft LLC",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "17.0.2.9",
+      "homepage": "https://www.prestosoft.com",
+      "summary": {
+        "en": "File and folder comparison tool. The winget manifest lists an arm64 installer hosted by the vendor.",
+        "zh-TW": "檔案與資料夾比對工具，winget 清單提供廠商網站代管的 arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/PrestoSoft/ExamDiff/Pro/17.0.2.9/PrestoSoft.ExamDiff.Pro.installer.yaml",
+          "title": "winget manifest 17.0.2.9: edpro170_arm64_setup.exe",
+          "type": "release",
+          "checked": "2026-12-18"
+        }
+      ],
+      "addedAt": "2026-12-18",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6048,6 +6082,46 @@
       "hasConflict": false
     },
     {
+      "id": "tencent-foxmail",
+      "name": "Foxmail (腾讯)",
+      "vendor": "腾讯 (Tencent)",
+      "category": "communication",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "x64 7.2.25.331",
+      "homepage": "https://www.foxmail.com/",
+      "aliases": [
+        "Foxmail",
+        "腾讯火狐",
+        "騰訊 Foxmail",
+        "狐狸郵件"
+      ],
+      "summary": {
+        "en": "Linaro's Works on WoA record lists Foxmail 7.2.25.331 as working under emulation on Windows on Arm, validated by both Qualcomm and NVIDIA.",
+        "zh-TW": "Linaro 的 Works on WoA 紀錄指出 Foxmail 7.2.25.331 在 Windows on Arm 上以模擬方式可以運作，並經 Qualcomm 與 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "The vendor page could not be read from this network, and no native Arm64 build is documented. The Linaro record does not give test details, so the scope is kept at Windows on Arm.",
+          "zh-TW": "這次無法讀取原廠頁面，也沒有文件說明有原生 Arm64 版。Linaro 紀錄沒有測試細節，因此範圍維持為 Windows on Arm。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "type": "aggregator",
+          "checked": "2026-12-18",
+          "title": "Linaro Works on WoA：Foxmail 7.2.25.331 emulation，compatibility yes（qualcomm, nvidia）"
+        }
+      ],
+      "addedAt": "2026-12-18",
+      "verifiedAt": "2026-12-18",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "fudemame-28",
       "name": "Fudemame 28",
       "vendor": "Sourcenext",
@@ -6314,7 +6388,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "4.5.11",
+      "version": "4.6.6",
       "homepage": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "summary": {
         "en": "Download manager with a Windows arm64 setup installer.",
@@ -6332,14 +6406,14 @@
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/x/XiaoYouChR/GhostDownloader/4.5.11/XiaoYouChR.GhostDownloader.installer.yaml",
-          "title": "winget manifest 4.5.11: arm64 installer Ghost-Downloader-v4.5.11-Windows-arm64-Setup.exe",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/x/XiaoYouChR/GhostDownloader/4.6.6/XiaoYouChR.GhostDownloader.installer.yaml",
+          "title": "winget manifest 4.6.6: arm64 installer Ghost-Downloader-v4.6.6-Windows-arm64-Setup.exe",
           "type": "release",
-          "checked": "2026-11-24"
+          "checked": "2026-12-18"
         }
       ],
       "addedAt": "2026-11-24",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6541,6 +6615,40 @@
       "scope": "windows-on-arm",
       "addedAt": "2026-11-06",
       "verifiedAt": "2026-11-27",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "github-copilot-app",
+      "name": "GitHub Copilot",
+      "vendor": "GitHub, Inc.",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.8.0",
+      "homepage": "https://github.com/github/app",
+      "summary": {
+        "en": "GitHub Copilot desktop app. The winget manifest lists arm64 setup and MSI installers.",
+        "zh-TW": "GitHub Copilot 桌面應用程式，winget 清單提供 arm64 安裝程式與 MSI。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GitHub/CopilotApp/1.8.0/GitHub.CopilotApp.installer.yaml",
+          "title": "winget manifest 1.8.0: GitHub-Copilot-windows-arm64-setup.exe and .msi",
+          "type": "release",
+          "checked": "2026-12-18"
+        }
+      ],
+      "addedAt": "2026-12-18",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7864,7 +7972,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "x64 26.8.1",
+      "version": "x64 26.11.0",
       "homepage": "https://www.kakaocorp.com",
       "aliases": [
         "카카오톡",
@@ -7876,7 +7984,7 @@
       },
       "caveats": [
         {
-          "en": "No Arm64 build is listed. Linaro's catalog records it as working under emulation, but I did not test it on RTX Spark.",
+          "en": "No Arm64 build is listed in the Store manifest (x64 only). Linaro's catalog records it as working under emulation, but I did not test it on RTX Spark.",
           "zh-TW": "Store 未列出 Arm64 版本。Linaro 目錄記錄為轉譯可運作，但未在 RTX Spark 上實測。"
         },
         {
@@ -7887,13 +7995,13 @@
       "evidence": [
         {
           "url": "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XP9K178L5G0JQ0?Market=US&Locale=en-US",
-          "title": "Microsoft Store package manifest: 카카오톡 26.8.1.5315 (x64, x86 only)",
+          "title": "Microsoft Store package manifest: 카카오톡 (installers: x64 only, KakaoTalk_Setup.exe 26.11.0)",
           "type": "release",
-          "checked": "2026-11-11"
+          "checked": "2026-12-18"
         }
       ],
       "addedAt": "2026-11-04",
-      "verifiedAt": "2026-11-11",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7978,7 +8086,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "2.5.2",
+      "version": "2.10.1",
       "homepage": "https://moonshotai.github.io/kimi-code/",
       "summary": {
         "en": "Moonshot AI (China) coding agent CLI with a win32-arm64 binary on the vendor site.",
@@ -7992,14 +8100,14 @@
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/MoonshotAI/KimiCodeCLI/2.5.2/MoonshotAI.KimiCodeCLI.installer.yaml",
-          "title": "winget manifest 2.5.2: kimi-code-win32-arm64.exe",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/MoonshotAI/KimiCodeCLI/2.10.1/MoonshotAI.KimiCodeCLI.installer.yaml",
+          "title": "winget manifest 2.10.1: kimi-code-win32-arm64.exe",
           "type": "release",
-          "checked": "2026-11-24"
+          "checked": "2026-12-18"
         }
       ],
       "addedAt": "2026-11-12",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9987,11 +10095,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/mpv-player/mpv-CI/MSVC/0.42.0/mpv-player.mpv-CI.MSVC.installer.yaml",
           "title": "winget manifest 0.42.0: arm64 installer mpv-v0.42.0-aarch64-pc-windows-msvc.zip",
           "type": "release",
-          "checked": "2026-11-24"
+          "checked": "2026-12-18"
         }
       ],
       "addedAt": "2026-11-24",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10527,6 +10635,44 @@
       "hasConflict": false
     },
     {
+      "id": "notepad4",
+      "name": "Notepad4",
+      "vendor": "Zufu Liu",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "medium",
+      "version": "26.12r6496",
+      "homepage": "https://github.com/zufuliu/notepad4",
+      "summary": {
+        "en": "Lightweight, fast Notepad-style text and code editor. The winget manifest lists ARM64 zip builds.",
+        "zh-TW": "輕量快速的記事本風格文字與程式碼編輯器，winget 清單提供 ARM64 zip 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Community project; the Arm64 zip is a portable build.",
+          "zh-TW": "社群專案；Arm64 為免安裝 zip 版本。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/z/zufuliu/notepad4/26.12r6496/zufuliu.notepad4.installer.yaml",
+          "title": "winget manifest 26.12r6496: Notepad4_HD_en_ARM64 zip",
+          "type": "release",
+          "checked": "2026-12-18"
+        }
+      ],
+      "addedAt": "2026-12-18",
+      "verifiedAt": "2026-12-18",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "notion",
       "name": "Notion",
       "vendor": "Notion Labs",
@@ -10813,13 +10959,13 @@
       "evidence": [
         {
           "url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/Obsidian/Obsidian",
-          "title": "winget manifest: Obsidian",
+          "title": "winget manifest: Obsidian 1.15.1 (arm64 installer listed)",
           "type": "release",
-          "checked": "2026-11-22"
+          "checked": "2026-12-18"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11127,6 +11273,40 @@
       ],
       "addedAt": "2026-11-07",
       "verifiedAt": "2026-12-17",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "openhashtab",
+      "name": "OpenHashTab",
+      "vendor": "namazso",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "3.2.0",
+      "homepage": "https://github.com/namazso/OpenHashTab",
+      "summary": {
+        "en": "File hash checker in the Explorer properties dialog. The winget manifest lists arm64 MSI installers.",
+        "zh-TW": "檔案內容頁籤中的雜湊值檢查工具，winget 清單提供 arm64 MSI 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/n/namazso/OpenHashTab/3.2.0/namazso.OpenHashTab.installer.yaml",
+          "title": "winget manifest 3.2.0: arm64 MSI installers",
+          "type": "release",
+          "checked": "2026-12-18"
+        }
+      ],
+      "addedAt": "2026-12-18",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12341,11 +12521,11 @@
           "url": "https://github.com/LGCMcn/pyarrow-windows-arm64-cuda",
           "title": "README: PyArrow 26.0.1 Windows ARM64 CUDA build, tested on RTX Spark N1X",
           "type": "community",
-          "checked": "2026-11-22"
+          "checked": "2026-12-18"
         }
       ],
       "addedAt": "2026-11-22",
-      "verifiedAt": "2026-11-22",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12443,6 +12623,44 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "qbittorrent",
+      "name": "qBittorrent",
+      "vendor": "The qBittorrent project",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 4.5.2",
+      "homepage": "https://www.qbittorrent.org",
+      "summary": {
+        "en": "BitTorrent client. Linaro's Works on WoA lists it as running under emulation.",
+        "zh-TW": "BitTorrent 用戶端，Linaro Works on WoA 記錄為以模擬方式執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Based on one Linaro record from 2026-03-02 for version 4.5.2; newer versions were not checked.",
+          "zh-TW": "僅依 Linaro 於 2026-03-02 對 4.5.2 版的一筆記錄，未確認較新版本。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://worksonwoa.com/en/applications/qbittorrent/",
+          "title": "Works on WoA: qBittorrent (4.5.2, emulation)",
+          "type": "aggregator",
+          "checked": "2026-12-18"
+        }
+      ],
+      "addedAt": "2026-12-18",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -14175,6 +14393,53 @@
       "hasConflict": false
     },
     {
+      "id": "sparkhelper",
+      "name": "SparkHelper",
+      "vendor": "SuperDistance (community)",
+      "category": "utility",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "version": "0.3.6",
+      "homepage": "https://github.com/SuperDistance/SparkHelper",
+      "aliases": [
+        "Spark Helper"
+      ],
+      "summary": {
+        "en": "Community tray app and CLI for RTX Spark laptops: power profiles, sustained-performance modes and live sensors, shipped as a native Windows Arm64 zip.",
+        "zh-TW": "社群製作的 RTX Spark 筆電系統匣程式與命令列工具：電源設定檔、持續效能模式與即時感測器，以原生 Windows Arm64 壓縮檔發行。"
+      },
+      "caveats": [
+        {
+          "en": "Self-reported by one developer and validated only on the HP OmniBook X 14-ks000; sustained-performance control is experimental and tied to that model's BIOS.",
+          "zh-TW": "僅為單一開發者自述，且只在 HP OmniBook X 14-ks000 上驗證；持續效能控制屬實驗性質，並綁定該機型的 BIOS。"
+        },
+        {
+          "en": "Not code-signed, so Windows may warn on first launch. Distributed as a zip, with no installer.",
+          "zh-TW": "未經程式碼簽章，首次執行時 Windows 可能出現警告。以壓縮檔發行，沒有安裝程式。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/SuperDistance/SparkHelper",
+          "title": "SparkHelper README: Windows 11 on Arm64 tray app for RTX Spark (N1X) laptops, developed on HP OmniBook X 14-ks000",
+          "type": "community",
+          "checked": "2026-12-18"
+        },
+        {
+          "url": "https://github.com/SuperDistance/SparkHelper/releases",
+          "title": "Release v0.3.6: SparkHelper-0.3.6-win-arm64.zip and -fx.zip",
+          "type": "release",
+          "checked": "2026-12-18"
+        }
+      ],
+      "addedAt": "2026-12-18",
+      "verifiedAt": "2026-12-18",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "sparkle-llm-engine",
       "name": "Sparkle",
       "vendor": "thelogicalgate (community)",
@@ -14200,6 +14465,10 @@
         {
           "en": "Early version 0.1.0; the repository states it targets the RTX Spark (GB10, sm_121) GPU only.",
           "zh-TW": "早期版本 0.1.0；儲存庫說明僅針對 RTX Spark（GB10、sm_121）GPU。"
+        },
+        {
+          "en": "The README uses a <version> placeholder in file names and lists no release, so version 0.1.0 is not confirmed by the source.",
+          "zh-TW": "README 的檔名使用 <version> 佔位符且未列出任何發行版本，因此 0.1.0 版本號未獲來源證實。"
         }
       ],
       "evidence": [
@@ -14207,11 +14476,11 @@
           "url": "https://github.com/thelogicalgate/sparkle",
           "title": "Sparkle README: native win-arm64 Setup and zip, benchmarks measured on RTX Spark N1X",
           "type": "community",
-          "checked": "2026-11-23"
+          "checked": "2026-12-18"
         }
       ],
       "addedAt": "2026-11-23",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -14410,11 +14679,11 @@
           "url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/Valve/Steam",
           "title": "winget manifest: Steam",
           "type": "release",
-          "checked": "2026-11-23"
+          "checked": "2026-12-18"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -15587,20 +15856,20 @@
           "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
         },
         {
-          "en": "The manifest's Arm64 file is 1.14.9 while the manifest version is 1.14.15, so the newest Arm64 build is unconfirmed.",
-          "zh-TW": "資訊清單的 Arm64 檔案為 1.14.9，而清單版本為 1.14.15，最新的 Arm64 版本尚未確認。"
+          "en": "The newest manifest (1.14.18) still points its Arm64 file at 1.14.9, so the newest Arm64 build is unconfirmed.",
+          "zh-TW": "最新資訊清單（1.14.18）的 Arm64 檔案仍為 1.14.9，最新的 Arm64 版本尚未確認。"
         }
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/appmakes/Typora/1.14.15/appmakes.Typora.installer.yaml",
-          "title": "winget manifest: appmakes.Typora 1.14.15 (arm64 installer typora-setup-arm64-1.14.9.exe)",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/appmakes/Typora/1.14.18/appmakes.Typora.installer.yaml",
+          "title": "winget manifest: appmakes.Typora 1.14.18 (arm64 installer typora-setup-arm64-1.14.9.exe)",
           "type": "release",
-          "checked": "2026-11-21"
+          "checked": "2026-12-18"
         }
       ],
       "addedAt": "2026-11-10",
-      "verifiedAt": "2026-11-21",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -15898,6 +16167,40 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "vassal",
+      "name": "VASSAL",
+      "vendor": "vassalengine.org",
+      "category": "game",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "3.8.4",
+      "homepage": "https://vassalengine.org",
+      "summary": {
+        "en": "Board game engine. The winget manifest lists a windows-aarch64 installer.",
+        "zh-TW": "桌上遊戲引擎，winget 清單提供 windows-aarch64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/vassalengine/VASSAL/3.8.4/vassalengine.VASSAL.installer.yaml",
+          "title": "winget manifest 3.8.4: VASSAL-3.8.4-windows-aarch64.exe",
+          "type": "release",
+          "checked": "2026-12-18"
+        }
+      ],
+      "addedAt": "2026-12-18",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16414,6 +16717,84 @@
       ],
       "addedAt": "2026-11-27",
       "verifiedAt": "2026-11-27",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "vulkan-runtime",
+      "name": "Vulkan Runtime",
+      "vendor": "LunarG Inc.",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.4.370.0",
+      "homepage": "https://vulkan.lunarg.com",
+      "summary": {
+        "en": "Vulkan loader runtime for Windows. The winget manifest lists a native Arm64 installer.",
+        "zh-TW": "Windows 版 Vulkan 載入器執行階段，winget 清單提供原生 Arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Having a Vulkan loader does not mean the installed GPU driver exposes Vulkan; this was not checked on RTX Spark.",
+          "zh-TW": "有 Vulkan 載入器不代表已安裝的 GPU 驅動程式支援 Vulkan，未在 RTX Spark 上確認。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/KhronosGroup/VulkanRT/1.4.370.0/KhronosGroup.VulkanRT.installer.yaml",
+          "title": "winget manifest 1.4.370.0: VulkanRT-ARM64 installer",
+          "type": "release",
+          "checked": "2026-12-18"
+        }
+      ],
+      "addedAt": "2026-12-18",
+      "verifiedAt": "2026-12-18",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "vulkan-sdk",
+      "name": "Vulkan SDK",
+      "vendor": "LunarG Inc.",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.4.370.0",
+      "homepage": "https://vulkan.lunarg.com/sdk/home#windows",
+      "summary": {
+        "en": "Vulkan development kit. The winget manifest lists a native Arm64 installer, and Linaro records a native build.",
+        "zh-TW": "Vulkan 開發套件，winget 清單提供原生 Arm64 安裝程式，Linaro 也記錄為原生。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/KhronosGroup/VulkanSDK/1.4.370.0/KhronosGroup.VulkanSDK.installer.yaml",
+          "title": "winget manifest 1.4.370.0: vulkansdk-windows-ARM64 installer",
+          "type": "release",
+          "checked": "2026-12-18"
+        },
+        {
+          "url": "https://worksonwoa.com/en/applications/vulkansdk/",
+          "title": "Works on WoA: Vulkan SDK (1.3.290.0+ native)",
+          "type": "aggregator",
+          "checked": "2026-12-18"
+        }
+      ],
+      "addedAt": "2026-12-18",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -17014,6 +17395,44 @@
       ],
       "addedAt": "2026-11-20",
       "verifiedAt": "2026-12-15",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "winscp",
+      "name": "WinSCP",
+      "vendor": "Martin Prikryl",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 6.1.2",
+      "homepage": "https://winscp.net",
+      "summary": {
+        "en": "SFTP, FTP and SCP client. Linaro's Works on WoA lists it as running under emulation.",
+        "zh-TW": "SFTP、FTP 與 SCP 用戶端，Linaro Works on WoA 記錄為以模擬方式執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Based on one Linaro record from 2026-03-02 for version 6.1.2; newer versions were not checked.",
+          "zh-TW": "僅依 Linaro 於 2026-03-02 對 6.1.2 版的一筆記錄，未確認較新版本。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://worksonwoa.com/en/applications/winscp/",
+          "title": "Works on WoA: WinSCP (6.1.2, emulation)",
+          "type": "aggregator",
+          "checked": "2026-12-18"
+        }
+      ],
+      "addedAt": "2026-12-18",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -17714,7 +18133,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "10.0.7",
+      "version": "10.0.11",
       "homepage": "https://www.zotero.org",
       "summary": {
         "en": "Reference manager with an arm64 Windows installer published on download.zotero.org.",
@@ -17728,14 +18147,14 @@
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DigitalScholar/Zotero/10.0.7/DigitalScholar.Zotero.installer.yaml",
-          "title": "winget manifest 10.0.7: Zotero-10.0.7_arm64_setup.exe",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DigitalScholar/Zotero/10.0.11/DigitalScholar.Zotero.installer.yaml",
+          "title": "winget manifest 10.0.11: Zotero-10.0.11_arm64_setup.exe",
           "type": "release",
-          "checked": "2026-11-23"
+          "checked": "2026-12-18"
         }
       ],
       "addedAt": "2026-11-04",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -17974,6 +18393,46 @@
       "hasConflict": false
     },
     {
+      "id": "alipay-security-control",
+      "name": "支付宝安全控件 (Alipay Security Control)",
+      "vendor": "支付宝支付科技有限公司 (Alipay)",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x86/x64 5.1.0.375",
+      "homepage": "https://110.alipay.com/sc/aliedit/intro.htm",
+      "aliases": [
+        "支付寶安全控件",
+        "支付宝安全控件",
+        "Alipay Security Control",
+        "aliedit"
+      ],
+      "summary": {
+        "en": "Linaro's Works on WoA record lists the Alipay Security Control (5.1.0.375, the browser password-entry plug-in) as working under emulation on Windows on Arm.",
+        "zh-TW": "Linaro 的 Works on WoA 紀錄指出，支付寶安全控件（5.1.0.375，瀏覽器密碼輸入元件）在 Windows on Arm 上以模擬方式可以運作。"
+      },
+      "caveats": [
+        {
+          "en": "Based on one aggregator record; the vendor page could not be read from this network. It is an x86/x64 build with no Arm64 version, and browser support for the plug-in may vary.",
+          "zh-TW": "僅依單一彙整紀錄，這次無法讀取原廠頁面。它是 x86/x64 版本，沒有 Arm64 版，瀏覽器支援情形可能不同。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "type": "aggregator",
+          "checked": "2026-12-18",
+          "title": "Linaro Works on WoA：支付宝安全控件 5.1.0.375 emulation，compatibility yes（Qualcomm 驗證）"
+        }
+      ],
+      "addedAt": "2026-12-18",
+      "verifiedAt": "2026-12-18",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "chewing-tsf",
       "name": "新酷音輸入法 (Windows)",
       "vendor": "Chewing 專案",
@@ -18008,6 +18467,52 @@
       ],
       "addedAt": "2026-11-15",
       "verifiedAt": "2026-12-04",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "iqiyi",
+      "name": "爱奇艺 (iQIYI)",
+      "vendor": "爱奇艺 (iQIYI)",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "12.12.5.890+",
+      "homepage": "https://www.iqiyi.com/",
+      "aliases": [
+        "愛奇藝",
+        "爱奇艺",
+        "iQIYI",
+        "爱奇艺UWP"
+      ],
+      "summary": {
+        "en": "Linaro's Works on WoA record lists the iQIYI desktop client (12.12.5.890) as native on Arm, and the Microsoft Store UWP edition ships an arm64 package.",
+        "zh-TW": "Linaro 的 Works on WoA 紀錄把愛奇藝桌面版（12.12.5.890）列為 Arm 原生；微軟商店的 UWP 版也提供 arm64 套件。"
+      },
+      "caveats": [
+        {
+          "en": "The sources do not say it was run on RTX Spark. Streaming of some titles depends on region and account, and the Store manifest only shows that an arm64 package exists, not how well it runs.",
+          "zh-TW": "來源沒有提到在 RTX Spark 上實測。部分片源依地區與帳號而異；商店資訊只能證明有 arm64 套件，不代表執行表現。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "type": "aggregator",
+          "checked": "2026-12-18",
+          "title": "Linaro Works on WoA：爱奇艺 (iQIYI) 12.12.5.890 native；UWP 12.9.1 native"
+        },
+        {
+          "url": "https://apps.microsoft.com/detail/9nblggh5wxnw",
+          "title": "微軟商店 9NBLGGH5WXNW 套件資訊（Installers 含 arm64）",
+          "type": "vendor",
+          "checked": "2026-12-18"
+        }
+      ],
+      "addedAt": "2026-12-18",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -18177,6 +18682,46 @@
         "Doubao Work",
         "豆包"
       ],
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "kingsoft-antivirus",
+      "name": "金山毒霸 (Kingsoft Antivirus)",
+      "vendor": "金山网络 (Kingsoft)",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 15.2025",
+      "homepage": "https://www.ijinshan.com/",
+      "aliases": [
+        "金山毒霸",
+        "金山毒霸 (Kingsoft Antivirus)",
+        "Kingsoft Antivirus",
+        "Duba"
+      ],
+      "summary": {
+        "en": "Linaro's Works on WoA record lists Kingsoft Antivirus (15.2025.1.0.030600.150) as working under emulation on Windows on Arm.",
+        "zh-TW": "Linaro 的 Works on WoA 紀錄指出，金山毒霸（15.2025.1.0.030600.150）在 Windows on Arm 上以模擬方式可以運作。"
+      },
+      "caveats": [
+        {
+          "en": "One aggregator record only; the vendor page could not be read from this network. Security software that uses kernel drivers may not work fully under emulation, and no native Arm64 build is documented.",
+          "zh-TW": "僅依單一彙整紀錄，這次無法讀取原廠頁面。使用核心驅動程式的防毒軟體在模擬下可能無法完整運作，也沒有文件說明有原生 Arm64 版。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "type": "aggregator",
+          "checked": "2026-12-18",
+          "title": "Linaro Works on WoA：金山毒霸 15.2025.1.0.030600.150 emulation，compatibility yes（Qualcomm 驗證）"
+        }
+      ],
+      "addedAt": "2026-12-18",
+      "verifiedAt": "2026-12-18",
       "reportCount": 0,
       "hasConflict": false
     }
