@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "apps": [
     {
       "id": "115-browser",
@@ -2737,11 +2737,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/BellSoft/LibericaJRE/21/21.0.13.0.3+5/BellSoft.LibericaJRE.21.installer.yaml",
           "title": "winget manifest 21.0.13.0.3+5: bellsoft-jre21.0.13.0.3+5-windows-aarch64.msi",
           "type": "release",
-          "checked": "2026-11-26"
+          "checked": "2026-12-19"
         }
       ],
       "addedAt": "2026-11-12",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5976,11 +5976,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/Fly-io/flyctl/0.5.8/Fly-io.flyctl.installer.yaml",
           "title": "winget manifest 0.5.8: flyctl_0.5.8_Windows_arm64.zip",
           "type": "release",
-          "checked": "2026-11-26"
+          "checked": "2026-12-19"
         }
       ],
       "addedAt": "2026-11-13",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6970,6 +6970,44 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-05",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "google-chrome-beta",
+      "name": "Google Chrome Beta",
+      "vendor": "Google",
+      "category": "browser",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "beta",
+      "confidence": "medium",
+      "version": "161.0.8219.4",
+      "homepage": "https://www.google.com/chrome/beta/",
+      "summary": {
+        "en": "Beta channel of Google Chrome; the winget manifest lists an ARM64 standalone enterprise MSI.",
+        "zh-TW": "Google Chrome 的 Beta 通道；winget 資訊清單列有 ARM64 獨立企業版 MSI。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/Chrome/Beta/161.0.8219.4/Google.Chrome.Beta.installer.yaml",
+          "title": "winget manifest 161.0.8219.4: googlechromebetastandaloneenterprise_arm64.msi",
+          "type": "release",
+          "checked": "2026-12-19"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9348,6 +9386,44 @@
       "hasConflict": false
     },
     {
+      "id": "microsoft-edge-beta",
+      "name": "Microsoft Edge Beta",
+      "vendor": "Microsoft",
+      "category": "browser",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "beta",
+      "confidence": "medium",
+      "version": "160.0.4443.27",
+      "homepage": "https://www.microsoft.com/edge/download/insider",
+      "summary": {
+        "en": "Beta channel of Microsoft Edge; the winget manifest lists an ARM64 enterprise MSI.",
+        "zh-TW": "Microsoft Edge 的 Beta 通道；winget 資訊清單列有 ARM64 企業版 MSI。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Edge/Beta/160.0.4443.27/Microsoft.Edge.Beta.installer.yaml",
+          "title": "winget manifest 160.0.4443.27: MicrosoftEdgeBetaEnterpriseARM64.msi",
+          "type": "release",
+          "checked": "2026-12-19"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "verifiedAt": "2026-12-19",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "edge-webdriver",
       "name": "Microsoft Edge WebDriver",
       "vendor": "Microsoft",
@@ -9356,7 +9432,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "158.0.4370.61",
+      "version": "159.0.4402.70",
       "homepage": "https://developer.microsoft.com/microsoft-edge/tools/webdriver/",
       "summary": {
         "en": "WebDriver for browser automation with Edge. The winget manifest lists edgedriver_arm64.zip.",
@@ -9370,14 +9446,52 @@
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/EdgeDriver/158.0.4370.61/Microsoft.EdgeDriver.installer.yaml",
-          "title": "winget manifest 158.0.4370.61: edgedriver_arm64.zip",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/EdgeDriver/159.0.4402.70/Microsoft.EdgeDriver.installer.yaml",
+          "title": "winget manifest 159.0.4402.70: edgedriver_arm64.zip",
           "type": "release",
-          "checked": "2026-12-06"
+          "checked": "2026-12-19"
         }
       ],
       "addedAt": "2026-12-06",
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-19",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "webview2-runtime",
+      "name": "Microsoft Edge WebView2 Runtime",
+      "vendor": "Microsoft",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "159.0.4402.70",
+      "homepage": "https://developer.microsoft.com/microsoft-edge/webview2/",
+      "summary": {
+        "en": "Runtime that many desktop apps use to show web content; the winget manifest lists an ARM64 installer.",
+        "zh-TW": "許多桌面應用程式用來顯示網頁內容的執行階段；winget 資訊清單列有 ARM64 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/EdgeWebView2Runtime/159.0.4402.70/Microsoft.EdgeWebView2Runtime.installer.yaml",
+          "title": "winget manifest 159.0.4402.70: MicrosoftEdgeWebView2RuntimeInstallerARM64.exe",
+          "type": "release",
+          "checked": "2026-12-19"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9643,11 +9757,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/msstore-cli/0.4.3/Microsoft.msstore-cli.installer.yaml",
           "title": "winget manifest 0.4.3: MSStoreCLI-win-arm64.zip",
           "type": "release",
-          "checked": "2026-11-25"
+          "checked": "2026-12-19"
         }
       ],
       "addedAt": "2026-11-25",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9778,6 +9892,44 @@
       ],
       "addedAt": "2026-11-16",
       "verifiedAt": "2026-12-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "mingit",
+      "name": "MinGit",
+      "vendor": "Git for Windows",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.56.1.2",
+      "homepage": "https://github.com/git-for-windows/git",
+      "summary": {
+        "en": "Minimal Git for Windows bundle for embedding in other tools; the release ships an arm64 zip.",
+        "zh-TW": "供其他工具內嵌使用的精簡版 Git for Windows；發行版提供 arm64 壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Git/MinGit/2.56.1.2/Git.MinGit.installer.yaml",
+          "title": "winget manifest 2.56.1.2: MinGit-2.56.1.2-arm64.zip",
+          "type": "release",
+          "checked": "2026-12-19"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9979,11 +10131,49 @@
           "url": "https://www.mozilla.org/en-US/firefox/all/desktop-release/",
           "title": "Firefox downloads",
           "type": "vendor",
-          "checked": "2026-12-14"
+          "checked": "2026-12-19"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-19",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "firefox-esr",
+      "name": "Mozilla Firefox ESR",
+      "vendor": "Mozilla",
+      "category": "browser",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "153.9.0",
+      "homepage": "https://www.mozilla.org/firefox/enterprise/",
+      "summary": {
+        "en": "Extended Support Release of Firefox; the winget manifest points to the win64-aarch64 installer.",
+        "zh-TW": "Firefox 延長支援版（ESR）；winget 資訊清單指向 win64-aarch64 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Mozilla/Firefox/ESR/153.9.0/Mozilla.Firefox.ESR.installer.yaml",
+          "title": "winget manifest 153.9.0: win64-aarch64 Firefox Setup 153.9.0esr.exe",
+          "type": "release",
+          "checked": "2026-12-19"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10477,11 +10667,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/n/Ngrok/Ngrok/3.39.13/Ngrok.Ngrok.installer.yaml",
           "title": "winget manifest 3.39.13: ngrok-v3-3.39.13-windows-arm64.zip",
           "type": "release",
-          "checked": "2026-12-06"
+          "checked": "2026-12-19"
         }
       ],
       "addedAt": "2026-12-06",
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11514,11 +11704,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/oxc-project/oxfmt/0.79.0/oxc-project.oxfmt.installer.yaml",
           "title": "winget manifest 0.79.0: oxfmt-aarch64-pc-windows-msvc.zip",
           "type": "release",
-          "checked": "2026-11-25"
+          "checked": "2026-12-19"
         }
       ],
       "addedAt": "2026-11-25",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11623,11 +11813,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/ChangemakerStudios/Papercut-SMTP/8.0.2/ChangemakerStudios.Papercut-SMTP.installer.yaml",
           "title": "winget manifest 8.0.2: PapercutSMTP-win-arm64-stable-Setup.exe",
           "type": "release",
-          "checked": "2026-11-26"
+          "checked": "2026-12-19"
         }
       ],
       "addedAt": "2026-11-12",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12269,11 +12459,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/PrivateInternetAccess/PrivateInternetAccess/3.8.0+08539/PrivateInternetAccess.PrivateInternetAccess.installer.yaml",
           "title": "winget manifest 3.8.0+08539: pia-windows-arm64-3.8-08539.exe",
           "type": "release",
-          "checked": "2026-11-25"
+          "checked": "2026-12-19"
         }
       ],
       "addedAt": "2026-11-25",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12585,11 +12775,11 @@
           "url": "https://www.python.org/downloads/windows/",
           "title": "Python downloads for Windows",
           "type": "vendor",
-          "checked": "2026-12-14"
+          "checked": "2026-12-19"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12724,11 +12914,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Alibaba/QoderCLI/1.1.80/Alibaba.QoderCLI.installer.yaml",
           "title": "winget manifest 1.1.80: qodercli-windows-arm64.zip",
           "type": "release",
-          "checked": "2026-11-25"
+          "checked": "2026-12-19"
         }
       ],
       "addedAt": "2026-11-11",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13296,11 +13486,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/BurntSushi/ripgrep/MSVC/16.0.0/BurntSushi.ripgrep.MSVC.installer.yaml",
           "title": "winget manifest 16.0.0: ripgrep-16.0.0-aarch64-pc-windows-msvc.zip",
           "type": "release",
-          "checked": "2026-11-25"
+          "checked": "2026-12-19"
         }
       ],
       "addedAt": "2026-11-25",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -14582,11 +14772,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SQLite/SQLite/3.54.0/SQLite.SQLite.installer.yaml",
           "title": "winget manifest 3.54.0: sqlite-tools-win-arm64-3540000.zip (released 2026-10-09)",
           "type": "release",
-          "checked": "2026-11-26"
+          "checked": "2026-12-19"
         }
       ],
       "addedAt": "2026-11-26",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -14649,11 +14839,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Starship/Starship/1.27.0/Starship.Starship.installer.yaml",
           "title": "winget manifest 1.27.0: arm64 installer starship-aarch64-pc-windows-msvc.msi",
           "type": "release",
-          "checked": "2026-11-24"
+          "checked": "2026-12-19"
         }
       ],
       "addedAt": "2026-11-24",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -14760,6 +14950,47 @@
       ],
       "addedAt": "2026-11-16",
       "verifiedAt": "2026-12-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "streamline-nx",
+      "name": "Streamline NX",
+      "vendor": "Ricoh",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "homepage": "https://www.ricoh.com/",
+      "aliases": [
+        "Ricoh Streamline NX",
+        "リコー"
+      ],
+      "summary": {
+        "en": "Ricoh print and device management software. Linaro lists it running under emulation, validated by NVIDIA.",
+        "zh-TW": "理光（Ricoh）的列印與裝置管理軟體。Linaro 列為透過模擬執行，並經 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "type": "aggregator",
+          "checked": "2026-12-19",
+          "title": "Linaro Works on WoA catalog: streamline-nx (emulation, NVIDIA-validated)"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -15548,6 +15779,48 @@
       "hasConflict": false
     },
     {
+      "id": "tera-term",
+      "name": "Tera Term",
+      "vendor": "Tera Term Project",
+      "category": "developer",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 5.4.0+",
+      "homepage": "https://github.com/TeraTermProject/teraterm",
+      "aliases": [
+        "TeraTerm",
+        "テラターム"
+      ],
+      "summary": {
+        "en": "Open-source terminal emulator widely used in Japan. Linaro lists the x64 build running under emulation (5.4.0 or later).",
+        "zh-TW": "日本廣泛使用的開源終端機模擬器。Linaro 列為 x64 版本透過模擬執行（5.4.0 以上）。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "type": "aggregator",
+          "checked": "2026-12-19",
+          "title": "Linaro Works on WoA catalog: teraterm (x64 emulation, from 5.4.0)"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "verifiedAt": "2026-12-19",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "terapad",
       "name": "Terapad",
       "vendor": "Tera-Net",
@@ -16237,11 +16510,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/vim/vim/9.2.1310/vim.vim.installer.yaml",
           "title": "winget manifest 9.2.1310: arm64 installer gvim_9.2.1310_arm64.exe",
           "type": "release",
-          "checked": "2026-11-24"
+          "checked": "2026-12-19"
         }
       ],
       "addedAt": "2026-11-24",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -17700,6 +17973,47 @@
       "hasConflict": false
     },
     {
+      "id": "youdao-dict",
+      "name": "Youdao Dict (有道词典)",
+      "vendor": "NetEase",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "homepage": "https://cidian.youdao.com/",
+      "aliases": [
+        "有道词典",
+        "有道詞典"
+      ],
+      "summary": {
+        "en": "Chinese–English dictionary app from NetEase. Linaro lists a native Arm64 build, validated by NVIDIA.",
+        "zh-TW": "網易有道的中英辭典程式。Linaro 列為原生 Arm64 版本，並經 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "type": "aggregator",
+          "checked": "2026-12-19",
+          "title": "Linaro Works on WoA catalog: youdao-dict (native, NVIDIA-validated)"
+        }
+      ],
+      "addedAt": "2026-12-19",
+      "verifiedAt": "2026-12-19",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "youdao-note",
       "name": "Youdao Note",
       "vendor": "NetEase",
@@ -17869,11 +18183,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Carvel/ytt/0.56.0/Carvel.ytt.installer.yaml",
           "title": "winget manifest 0.56.0: ytt-windows-arm64.exe",
           "type": "release",
-          "checked": "2026-11-25"
+          "checked": "2026-12-19"
         }
       ],
       "addedAt": "2026-11-25",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-19",
       "reportCount": 0,
       "hasConflict": false
     },
