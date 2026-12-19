@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "apps": [
     {
       "id": "115-browser",
@@ -142,11 +142,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: 23452345browser (native, 13.6, last updated 2026-03-02)",
           "type": "aggregator",
-          "checked": "2026-11-26"
+          "checked": "2026-12-20"
         }
       ],
       "addedAt": "2026-11-26",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -180,11 +180,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: 23452345ime (native, 7.9.1.835, last updated 2026-03-02)",
           "type": "aggregator",
-          "checked": "2026-11-26"
+          "checked": "2026-12-20"
         }
       ],
       "addedAt": "2026-11-26",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -409,11 +409,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: 360360securityguards (native, 11.5.0.100, last updated 2026-09-29)",
           "type": "aggregator",
-          "checked": "2026-11-25"
+          "checked": "2026-12-20"
         }
       ],
       "addedAt": "2026-11-25",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1050,11 +1050,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: ahnlab-v3-365-clinic (native, validated by NVIDIA, last updated 2026-09-29)",
           "type": "aggregator",
-          "checked": "2026-11-26"
+          "checked": "2026-12-20"
         }
       ],
       "addedAt": "2026-11-26",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1795,11 +1795,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: asuswebstorageclient (emulation, 6.17.1, last updated 2026-03-02)",
           "type": "aggregator",
-          "checked": "2026-11-25"
+          "checked": "2026-12-20"
         }
       ],
       "addedAt": "2026-11-25",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2534,6 +2534,44 @@
       "hasConflict": false
     },
     {
+      "id": "basalt-rtx-spark-scripts",
+      "name": "Basalt RTX Spark Scripts",
+      "vendor": "eavictor",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "version": "no release",
+      "homepage": "https://github.com/eavictor/Basalt-RTX-Spark-Scripts",
+      "summary": {
+        "en": "Community batch scripts that install the Basalt inference engine, download models and start a local server on an RTX Spark under Windows on Arm; the installer picks Basalt's windows-arm64 zip (Traditional Chinese guide).",
+        "zh-TW": "社群提供的批次檔，可在 Windows on Arm 的 RTX Spark 上安裝 Basalt 推論引擎、下載模型並啟動本機伺服器；安裝程式會選用 Basalt 的 windows-arm64 壓縮檔（繁體中文說明）。"
+      },
+      "caveats": [
+        {
+          "en": "Self-reported by one developer; the README gives memory figures taken from RTX Spark logs but no formal test matrix, and the repo has no releases.",
+          "zh-TW": "僅為單一開發者自述；README 提供取自 RTX Spark 記錄的記憶體數據，但沒有正式測試矩陣，儲存庫也沒有正式發行版。"
+        },
+        {
+          "en": "The scripts download Basalt, an ARM64 FFmpeg build and NVIDIA cuBLAS at install time. The x64 path is stated as untested.",
+          "zh-TW": "腳本會在安裝時下載 Basalt、ARM64 版 FFmpeg 與 NVIDIA cuBLAS。x64 路徑作者標明未實際測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/eavictor/Basalt-RTX-Spark-Scripts",
+          "title": "README: install, model download and server scripts for Basalt on RTX Spark (Windows on Arm)",
+          "type": "community",
+          "checked": "2026-12-20"
+        }
+      ],
+      "addedAt": "2026-12-20",
+      "verifiedAt": "2026-12-20",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "bat",
       "name": "bat",
       "vendor": "David Peter (sharkdp)",
@@ -3217,6 +3255,43 @@
       ],
       "addedAt": "2026-11-07",
       "verifiedAt": "2026-12-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "burp-suite",
+      "name": "Burp Suite",
+      "vendor": "PortSwigger",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2026.12.4",
+      "homepage": "https://portswigger.net/burp",
+      "aliases": [
+        "Burp"
+      ],
+      "summary": {
+        "en": "Web security testing toolkit. The winget manifest lists a separate Windows Arm64 installer next to the x64 one.",
+        "zh-TW": "網頁資安測試工具組。winget 資訊清單除 x64 外另列有 Windows Arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/PortSwigger/BurpSuite/2026.12.4/PortSwigger.BurpSuite.installer.yaml",
+          "title": "winget manifest 2026.12.4: WindowsArm64 installer (released 2026-12-16)",
+          "type": "release",
+          "checked": "2026-12-20"
+        }
+      ],
+      "addedAt": "2026-12-20",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5048,6 +5123,40 @@
       "hasConflict": false
     },
     {
+      "id": "duplicati",
+      "name": "Duplicati",
+      "vendor": "Duplicati",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.4.1.2",
+      "homepage": "https://duplicati.com",
+      "summary": {
+        "en": "Open-source encrypted backup client. The stable release ships a win-arm64 GUI MSI.",
+        "zh-TW": "開源的加密備份軟體。穩定版釋出 win-arm64 GUI MSI 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Duplicati/Duplicati/2.4.1.2/Duplicati.Duplicati.installer.yaml",
+          "title": "winget manifest 2.4.1.2: duplicati-2.4.1.2_stable win-arm64-gui.msi (released 2026-11-30)",
+          "type": "release",
+          "checked": "2026-12-20"
+        }
+      ],
+      "addedAt": "2026-12-20",
+      "verifiedAt": "2026-12-20",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "dust",
       "name": "dust",
       "vendor": "bootandy",
@@ -5173,6 +5282,48 @@
         "FC 26",
         "EA FC 26"
       ],
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "easyconnect",
+      "name": "EasyConnect",
+      "vendor": "Sangfor Technologies",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "7.6.7.201+",
+      "homepage": "https://www.sangfor.com",
+      "summary": {
+        "en": "Corporate SSL VPN client from Sangfor, common on Chinese enterprise networks. Linaro's Works on WoA data lists it as native Arm64, validated by Qualcomm and NVIDIA.",
+        "zh-TW": "深信服的企業 SSL VPN 用戶端，常見於中國企業網路。Linaro 的 Works on WoA 資料列為原生 Arm64，並經 Qualcomm 與 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        },
+        {
+          "en": "VPN and network drivers depend on the server side and were not tested here.",
+          "zh-TW": "VPN 與網路驅動程式取決於伺服器端，此處未實測。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: easyconnect (native, from 7.6.7.201, last updated 2026-09-29)",
+          "type": "aggregator",
+          "checked": "2026-12-20"
+        }
+      ],
+      "addedAt": "2026-12-20",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5451,6 +5602,47 @@
       ],
       "addedAt": "2026-11-21",
       "verifiedAt": "2026-12-11",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "eudic",
+      "name": "Eudic",
+      "vendor": "Shanghai Qianyan Network Technology",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "14.2.1.0+",
+      "homepage": "https://www.eudic.net",
+      "aliases": [
+        "欧路词典"
+      ],
+      "summary": {
+        "en": "Dictionary and language-learning app popular in China. Linaro's Works on WoA data lists it as native Arm64, validated by Qualcomm and NVIDIA.",
+        "zh-TW": "在中國常用的辭典與語言學習軟體。Linaro 的 Works on WoA 資料列為原生 Arm64，並經 Qualcomm 與 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: eudic (native, from 14.2.1.0, last updated 2026-09-29)",
+          "type": "aggregator",
+          "checked": "2026-12-20"
+        }
+      ],
+      "addedAt": "2026-12-20",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7154,11 +7346,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: hancomofficeviewer (emulation, from 13.0.0.226)",
           "type": "aggregator",
-          "checked": "2026-11-24"
+          "checked": "2026-12-20"
         }
       ],
       "addedAt": "2026-11-24",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7715,6 +7907,51 @@
       "hasConflict": false
     },
     {
+      "id": "internet-sagiwall",
+      "name": "Internet SagiWall",
+      "vendor": "SagiWall (sagiwall.jp)",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 5.0.0",
+      "homepage": "https://www.sagiwall.jp",
+      "aliases": [
+        "詐欺ウォール"
+      ],
+      "summary": {
+        "en": "Japanese anti-fraud security software (詐欺ウォール). Linaro's Works on WoA data lists the x64 build as working under emulation.",
+        "zh-TW": "日本的防詐騙資安軟體（詐欺ウォール）。Linaro 的 Works on WoA 資料列為 x64 版在模擬下可運作。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        },
+        {
+          "en": "Security software that installs drivers or filters may behave differently; only the Linaro result was checked.",
+          "zh-TW": "安裝驅動程式或網路過濾的資安軟體行為可能不同，僅確認 Linaro 的結果。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: internetsagiwall (emulation, 5.0.0, last updated 2026-09-29)",
+          "type": "aggregator",
+          "checked": "2026-12-20"
+        }
+      ],
+      "addedAt": "2026-12-20",
+      "verifiedAt": "2026-12-20",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "jackett",
       "name": "Jackett",
       "vendor": "Jackett",
@@ -7959,11 +8196,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: JUST PDF 6 (emulation, from 6.1.1.0)",
           "type": "aggregator",
-          "checked": "2026-11-24"
+          "checked": "2026-12-20"
         }
       ],
       "addedAt": "2026-11-24",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9024,6 +9261,40 @@
       ],
       "addedAt": "2026-11-03",
       "verifiedAt": "2026-11-28",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "marktext",
+      "name": "MarkText",
+      "vendor": "MarkText",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "0.24.0",
+      "homepage": "https://github.com/marktext/marktext",
+      "summary": {
+        "en": "Markdown editor. The release lists a win-arm64 setup installer.",
+        "zh-TW": "Markdown 編輯器。釋出版本列有 win-arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/MarkText/MarkText/0.24.0/MarkText.MarkText.installer.yaml",
+          "title": "winget manifest 0.24.0: marktext-win-arm64-0.24.0-setup.exe (released 2026-12-01)",
+          "type": "release",
+          "checked": "2026-12-20"
+        }
+      ],
+      "addedAt": "2026-12-20",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10470,11 +10741,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: navermybox (native, from v3.0.7.125)",
           "type": "aggregator",
-          "checked": "2026-11-24"
+          "checked": "2026-12-20"
         }
       ],
       "addedAt": "2026-11-24",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10557,11 +10828,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: naverwhale (native, from 4.30.291.11)",
           "type": "aggregator",
-          "checked": "2026-11-24"
+          "checked": "2026-12-20"
         }
       ],
       "addedAt": "2026-11-10",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10959,6 +11230,48 @@
       ],
       "addedAt": "2026-11-27",
       "verifiedAt": "2026-11-27",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "nutstore",
+      "name": "Nutstore",
+      "vendor": "Shanghai Yicun Network Technology",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 7.2.6",
+      "homepage": "https://www.jianguoyun.com",
+      "aliases": [
+        "坚果云",
+        "Jianguoyun"
+      ],
+      "summary": {
+        "en": "Chinese cloud sync and storage client (坚果云). Linaro's Works on WoA data lists the x64 build as working under emulation.",
+        "zh-TW": "中國雲端同步與儲存用戶端（坚果云）。Linaro 的 Works on WoA 資料列為 x64 版在模擬下可運作。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: nutstore (emulation, 7.2.6, last updated 2026-09-29)",
+          "type": "aggregator",
+          "checked": "2026-12-20"
+        }
+      ],
+      "addedAt": "2026-12-20",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -14397,11 +14710,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: sogou-pinyin-ime (native)",
           "type": "aggregator",
-          "checked": "2026-11-24"
+          "checked": "2026-12-20"
         }
       ],
       "addedAt": "2026-11-09",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16029,6 +16342,44 @@
       ],
       "addedAt": "2026-12-12",
       "verifiedAt": "2026-12-12",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "tortoisesvn",
+      "name": "TortoiseSVN",
+      "vendor": "TortoiseSVN",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.15.0.29830",
+      "homepage": "https://tortoisesvn.net",
+      "summary": {
+        "en": "Subversion client that integrates with Windows Explorer. The winget manifest lists an ARM64 MSI.",
+        "zh-TW": "整合於檔案總管的 Subversion 用戶端。winget 資訊清單列有 ARM64 MSI 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Shell-extension behaviour in Explorer on Arm64 was not tested here; only the existence of the ARM64 installer was checked.",
+          "zh-TW": "未實測檔案總管中的殼層擴充功能，僅確認有 ARM64 安裝檔。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TortoiseSVN/TortoiseSVN/1.15.0.29830/TortoiseSVN.TortoiseSVN.installer.yaml",
+          "title": "winget manifest 1.15.0.29830: TortoiseSVN-1.15.0.29830-ARM64 MSI (released 2026-10-08)",
+          "type": "release",
+          "checked": "2026-12-20"
+        }
+      ],
+      "addedAt": "2026-12-20",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -17851,11 +18202,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: wpsoffice (native, from 12.1.0.203)",
           "type": "aggregator",
-          "checked": "2026-11-24"
+          "checked": "2026-12-20"
         }
       ],
       "addedAt": "2026-11-09",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -17964,11 +18315,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: yayoiaccounting (emulation, from 29.3.1)",
           "type": "aggregator",
-          "checked": "2026-11-24"
+          "checked": "2026-12-20"
         }
       ],
       "addedAt": "2026-11-24",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -18078,6 +18429,47 @@
       "scope": "windows-on-arm",
       "addedAt": "2026-11-28",
       "verifiedAt": "2026-11-28",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "youku",
+      "name": "Youku",
+      "vendor": "Alibaba",
+      "category": "communication",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "9.2.60.100+",
+      "homepage": "https://www.youku.com",
+      "aliases": [
+        "优酷"
+      ],
+      "summary": {
+        "en": "Chinese video streaming client. Linaro's Works on WoA data lists it as native Arm64, validated by Qualcomm and NVIDIA.",
+        "zh-TW": "中國影音串流用戶端。Linaro 的 Works on WoA 資料列為原生 Arm64，並經 Qualcomm 與 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: youku (native, from 9.2.60.100, last updated 2026-09-29)",
+          "type": "aggregator",
+          "checked": "2026-12-20"
+        }
+      ],
+      "addedAt": "2026-12-20",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -18396,6 +18788,40 @@
       ],
       "addedAt": "2026-11-10",
       "verifiedAt": "2026-12-11",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "zig",
+      "name": "Zig",
+      "vendor": "Zig Software Foundation",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "0.17.1",
+      "homepage": "https://ziglang.org",
+      "summary": {
+        "en": "Systems programming language and toolchain. The release lists a zig-aarch64-windows zip.",
+        "zh-TW": "系統程式語言與工具鏈。官方釋出列有 zig-aarch64-windows 壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/z/zig/zig/0.17.1/zig.zig.installer.yaml",
+          "title": "winget manifest 0.17.1: zig-aarch64-windows-0.17.1.zip (released 2026-11-03)",
+          "type": "release",
+          "checked": "2026-12-20"
+        }
+      ],
+      "addedAt": "2026-12-20",
+      "verifiedAt": "2026-12-20",
       "reportCount": 0,
       "hasConflict": false
     },
