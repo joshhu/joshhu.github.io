@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "apps": [
     {
       "id": "115-browser",
@@ -626,6 +626,50 @@
       "hasConflict": false
     },
     {
+      "id": "adobe-audition",
+      "name": "Adobe Audition",
+      "vendor": "Adobe",
+      "category": "adobe",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "beta",
+      "confidence": "medium",
+      "version": "25.3+",
+      "homepage": "https://www.adobe.com/products/audition.html",
+      "summary": {
+        "en": "Adobe's audio editor has a native Windows on Arm build, announced as a public beta.",
+        "zh-TW": "Adobe 的音訊編輯軟體提供原生 Windows on Arm 版本，以公開測試版釋出。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Adobe's announcement is a July 2025 beta post, and users reported install problems. Check Creative Cloud for the current release status.",
+          "zh-TW": "Adobe 公告為 2025 年 7 月的測試版貼文，並有使用者回報安裝問題。目前發行狀態請查看 Creative Cloud。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://community.adobe.com/t5/audition-beta-discussions/now-in-beta-windows-on-arm-native-in-audition-beta/td-p/15434721",
+          "title": "Adobe community: Windows on ARM native in Audition (public beta, 2025-07-29)",
+          "type": "vendor",
+          "checked": "2026-12-21"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Adobe Audition 25.3, native, NVIDIA-validated",
+          "type": "aggregator",
+          "checked": "2026-12-21"
+        }
+      ],
+      "addedAt": "2026-12-21",
+      "verifiedAt": "2026-12-21",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "adobe-dng-converter",
       "name": "Adobe DNG Converter",
       "vendor": "Adobe",
@@ -656,6 +700,40 @@
       ],
       "addedAt": "2026-12-12",
       "verifiedAt": "2026-12-12",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "adobe-express",
+      "name": "Adobe Express",
+      "vendor": "Adobe",
+      "category": "adobe",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.1+",
+      "homepage": "https://apps.microsoft.com/detail/9p94lh3q1cp5",
+      "summary": {
+        "en": "Adobe's quick design and content app. Linaro lists a native Arm64 build validated by NVIDIA.",
+        "zh-TW": "Adobe 的快速設計與內容製作應用程式。Linaro 列為原生 Arm64 版本，並經 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Adobe Express 2.1.1.0, native, NVIDIA-validated",
+          "type": "aggregator",
+          "checked": "2026-12-21"
+        }
+      ],
+      "addedAt": "2026-12-21",
+      "verifiedAt": "2026-12-21",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1385,6 +1463,40 @@
       "hasConflict": false
     },
     {
+      "id": "amazon-prime-video",
+      "name": "Amazon Prime Video",
+      "vendor": "Amazon",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.0.148+",
+      "homepage": "https://apps.microsoft.com/detail/9p6rc76msmmj",
+      "summary": {
+        "en": "Amazon's streaming app for Windows. Linaro lists a native Arm64 build validated by NVIDIA.",
+        "zh-TW": "Amazon 的 Windows 串流影音應用程式。Linaro 列為原生 Arm64 版本，並經 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Amazon Prime Video 1.0.148.0, native, NVIDIA-validated",
+          "type": "aggregator",
+          "checked": "2026-12-21"
+        }
+      ],
+      "addedAt": "2026-12-21",
+      "verifiedAt": "2026-12-21",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "android-studio",
       "name": "Android Studio",
       "vendor": "Google",
@@ -1637,6 +1749,40 @@
       "hasConflict": false
     },
     {
+      "id": "apple-music",
+      "name": "Apple Music",
+      "vendor": "Apple",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.5.2+",
+      "homepage": "https://apps.microsoft.com/detail/9pfhdd62mxs1",
+      "summary": {
+        "en": "Apple's Windows music app. Linaro lists a native Arm64 build validated by NVIDIA.",
+        "zh-TW": "Apple 的 Windows 音樂應用程式。Linaro 列為原生 Arm64 版本，並經 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Apple Music 1.5.2.26, native, NVIDIA-validated",
+          "type": "aggregator",
+          "checked": "2026-12-21"
+        }
+      ],
+      "addedAt": "2026-12-21",
+      "verifiedAt": "2026-12-21",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "arc",
       "name": "Arc",
       "vendor": "The Browser Company",
@@ -1758,6 +1904,40 @@
       ],
       "addedAt": "2026-11-03",
       "verifiedAt": "2026-11-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "asana",
+      "name": "Asana",
+      "vendor": "Asana",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.3+",
+      "homepage": "https://asana.com/product",
+      "summary": {
+        "en": "Work-management desktop app. Linaro lists a native Arm64 build validated by NVIDIA.",
+        "zh-TW": "工作管理桌面應用程式。Linaro 列為原生 Arm64 版本，並經 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Asana 2.3.0, native, NVIDIA-validated",
+          "type": "aggregator",
+          "checked": "2026-12-21"
+        }
+      ],
+      "addedAt": "2026-12-21",
+      "verifiedAt": "2026-12-21",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2690,7 +2870,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
-      "version": "1.30.0+",
+      "version": "1.31.0+",
       "homepage": "https://github.com/bazelbuild/bazelisk",
       "summary": {
         "en": "Launcher for Bazel with a native bazelisk-windows-arm64.exe.",
@@ -2704,14 +2884,14 @@
       ],
       "evidence": [
         {
-          "url": "https://github.com/bazelbuild/bazelisk/releases/expanded_assets/v1.30.0",
-          "title": "Bazelisk v1.30.0 assets: bazelisk-windows-arm64.exe",
+          "url": "https://github.com/bazelbuild/bazelisk/releases/expanded_assets/v1.31.0",
+          "title": "Bazelisk v1.31.0 assets: bazelisk-windows-arm64.exe",
           "type": "release",
-          "checked": "2026-11-25"
+          "checked": "2026-12-21"
         }
       ],
       "addedAt": "2026-11-11",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-21",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3036,6 +3216,48 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "bocom-ebanking-assistant",
+      "name": "BOCOM E-Banking Assistant (交通银行网银助手)",
+      "vendor": "Bank of Communications",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 4.0.7",
+      "homepage": "https://pbank.95559.com.cn/personbank/newuserhelp1.html",
+      "aliases": [
+        "交通银行网银助手",
+        "交通銀行網銀助手"
+      ],
+      "summary": {
+        "en": "Bank of Communications' helper component for Chinese online banking. Linaro records it as running through emulation.",
+        "zh-TW": "交通銀行的網路銀行輔助元件（中國網銀）。Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: BOCOM EBanking Assistant 4.0.7.0, emulation",
+          "type": "aggregator",
+          "checked": "2026-12-21"
+        }
+      ],
+      "addedAt": "2026-12-21",
+      "verifiedAt": "2026-12-21",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3383,7 +3605,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "9.8.0.4213",
+      "version": "10.0.0+",
       "homepage": "https://www.capcut.com",
       "aliases": [
         "剪映"
@@ -3397,13 +3619,55 @@
       "evidence": [
         {
           "url": "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XP9KN75RRB9NHS?Market=US&Locale=en-US",
-          "title": "Microsoft Store package manifest: CapCut 9.8.0.4213 (arm64, x64)",
+          "title": "Microsoft Store package manifest: CapCut 10.0.0.4298 (arm64, x64)",
           "type": "release",
-          "checked": "2026-11-25"
+          "checked": "2026-12-21"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-21",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "ceb-ebanking-assistant",
+      "name": "CEB E-Banking Assistant (光大银行网银助手)",
+      "vendor": "China Everbright Bank",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 4.0.9",
+      "homepage": "https://www.cebbank.com/site/dzyx/grwsyx/xzzq/index.html",
+      "aliases": [
+        "光大银行网银助手",
+        "光大銀行網銀助手"
+      ],
+      "summary": {
+        "en": "China Everbright Bank's helper component for Chinese online banking. Linaro records it as running through emulation.",
+        "zh-TW": "中國光大銀行的網路銀行輔助元件（中國網銀）。Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: CEB EBanking Assistant 4.0.9.0, emulation",
+          "type": "aggregator",
+          "checked": "2026-12-21"
+        }
+      ],
+      "addedAt": "2026-12-21",
+      "verifiedAt": "2026-12-21",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7827,11 +8091,11 @@
           "url": "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9pd9bhglfc7h?Market=US&Locale=en-US",
           "title": "Microsoft Store package manifest: Inkscape (arm64, x64, x86)",
           "type": "release",
-          "checked": "2026-11-25"
+          "checked": "2026-12-21"
         }
       ],
       "addedAt": "2026-11-04",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-21",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12034,7 +12298,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
-      "version": "1.95.0+",
+      "version": "1.98.0+",
       "homepage": "https://github.com/oxc-project/oxc",
       "summary": {
         "en": "JavaScript and TypeScript linter with an aarch64-pc-windows-msvc build.",
@@ -12048,14 +12312,14 @@
       ],
       "evidence": [
         {
-          "url": "https://github.com/oxc-project/oxc/releases",
-          "title": "oxlint v1.93.0 release: oxlint-aarch64-pc-windows-msvc.zip",
+          "url": "https://github.com/oxc-project/oxc/releases/expanded_assets/oxlint_v1.98.0",
+          "title": "oxlint v1.98.0 release: oxlint-aarch64-pc-windows-msvc.zip",
           "type": "release",
-          "checked": "2026-11-26"
+          "checked": "2026-12-21"
         }
       ],
       "addedAt": "2026-11-11",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-21",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12990,11 +13254,11 @@
           "url": "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XPFNZKSKLBP7RJ?Market=US&Locale=en-US",
           "title": "Microsoft Store package manifest: PuTTY 0.85.0.0 (arm64 MSI)",
           "type": "release",
-          "checked": "2026-11-25"
+          "checked": "2026-12-21"
         }
       ],
       "addedAt": "2026-11-04",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-21",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -14100,7 +14364,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "1.5.3+",
+      "version": "1.5.5+",
       "homepage": "https://github.com/rustdesk/rustdesk",
       "summary": {
         "en": "Open-source remote desktop; the 1.5.3 release ships Windows aarch64 .exe and .msi installers.",
@@ -14119,19 +14383,19 @@
       "evidence": [
         {
           "url": "https://github.com/rustdesk/rustdesk/releases/latest",
-          "title": "RustDesk 1.5.3 release: rustdesk-1.5.3-aarch64.exe and rustdesk-1.5.3-aarch64.msi",
+          "title": "RustDesk 1.5.5 release: rustdesk-1.5.5-aarch64.exe and rustdesk-1.5.5-aarch64.msi",
           "type": "release",
-          "checked": "2026-11-26"
+          "checked": "2026-12-21"
         },
         {
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: rustdesk (native, validated by NVIDIA, last updated 2026-09-29)",
           "type": "aggregator",
-          "checked": "2026-11-26"
+          "checked": "2026-12-21"
         }
       ],
       "addedAt": "2026-11-26",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-21",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -14253,7 +14517,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
-      "version": "0.19.0+",
+      "version": "0.22.0+",
       "homepage": "https://github.com/mozilla/sccache",
       "summary": {
         "en": "Compiler cache for Rust, C and C++ with a Windows aarch64 release.",
@@ -14267,14 +14531,14 @@
       ],
       "evidence": [
         {
-          "url": "https://github.com/mozilla/sccache/releases/expanded_assets/v0.19.0",
-          "title": "sccache v0.19.0 assets: aarch64-pc-windows-msvc.zip",
+          "url": "https://github.com/mozilla/sccache/releases/expanded_assets/v0.22.0",
+          "title": "sccache v0.22.0 assets: aarch64-pc-windows-msvc.zip",
           "type": "release",
-          "checked": "2026-11-25"
+          "checked": "2026-12-21"
         }
       ],
       "addedAt": "2026-11-11",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-21",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -14325,7 +14589,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
-      "version": "3.8.2+",
+      "version": "3.8.4+",
       "homepage": "https://github.com/getsentry/sentry-cli",
       "summary": {
         "en": "Sentry command-line tool with a native Windows aarch64 executable.",
@@ -14339,14 +14603,14 @@
       ],
       "evidence": [
         {
-          "url": "https://github.com/getsentry/sentry-cli/releases/expanded_assets/3.8.2",
-          "title": "sentry-cli 3.8.2 assets: sentry-cli-Windows-aarch64.exe",
+          "url": "https://github.com/getsentry/sentry-cli/releases/expanded_assets/3.8.4",
+          "title": "sentry-cli 3.8.4 assets: sentry-cli-Windows-aarch64.exe",
           "type": "release",
-          "checked": "2026-11-25"
+          "checked": "2026-12-21"
         }
       ],
       "addedAt": "2026-11-11",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-21",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -15819,7 +16083,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
-      "version": "1.10.0+",
+      "version": "1.11.0+",
       "homepage": "https://github.com/temporalio/cli",
       "summary": {
         "en": "Temporal workflow command-line tool with windows_arm64 zip builds.",
@@ -15833,14 +16097,14 @@
       ],
       "evidence": [
         {
-          "url": "https://github.com/temporalio/cli/releases/expanded_assets/v1.10.0",
-          "title": "Temporal CLI v1.10.0 assets: temporal_cli_1.10.0_windows_arm64.zip",
+          "url": "https://github.com/temporalio/cli/releases/expanded_assets/v1.11.0",
+          "title": "Temporal CLI v1.11.0 assets: temporal_cli_1.11.0_windows_arm64.zip",
           "type": "release",
-          "checked": "2026-11-25"
+          "checked": "2026-12-21"
         }
       ],
       "addedAt": "2026-11-11",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-21",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16392,7 +16656,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
-      "version": "0.107.0+",
+      "version": "0.108.1+",
       "homepage": "https://github.com/TriliumNext/Trilium",
       "summary": {
         "en": "Hierarchical note-taking app with a Windows arm64 installer and zip.",
@@ -16406,14 +16670,14 @@
       ],
       "evidence": [
         {
-          "url": "https://github.com/TriliumNext/Trilium/releases/expanded_assets/v0.107.0",
-          "title": "TriliumNotes v0.107.0 assets: windows-arm64.exe and .zip",
+          "url": "https://github.com/TriliumNext/Trilium/releases/expanded_assets/v0.108.1",
+          "title": "TriliumNotes v0.108.1 assets: windows-arm64.exe and .zip",
           "type": "release",
-          "checked": "2026-11-25"
+          "checked": "2026-12-21"
         }
       ],
       "addedAt": "2026-11-11",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-21",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -17556,13 +17820,13 @@
       "evidence": [
         {
           "url": "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XPFCKBRNFZQ62G?Market=US&Locale=en-US",
-          "title": "Microsoft Store package manifest: 微信 4.2.0.53 (x64 only; older 3.9.12.54 is x86)",
+          "title": "Microsoft Store package manifest: 微信 4.2.1.11 (x64 only; older 3.9.12.54 is x86)",
           "type": "release",
-          "checked": "2026-11-25"
+          "checked": "2026-12-21"
         }
       ],
       "addedAt": "2026-11-04",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-21",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -18320,6 +18584,47 @@
       ],
       "addedAt": "2026-11-24",
       "verifiedAt": "2026-12-20",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "yayoi-payroll",
+      "name": "Yayoi Payroll (弥生給与)",
+      "vendor": "Yayoi",
+      "category": "productivity",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 27.0.1",
+      "homepage": "https://www.yayoi-kk.co.jp/",
+      "aliases": [
+        "弥生給与"
+      ],
+      "summary": {
+        "en": "Japanese payroll software from Yayoi. Linaro records it as running through emulation.",
+        "zh-TW": "弥生的日本薪資管理軟體。Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Yayoi Payroll 27.0.1, emulation",
+          "type": "aggregator",
+          "checked": "2026-12-21"
+        }
+      ],
+      "addedAt": "2026-12-21",
+      "verifiedAt": "2026-12-21",
       "reportCount": 0,
       "hasConflict": false
     },
