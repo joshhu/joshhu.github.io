@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "apps": [
     {
       "id": "115-browser",
@@ -1634,11 +1634,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/AntigravityIDE/2.8.0/Google.AntigravityIDE.installer.yaml",
           "title": "winget manifest 2.8.0: arm64 installer Antigravity%20IDE.exe",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-22"
         }
       ],
       "addedAt": "2026-11-13",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3724,7 +3724,7 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/kangfenmao/CherryStudio/2.2.3/kangfenmao.CherryStudio.installer.yaml",
           "title": "winget manifest 2.2.3: arm64 installer Cherry-Studio-2.2.3-win-arm64-setup.exe",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-22"
         }
       ],
       "caveats": [
@@ -3735,7 +3735,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-06",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3922,6 +3922,44 @@
       "hasConflict": false
     },
     {
+      "id": "clamav",
+      "name": "ClamAV",
+      "vendor": "Cisco Talos",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.5.5",
+      "homepage": "https://www.clamav.net",
+      "summary": {
+        "en": "Open-source antivirus engine and command-line scanner; the winget manifest lists a win.arm64 MSI.",
+        "zh-TW": "開源防毒引擎與命令列掃描工具；winget 清單提供 win.arm64 MSI。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Command-line scanner with no real-time protection by default.",
+          "zh-TW": "為命令列掃描工具，預設不提供即時防護。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cisco/ClamAV/1.5.5/Cisco.ClamAV.installer.yaml",
+          "title": "winget manifest 1.5.5: clamav-1.5.5.win.arm64.msi",
+          "type": "release",
+          "checked": "2026-12-22"
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "clash-nyanpasu",
       "name": "Clash Nyanpasu",
       "vendor": "libnyanpasu",
@@ -4085,7 +4123,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "1.1.3",
+      "version": "1.2.4",
       "homepage": "https://www.clouddrive2.com/",
       "summary": {
         "en": "Chinese cloud-drive manager that mounts cloud storage as local disks, with an Arm64 installer.",
@@ -4104,13 +4142,13 @@
       "evidence": [
         {
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/w/Waytech/CloudDrive2/1.0/Waytech.CloudDrive2.installer.yaml",
-          "title": "winget manifest: CloudDrive2Setup-Arm64-1.1.3.exe",
+          "title": "winget manifest: CloudDrive2Setup-Arm64-1.2.4.exe",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-22"
         }
       ],
       "addedAt": "2026-11-12",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6089,6 +6127,44 @@
       "hasConflict": false
     },
     {
+      "id": "expressvpn",
+      "name": "ExpressVPN",
+      "vendor": "Expressco Services, LLC",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "14.4.1",
+      "homepage": "https://www.expressvpn.com",
+      "summary": {
+        "en": "Consumer VPN client; the winget manifest lists a Windows arm64 installer from the vendor's download host.",
+        "zh-TW": "消費型 VPN 用戶端；winget 清單提供原廠下載主機上的 Windows arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "VPN clients install a network driver; connection and driver behavior were not tested.",
+          "zh-TW": "VPN 用戶端會安裝網路驅動程式；連線與驅動程式行為未測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/ExpressVPN/ExpressVPN/14.4.1+17600/ExpressVPN.ExpressVPN.installer.yaml",
+          "title": "winget manifest 14.4.1: expressvpn-windows-arm64-14.4.1.17600_release.exe",
+          "type": "release",
+          "checked": "2026-12-22"
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "ezpdf-editor",
       "name": "ezPDF Editor 3.0",
       "vendor": "Unidocs",
@@ -6188,11 +6264,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/Fastfetch-cli/Fastfetch/2.71.0/Fastfetch-cli.Fastfetch.installer.yaml",
           "title": "winget manifest 2.71.0: fastfetch-windows-aarch64.zip",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-22"
         }
       ],
       "addedAt": "2026-11-27",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6578,6 +6654,44 @@
       "hasConflict": false
     },
     {
+      "id": "freetube",
+      "name": "FreeTube",
+      "vendor": "FreeTube",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "0.26.1",
+      "homepage": "https://freetubeapp.io",
+      "summary": {
+        "en": "Privacy-oriented YouTube desktop client; the winget manifest lists an arm64 setup.",
+        "zh-TW": "注重隱私的 YouTube 桌面用戶端；winget 清單提供 arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "The installer file name carries a beta tag even though winget lists 0.26.1.",
+          "zh-TW": "安裝檔名稱帶有 beta 標記，但 winget 列為 0.26.1。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/f/FreeTube/FreeTube/0.26.1/FreeTube.FreeTube.installer.yaml",
+          "title": "winget manifest 0.26.1: freetube-0.26.1-beta-setup-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-22"
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "fudemame-28",
       "name": "Fudemame 28",
       "vendor": "Sourcenext",
@@ -6795,11 +6909,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Google/GeminiDesktop/1.21.1/Google.GeminiDesktop.installer.yaml",
           "title": "winget manifest 1.21.1: a separate arm64 GeminiSetup-1.21.1_uncompressed.exe on dl.google.com",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-22"
         }
       ],
       "addedAt": "2026-11-27",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7059,7 +7173,7 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GitHub/cli/2.106.0/GitHub.cli.installer.yaml",
           "title": "winget manifest 2.106.0: arm64 installer gh_2.106.0_windows_arm64.msi",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-22"
         }
       ],
       "caveats": [
@@ -7070,7 +7184,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-06",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7267,7 +7381,7 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GoLang/Go/1.27.4/GoLang.Go.installer.yaml",
           "title": "winget manifest 1.27.4: arm64 installer go1.27.4.windows-arm64.msi",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-22"
         }
       ],
       "caveats": [
@@ -7278,7 +7392,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-06",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7649,6 +7763,44 @@
       "hasConflict": false
     },
     {
+      "id": "helium-browser",
+      "name": "Helium",
+      "vendor": "imputnet",
+      "category": "browser",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "medium",
+      "version": "0.23.4.1",
+      "homepage": "https://helium.computer",
+      "summary": {
+        "en": "Chromium-based privacy browser for Windows; the winget manifest lists an arm64 installer.",
+        "zh-TW": "以 Chromium 為基礎、注重隱私的 Windows 瀏覽器；winget 清單提供 arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Community-built Chromium fork, not a Google product.",
+          "zh-TW": "由社群打造的 Chromium 分支，並非 Google 官方產品。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/ImputNet/Helium/0.23.4.1/ImputNet.Helium.installer.yaml",
+          "title": "winget manifest 0.23.4.1: helium_0.23.4.1_arm64-installer.exe",
+          "type": "release",
+          "checked": "2026-12-22"
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "helm",
       "name": "Helm",
       "vendor": "The Helm Authors",
@@ -7718,6 +7870,44 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-12",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "heroic-games-launcher",
+      "name": "Heroic Games Launcher",
+      "vendor": "Heroic Games Launcher",
+      "category": "game",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "medium",
+      "version": "2.22.4",
+      "homepage": "https://heroicgameslauncher.com",
+      "summary": {
+        "en": "Open-source launcher for Epic, GOG and Amazon game libraries; the winget manifest lists a Setup-arm64 installer.",
+        "zh-TW": "開源遊戲啟動器，可管理 Epic、GOG 與 Amazon 遊戲庫；winget 清單提供 Setup-arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "The launcher is native, but the games it installs are mostly x64 and run under Prism; anti-cheat titles may not start.",
+          "zh-TW": "啟動器為原生，但它安裝的遊戲多為 x64，需透過 Prism 執行；採用防作弊機制的遊戲可能無法啟動。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/HeroicGamesLauncher/HeroicGamesLauncher/2.22.4/HeroicGamesLauncher.HeroicGamesLauncher.installer.yaml",
+          "title": "winget manifest 2.22.4: Heroic-2.22.4-Setup-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-22"
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7986,6 +8176,40 @@
       ],
       "addedAt": "2026-12-07",
       "verifiedAt": "2026-12-07",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "imageglass",
+      "name": "ImageGlass",
+      "vendor": "Duong Dieu Phap",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "10.1.0.1221",
+      "homepage": "https://imageglass.org",
+      "summary": {
+        "en": "Lightweight image viewer; the winget manifest lists a win-arm64 MSIX package.",
+        "zh-TW": "輕量圖片檢視器；winget 清單提供 win-arm64 MSIX 套件。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DuongDieuPhap/ImageGlass/10.1.0.1221/DuongDieuPhap.ImageGlass.installer.yaml",
+          "title": "winget manifest 10.1.0.1221: ImageGlass_10.1.0.1221_win-arm64.msix",
+          "type": "release",
+          "checked": "2026-12-22"
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9156,6 +9380,44 @@
       "hasConflict": false
     },
     {
+      "id": "librewolf",
+      "name": "LibreWolf",
+      "vendor": "LibreWolf",
+      "category": "browser",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "medium",
+      "version": "162.0.1-1",
+      "homepage": "https://librewolf.net",
+      "summary": {
+        "en": "Privacy-focused Firefox fork; the winget manifest lists a windows-arm64 setup from the project's download host.",
+        "zh-TW": "注重隱私的 Firefox 衍生瀏覽器；winget 清單提供專案下載主機上的 windows-arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Community-maintained fork, not a Mozilla product.",
+          "zh-TW": "由社群維護的分支，並非 Mozilla 官方產品。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/LibreWolf/LibreWolf/162.0.1-1/LibreWolf.LibreWolf.installer.yaml",
+          "title": "winget manifest 162.0.1-1: librewolf-162.0.1-1-windows-arm64-setup.exe",
+          "type": "release",
+          "checked": "2026-12-22"
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "line",
       "name": "LINE",
       "vendor": "LY Corporation",
@@ -9465,6 +9727,44 @@
       "hasConflict": false
     },
     {
+      "id": "maa-assistant-arknights",
+      "name": "MAA Assistant Arknights",
+      "vendor": "MaaAssistantArknights",
+      "category": "game",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "medium",
+      "version": "6.23.5",
+      "homepage": "https://maa.plus",
+      "summary": {
+        "en": "Chinese community automation helper for the mobile game Arknights; the winget manifest lists a win-arm64 zip.",
+        "zh-TW": "針對手遊《明日方舟》的中國社群自動化輔助工具；winget 清單提供 win-arm64 壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Needs an Android emulator or device to connect to; emulator support on Arm was not tested.",
+          "zh-TW": "需連接 Android 模擬器或裝置；Arm 上的模擬器支援未測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/MaaAssistantArknights/MaaAssistantArknights/6.23.5/MaaAssistantArknights.MaaAssistantArknights.installer.yaml",
+          "title": "winget manifest 6.23.5: MAA-v6.23.5-win-arm64.zip",
+          "type": "release",
+          "checked": "2026-12-22"
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "mackie-drivers",
       "name": "Mackie Windows audio drivers",
       "vendor": "Mackie (LOUD Audio)",
@@ -9525,6 +9825,44 @@
       ],
       "addedAt": "2026-11-03",
       "verifiedAt": "2026-11-28",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "magpie",
+      "name": "Magpie",
+      "vendor": "Blinue",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "medium",
+      "version": "0.13.0",
+      "homepage": "https://github.com/Blinue/Magpie",
+      "summary": {
+        "en": "Popular Chinese-community window upscaler for games and apps; the winget manifest lists an ARM64 zip.",
+        "zh-TW": "在中文社群很受歡迎的視窗放大工具，常用於遊戲與應用程式；winget 清單提供 ARM64 壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Capture and upscaling rely on the GPU and graphics driver; behavior on RTX Spark was not tested.",
+          "zh-TW": "擷取與放大依賴 GPU 與顯示驅動程式；在 RTX Spark 上的表現未測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/Blinue/Magpie/0.13.0/Blinue.Magpie.installer.yaml",
+          "title": "winget manifest 0.13.0: Magpie-v0.13.0-ARM64.zip",
+          "type": "release",
+          "checked": "2026-12-22"
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9984,11 +10322,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/EdgeDriver/159.0.4402.70/Microsoft.EdgeDriver.installer.yaml",
           "title": "winget manifest 159.0.4402.70: edgedriver_arm64.zip",
           "type": "release",
-          "checked": "2026-12-19"
+          "checked": "2026-12-22"
         }
       ],
       "addedAt": "2026-12-06",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10487,7 +10825,7 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Anaconda/Miniconda3/py314_26.9.3-0/Anaconda.Miniconda3.installer.yaml",
           "title": "winget manifest py314_26.9.3-0: Miniconda3-py314_26.9.3-0-Windows-arm64.exe",
           "type": "release",
-          "checked": "2026-11-29"
+          "checked": "2026-12-22"
         },
         {
           "url": "https://forums.developer.nvidia.com/t/rtx-spark-getting-started-with-development/385976",
@@ -10504,7 +10842,7 @@
       ],
       "scope": "rtx-spark",
       "addedAt": "2026-11-06",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10973,6 +11311,44 @@
       "hasConflict": false
     },
     {
+      "id": "naps2",
+      "name": "NAPS2",
+      "vendor": "Cyanfish",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "8.6.1",
+      "homepage": "https://www.naps2.com",
+      "summary": {
+        "en": "Open-source document scanning app; the winget manifest lists a win-arm64 installer.",
+        "zh-TW": "開源文件掃描軟體；winget 清單提供 win-arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Scanner drivers (TWAIN, WIA, ESCL) come from the scanner maker and were not tested.",
+          "zh-TW": "掃描器驅動程式（TWAIN、WIA、ESCL）由掃描器廠商提供，未測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cyanfish/NAPS2/8.6.1/Cyanfish.NAPS2.installer.yaml",
+          "title": "winget manifest 8.6.1: naps2-8.6.1-win-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-22"
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "naver-mybox",
       "name": "Naver MyBox",
       "vendor": "Naver",
@@ -11202,11 +11578,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/n/Ngrok/Ngrok/3.39.13/Ngrok.Ngrok.installer.yaml",
           "title": "winget manifest 3.39.13: ngrok-v3-3.39.13-windows-arm64.zip",
           "type": "release",
-          "checked": "2026-12-19"
+          "checked": "2026-12-22"
         }
       ],
       "addedAt": "2026-12-06",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13560,7 +13936,7 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tencent/QQ/NT/9.9.33.52230/Tencent.QQ.NT.installer.yaml",
           "title": "winget manifest 9.9.33.52230: QQ_9.9.33_260813_arm64_01.exe",
           "type": "release",
-          "checked": "2026-11-26"
+          "checked": "2026-12-22"
         }
       ],
       "caveats": [
@@ -13571,7 +13947,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-05",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13752,6 +14128,44 @@
       ],
       "addedAt": "2026-12-07",
       "verifiedAt": "2026-12-07",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "qwen38-exl3-win-arm64-recipe",
+      "name": "Qwen3.8-Flash-Next EXL3 recipe for RTX Spark N1X",
+      "vendor": "mouwp2026",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "version": "source build",
+      "homepage": "https://github.com/mouwp2026/qwen3.8-flash-next-exl3-win-arm64",
+      "summary": {
+        "en": "Community recipe for running Qwen3.8-Flash-Next natively on Windows 11 ARM64 with CUDA on an RTX Spark N1X laptop (ExLlamaV3 and TabbyAPI forks), with the author's decode and prefill measurements.",
+        "zh-TW": "社群提供的食譜，可在 RTX Spark N1X 筆電的 Windows 11 ARM64 上以 CUDA 原生執行 Qwen3.8-Flash-Next（ExLlamaV3 與 TabbyAPI 分支），附作者實測的解碼與預填速度。"
+      },
+      "caveats": [
+        {
+          "en": "The README calls it experimental and validated on exactly one configuration; results are self-reported (86 tok/s decode on 2026-11-08).",
+          "zh-TW": "README 自稱為實驗性質，只在單一組態驗證；結果由作者自行回報（2026-11-08 解碼約 86 tok/s）。"
+        },
+        {
+          "en": "No prebuilt binaries or weights: you build the forked engine yourself (about 40 to 90 minutes) and the PQ table is not yet published.",
+          "zh-TW": "未提供預先編譯檔或權重：須自行建置分支引擎（約 40 至 90 分鐘），且 PQ 表尚未公開。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/mouwp2026/qwen3.8-flash-next-exl3-win-arm64",
+          "title": "README: experimental, validated on one RTX Spark N1X configuration, measured 86 tok/s decode on 2026-11-08, no releases",
+          "type": "community",
+          "checked": "2026-12-22"
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -15252,6 +15666,40 @@
       "hasConflict": false
     },
     {
+      "id": "splayer",
+      "name": "SPlayer",
+      "vendor": "imsyy",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "medium",
+      "version": "3.1.1",
+      "homepage": "https://github.com/SPlayer-Dev/SPlayer",
+      "summary": {
+        "en": "Chinese-community music player app; the winget manifest lists an arm64 setup.",
+        "zh-TW": "中文社群開發的音樂播放器；winget 清單提供 arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/imsyy/SPlayer/3.1.1/imsyy.SPlayer.installer.yaml",
+          "title": "winget manifest 3.1.1: SPlayer-3.1.1-arm64-setup.exe",
+          "type": "release",
+          "checked": "2026-12-22"
+        }
+      ],
+      "addedAt": "2026-12-22",
+      "verifiedAt": "2026-12-22",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "spotify",
       "name": "Spotify",
       "vendor": "Spotify",
@@ -16495,11 +16943,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Terramate/CLI/0.17.4/Terramate.CLI.installer.yaml",
           "title": "winget manifest 0.17.4: terramate_0.17.4_windows_arm64.zip",
           "type": "release",
-          "checked": "2026-11-26"
+          "checked": "2026-12-22"
         }
       ],
       "addedAt": "2026-11-12",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16904,11 +17352,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/vadimgrn/usbip-win2/0.9.8.1/vadimgrn.usbip-win2.installer.yaml",
           "title": "winget manifest 0.9.8.1: USBip-0.9.8.1-arm64.exe (released 2026-09-28)",
           "type": "release",
-          "checked": "2026-11-26"
+          "checked": "2026-12-22"
         }
       ],
       "addedAt": "2026-11-26",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -18021,7 +18469,7 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Mikrotik/Winbox/4.5/Mikrotik.Winbox.installer.yaml",
           "title": "winget manifest 4.5: download.mikrotik.com/.../WinBox_Windows_arm64.zip",
           "type": "release",
-          "checked": "2026-11-26"
+          "checked": "2026-12-22"
         }
       ],
       "caveats": [
@@ -18032,7 +18480,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-05",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -18952,11 +19400,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/z/ZhipuAI/ZCode/3.17.2/ZhipuAI.ZCode.installer.yaml",
           "title": "winget manifest 3.17.2: ZCode-3.17.2-win-arm64.exe",
           "type": "release",
-          "checked": "2026-11-26"
+          "checked": "2026-12-22"
         }
       ],
       "addedAt": "2026-11-12",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -19013,7 +19461,7 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OlegShparber/Zeal/0.9.2/OlegShparber.Zeal.installer.yaml",
           "title": "winget manifest 0.9.2: zeal-0.9.2-windows-arm64.msi",
           "type": "release",
-          "checked": "2026-11-26"
+          "checked": "2026-12-22"
         }
       ],
       "caveats": [
@@ -19024,7 +19472,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-05",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-22",
       "reportCount": 0,
       "hasConflict": false
     },
