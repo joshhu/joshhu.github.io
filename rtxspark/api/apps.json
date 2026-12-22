@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "apps": [
     {
       "id": "115-browser",
@@ -2678,7 +2678,7 @@
       "scope": "rtx-spark",
       "maturity": "community",
       "confidence": "low",
-      "version": "0.4.1-rtx-spark.2",
+      "version": "0.8.0-rtx-spark.2",
       "homepage": "https://github.com/SuperDistance/basalt-rtx-spark",
       "summary": {
         "en": "Community local LLM inference engine with a native Windows Arm64 CUDA (sm_121) build, measured by its author on an RTX Spark N1X laptop.",
@@ -2699,17 +2699,17 @@
           "url": "https://github.com/SuperDistance/basalt-rtx-spark",
           "title": "Basalt RTX Spark README: native Windows on Arm, RTX Spark N1X, CUDA sm_121",
           "type": "community",
-          "checked": "2026-11-27"
+          "checked": "2026-12-23"
         },
         {
           "url": "https://github.com/SuperDistance/basalt-rtx-spark/releases",
-          "title": "Release v0.4.1-rtx-spark.2: Windows Arm64 ZIP, tested on HP OmniBook X with RTX Spark N1X",
+          "title": "Release v0.8.0-rtx-spark.2 (17 Dec 2026): native Windows 11 Arm64 ZIP for RTX Spark N1X, sm_121; this release page does not name the laptop",
           "type": "community",
-          "checked": "2026-11-27"
+          "checked": "2026-12-23"
         }
       ],
       "addedAt": "2026-11-27",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-23",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4077,6 +4077,44 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-11-30",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "anthropic-cli",
+      "name": "Claude Platform CLI (ant)",
+      "vendor": "Anthropic",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.23.0",
+      "homepage": "https://github.com/anthropics/anthropic-cli",
+      "summary": {
+        "en": "Command-line client for the Claude Platform API; release 2.23.0 ships a windows_arm64 zip.",
+        "zh-TW": "Claude Platform API 的命令列用戶端；2.23.0 版提供 windows_arm64 壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Anthropic/Ant/2.23.0/Anthropic.Ant.installer.yaml",
+          "title": "winget manifest 2.23.0: ant_2.23.0_windows_arm64.zip",
+          "type": "release",
+          "checked": "2026-12-23"
+        }
+      ],
+      "addedAt": "2026-12-23",
+      "verifiedAt": "2026-12-23",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5664,6 +5702,44 @@
       "hasConflict": false
     },
     {
+      "id": "ecopaste",
+      "name": "EcoPaste",
+      "vendor": "EcoPaste (ayangweb)",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.1.0",
+      "homepage": "https://github.com/ayangweb/EcoPaste",
+      "summary": {
+        "en": "Open-source clipboard manager popular with Chinese-speaking users; 2.1.0 ships a windows-arm64 setup.",
+        "zh-TW": "開源剪貼簿管理工具，在華語使用者間普及；2.1.0 版提供 windows-arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EcoPaste/EcoPaste/2.1.0/EcoPaste.EcoPaste.installer.yaml",
+          "title": "winget manifest 2.1.0: ecopaste-2.1.0-windows-arm64-setup.exe",
+          "type": "release",
+          "checked": "2026-12-23"
+        }
+      ],
+      "addedAt": "2026-12-23",
+      "verifiedAt": "2026-12-23",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "element-desktop",
       "name": "Element",
       "vendor": "Element",
@@ -6403,6 +6479,44 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "filebot",
+      "name": "FileBot",
+      "vendor": "PointPlanck",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "5.3.1",
+      "homepage": "https://www.filebot.net",
+      "summary": {
+        "en": "Media file renamer and organizer; the 5.3.1 winget manifest lists a separate arm64 MSI.",
+        "zh-TW": "媒體檔案重新命名與整理工具；5.3.1 版的 winget 資訊清單列有獨立的 arm64 MSI。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/PointPlanck/FileBot/5.3.1/PointPlanck.FileBot.installer.yaml",
+          "title": "winget manifest 5.3.1: FileBot_5.3.1_arm64.msi",
+          "type": "release",
+          "checked": "2026-12-23"
+        }
+      ],
+      "addedAt": "2026-12-23",
+      "verifiedAt": "2026-12-23",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8006,6 +8120,44 @@
       "hasConflict": false
     },
     {
+      "id": "html-to-markdown",
+      "name": "html-to-markdown",
+      "vendor": "Johannes Kaufmann",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.5.3",
+      "homepage": "https://github.com/JohannesKaufmann/html-to-markdown",
+      "summary": {
+        "en": "Command-line tool and Go library that converts HTML to Markdown; 2.5.3 ships a Windows arm64 zip.",
+        "zh-TW": "將 HTML 轉成 Markdown 的命令列工具與 Go 函式庫；2.5.3 版提供 Windows arm64 壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JohannesKaufmann/html2markdown/2.5.3/JohannesKaufmann.html2markdown.installer.yaml",
+          "title": "winget manifest 2.5.3: html-to-markdown_Windows_arm64.zip",
+          "type": "release",
+          "checked": "2026-12-23"
+        }
+      ],
+      "addedAt": "2026-12-23",
+      "verifiedAt": "2026-12-23",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "huawei-browser",
       "name": "Huawei Browser (华为浏览器)",
       "vendor": "Huawei",
@@ -9491,7 +9643,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
-      "version": "b12651",
+      "version": "b13638",
       "homepage": "https://github.com/ggml-org/llama.cpp",
       "caveats": [
         {
@@ -9504,11 +9656,11 @@
           "url": "https://github.com/ggml-org/llama.cpp/releases",
           "title": "llama.cpp b12651 release assets: win-cpu/vulkan/opencl-adreno/cuda-13.5 arm64",
           "type": "release",
-          "checked": "2026-11-24"
+          "checked": "2026-12-23"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-23",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9644,11 +9796,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/LocalSend/LocalSend/CLI/1.19.0/LocalSend.LocalSend.CLI.installer.yaml",
           "title": "winget manifest 1.19.0: LocalSend-CLI-1.19.0-windows-arm-64.exe",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-23"
         }
       ],
       "addedAt": "2026-11-27",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-23",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11865,11 +12017,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/n/Nushell/Nushell/0.117.0/Nushell.Nushell.installer.yaml",
           "title": "winget manifest 0.117.0: nu-0.117.0-aarch64-pc-windows-msvc.msi",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-23"
         }
       ],
       "addedAt": "2026-11-27",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-23",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13156,11 +13308,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RedHat/Podman/5.8.10/RedHat.Podman.installer.yaml",
           "title": "winget manifest 5.8.10: arm64 installer podman-installer-windows-arm64.exe",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-23"
         }
       ],
       "addedAt": "2026-11-13",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-23",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -15700,6 +15852,44 @@
       "hasConflict": false
     },
     {
+      "id": "spork",
+      "name": "Spork",
+      "vendor": "bambash",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "version": "alpha",
+      "homepage": "https://github.com/bambash/spork",
+      "summary": {
+        "en": "Community model server that runs the Basalt engine and serves OpenAI and Anthropic APIs; the README names a Windows Arm64 zip and an ASUS ProArt P16 test machine.",
+        "zh-TW": "社群製作的模型伺服器，執行 Basalt 引擎並提供 OpenAI 與 Anthropic API；README 列出 Windows Arm64 壓縮檔，並以 ASUS ProArt P16 作為測試機。"
+      },
+      "caveats": [
+        {
+          "en": "Alpha release, unsigned, and the releases list was empty when read, so no version or asset could be confirmed beyond the README.",
+          "zh-TW": "Alpha 版、未簽署，且讀取時發行清單為空，除 README 外無法確認版本或檔案。"
+        },
+        {
+          "en": "Benchmarks are self-reported by the author on one machine.",
+          "zh-TW": "效能數據由作者自行回報，僅來自一台機器。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/bambash/spork",
+          "title": "Spork README: spork-windows-arm64.zip, tested on ASUS ProArt P16 (RTX Spark), driver branch R616+",
+          "type": "community",
+          "checked": "2026-12-23"
+        }
+      ],
+      "addedAt": "2026-12-23",
+      "verifiedAt": "2026-12-23",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "spotify",
       "name": "Spotify",
       "vendor": "Spotify",
@@ -15932,11 +16122,11 @@
           "url": "https://github.com/zackyangzeqi-spec/strata-n1x-Zackyzq",
           "title": "strata-n1x README and release v0.2.8-n1x.1: Windows ARM64 installer, tested on one N1X laptop",
           "type": "community",
-          "checked": "2026-11-25"
+          "checked": "2026-12-23"
         }
       ],
       "addedAt": "2026-11-25",
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-23",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16358,11 +16548,11 @@
           "url": "https://learn.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite",
           "title": "Sysinternals Suite page (updated 2026-11-05): Download Sysinternals Suite for ARM64",
           "type": "vendor",
-          "checked": "2026-11-26"
+          "checked": "2026-12-23"
         }
       ],
       "addedAt": "2026-11-26",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-23",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -17983,7 +18173,7 @@
       "scope": "windows-on-arm",
       "maturity": "community",
       "confidence": "medium",
-      "version": "0.3.3+",
+      "version": "0.3.7+",
       "homepage": "https://github.com/cclngit/VoiceBridge",
       "summary": {
         "en": "Offline real-time speech-to-text and translation app in Rust; v0.3.3 lists a Windows ARM64 setup installer.",
@@ -18004,7 +18194,7 @@
           "url": "https://github.com/cclngit/VoiceBridge/releases",
           "title": "VoiceBridge v0.3.3 release: VoiceBridge-windows-arm64-setup-*.exe",
           "type": "release",
-          "checked": "2026-11-26"
+          "checked": "2026-12-23"
         },
         {
           "url": "https://github.com/cclngit/VoiceBridge",
@@ -18014,7 +18204,7 @@
         }
       ],
       "addedAt": "2026-11-26",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-23",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -18599,7 +18789,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "1.19.10821.0+",
+      "version": "1.25.3551.0+",
       "homepage": "https://github.com/microsoft/terminal",
       "summary": {
         "en": "Microsoft's tabbed terminal app; the Linaro catalog lists it as native on Arm.",
@@ -18609,10 +18799,6 @@
         {
           "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
           "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
-        },
-        {
-          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
-          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
         }
       ],
       "evidence": [
@@ -18621,10 +18807,16 @@
           "title": "Linaro Works on WoA catalog: windowsterminal (native, Microsoft app, 1.19.10821.0, last updated 2026-09-29)",
           "type": "aggregator",
           "checked": "2026-11-26"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/WindowsTerminal/1.25.3551.0/Microsoft.WindowsTerminal.installer.yaml",
+          "title": "winget manifest 1.25.3551.0: msixbundle listed for arm64 (the one bundle covers x86, x64 and arm64)",
+          "type": "release",
+          "checked": "2026-12-23"
         }
       ],
       "addedAt": "2026-11-26",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-23",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -19587,7 +19779,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
-      "version": "5.15.7+",
+      "version": "6.1.43316+",
       "homepage": "https://zoom.us",
       "aliases": [
         "Zoom"
@@ -19601,9 +19793,9 @@
       "evidence": [
         {
           "url": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/z/Zoom/Zoom",
-          "title": "winget manifest: Zoom",
+          "title": "winget manifest Zoom 6.1.43316: installer lists an arm64 build (archType=winarm64)",
           "type": "release",
-          "checked": "2026-11-24"
+          "checked": "2026-12-23"
         },
         {
           "url": "https://learn.microsoft.com/surface/surface-arm-faq",
@@ -19613,7 +19805,7 @@
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-24",
+      "verifiedAt": "2026-12-23",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -19960,6 +20152,44 @@
       ],
       "addedAt": "2026-11-15",
       "verifiedAt": "2026-12-04",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "windinput",
+      "name": "清風輸入法 (WindInput)",
+      "vendor": "清风输入法 项目",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "0.136.0",
+      "homepage": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/w/WindInput/WindInput",
+      "summary": {
+        "en": "Chinese input method (WindInput); version 0.136.0 ships a separate Arm64 installer.",
+        "zh-TW": "中文輸入法（清風輸入法）；0.136.0 版提供獨立的 Arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; input-method behavior on Arm64 is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，Arm64 上的輸入法行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/w/WindInput/WindInput/0.136.0/WindInput.WindInput.installer.yaml",
+          "title": "winget manifest 0.136.0: WindInput-Setup-0.136.0-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-23"
+        }
+      ],
+      "addedAt": "2026-12-23",
+      "verifiedAt": "2026-12-23",
       "reportCount": 0,
       "hasConflict": false
     },
