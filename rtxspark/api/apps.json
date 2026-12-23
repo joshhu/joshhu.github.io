@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "apps": [
     {
       "id": "115-browser",
@@ -67,6 +67,48 @@
       ],
       "addedAt": "2026-12-02",
       "verifiedAt": "2026-12-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "139-mailbox",
+      "name": "139 Mailbox",
+      "vendor": "China Mobile",
+      "category": "communication",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 6.2.9+",
+      "homepage": "https://mail.10086.cn",
+      "aliases": [
+        "139邮箱",
+        "139郵箱"
+      ],
+      "summary": {
+        "en": "China Mobile's desktop mail client. Linaro's catalog lists it as running under emulation.",
+        "zh-TW": "中國移動的桌面電子郵件用戶端。Linaro 目錄列為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: 139邮箱 (emulation, from 6.2.9.202)",
+          "type": "aggregator",
+          "checked": "2026-12-24"
+        }
+      ],
+      "addedAt": "2026-12-24",
+      "verifiedAt": "2026-12-24",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1048,6 +1090,88 @@
       ],
       "addedAt": "2026-12-03",
       "verifiedAt": "2026-12-03",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "abc-ebank-assistant",
+      "name": "Agricultural Bank of China E-bank Assistant",
+      "vendor": "Agricultural Bank of China",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "homepage": "https://www.abchina.com",
+      "aliases": [
+        "中国农业银行网银助手",
+        "農行網銀助手"
+      ],
+      "summary": {
+        "en": "Online-banking helper for Agricultural Bank of China. Linaro's catalog lists a native Arm64 build.",
+        "zh-TW": "中國農業銀行網路銀行助手。Linaro 目錄列為原生 Arm64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: 中国农业银行网银助手 (native)",
+          "type": "aggregator",
+          "checked": "2026-12-24"
+        }
+      ],
+      "addedAt": "2026-12-24",
+      "verifiedAt": "2026-12-24",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "ahnlab-internet-security",
+      "name": "AhnLab Internet Security",
+      "vendor": "AhnLab",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 1.0.19+",
+      "homepage": "https://www.ahnlab.com",
+      "aliases": [
+        "안랩 인터넷 시큐리티"
+      ],
+      "summary": {
+        "en": "Korean security suite. Linaro's catalog lists it as running under emulation.",
+        "zh-TW": "韓國資安軟體套件。Linaro 目錄列為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: AhnLab Internet Security (emulation, from 1.0.19.10)",
+          "type": "aggregator",
+          "checked": "2026-12-24"
+        }
+      ],
+      "addedAt": "2026-12-24",
+      "verifiedAt": "2026-12-24",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6203,6 +6327,44 @@
       "hasConflict": false
     },
     {
+      "id": "explorerpatcher",
+      "name": "ExplorerPatcher",
+      "vendor": "valinet",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "medium",
+      "version": "26100.9711.71.3",
+      "homepage": "https://github.com/valinet/ExplorerPatcher",
+      "summary": {
+        "en": "Community shell customization tool with an arm64 setup (ep_setup_arm64.exe).",
+        "zh-TW": "社群開發的殼層自訂工具，提供 arm64 安裝程式（ep_setup_arm64.exe）。"
+      },
+      "caveats": [
+        {
+          "en": "It patches Windows Explorer internals and is tied to specific Windows builds; check it matches your OS build.",
+          "zh-TW": "會修改檔案總管內部行為，且與特定 Windows 組建相關，請確認符合你的系統版本。"
+        },
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/valinet/ExplorerPatcher/26100.9711.71.3/valinet.ExplorerPatcher.installer.yaml",
+          "title": "winget manifest 26100.9711.71.3: ep_setup_arm64.exe",
+          "type": "release",
+          "checked": "2026-12-24"
+        }
+      ],
+      "addedAt": "2026-12-24",
+      "verifiedAt": "2026-12-24",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "expressvpn",
       "name": "ExpressVPN",
       "vendor": "Expressco Services, LLC",
@@ -10245,6 +10407,40 @@
       "hasConflict": false
     },
     {
+      "id": "dotnet-runtime",
+      "name": "Microsoft .NET Runtime",
+      "vendor": "Microsoft",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "10.0.16",
+      "homepage": "https://dotnet.microsoft.com",
+      "summary": {
+        "en": "The .NET 10 runtime ships a win-arm64 installer.",
+        "zh-TW": ".NET 10 執行階段提供 win-arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/DotNet/Runtime/10/10.0.16/Microsoft.DotNet.Runtime.10.installer.yaml",
+          "title": "winget manifest 10.0.16: dotnet-runtime-10.0.16-win-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-24"
+        }
+      ],
+      "addedAt": "2026-12-24",
+      "verifiedAt": "2026-12-24",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "dotnet-sdk",
       "name": "Microsoft .NET SDK",
       "vendor": "Microsoft",
@@ -10376,11 +10572,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Copilot/158.0.4370.45/Microsoft.Copilot.installer.yaml",
           "title": "winget manifest 158.0.4370.45: CopilotStableEnterpriseARM64.msi",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-24"
         }
       ],
       "addedAt": "2026-11-27",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-24",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10673,11 +10869,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/PIX/2611.19/Microsoft.PIX.installer.yaml",
           "title": "winget manifest 2611.19: arm64 installer PIX-2611.19-Installer-ARM64.exe",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-24"
         }
       ],
       "addedAt": "2026-11-13",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-24",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10883,6 +11079,40 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-04",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "mihomo",
+      "name": "Mihomo",
+      "vendor": "MetaCubeX",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "medium",
+      "version": "1.19.35",
+      "homepage": "https://github.com/MetaCubeX/mihomo",
+      "summary": {
+        "en": "Open-source proxy core with a windows-arm64 release build (mihomo-windows-arm64-v1.19.35.zip).",
+        "zh-TW": "開源代理核心，提供 windows-arm64 發行版本（mihomo-windows-arm64-v1.19.35.zip）。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/MetaCubeX/Mihomo/1.19.35/MetaCubeX.Mihomo.installer.yaml",
+          "title": "winget manifest 1.19.35: mihomo-windows-arm64-v1.19.35.zip",
+          "type": "release",
+          "checked": "2026-12-24"
+        }
+      ],
+      "addedAt": "2026-12-24",
+      "verifiedAt": "2026-12-24",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11095,11 +11325,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OSCHINA/MothX/1.3.107/OSCHINA.MothX.installer.yaml",
           "title": "winget manifest 1.3.107: mothx-1.3.107-windows-arm64.zip",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-24"
         }
       ],
       "addedAt": "2026-11-13",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-24",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12165,11 +12395,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/n/NymTech/NymVPNClient/2026.15.0/NymTech.NymVPNClient.installer.yaml",
           "title": "winget manifest 2026.15.0: NymVPN_2026.15.0_arm64-setup.exe",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-24"
         }
       ],
       "addedAt": "2026-11-27",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-24",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12290,11 +12520,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tencent/Octop/1.0.3b4/Tencent.Octop.installer.yaml",
           "title": "winget manifest 1.0.3b4: Octop-desktop-windows-arm64-1.0.3b4.exe",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-24"
         }
       ],
       "addedAt": "2026-11-13",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-24",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12432,11 +12662,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Alibaba/OpenCodeReview/1.14.3/Alibaba.OpenCodeReview.installer.yaml",
           "title": "winget manifest 1.14.3: opencodereview-windows-arm64.exe",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-24"
         }
       ],
       "addedAt": "2026-11-27",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-24",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12466,11 +12696,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OpenAI/OpenAICLI/1.57.0/OpenAI.OpenAICLI.installer.yaml",
           "title": "winget manifest 1.57.0: arm64 installer openai_1.57.0_windows_arm64.zip",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-24"
         }
       ],
       "addedAt": "2026-11-13",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-24",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12635,11 +12865,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/ShiningLight/OpenSSL/Light/4.1.0/ShiningLight.OpenSSL.Light.installer.yaml",
           "title": "winget manifest 4.1.0: Win64ARMOpenSSL_Light-4_1_0.msi",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-24"
         }
       ],
       "addedAt": "2026-11-27",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-24",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12776,6 +13006,40 @@
       "confidence": "high",
       "addedAt": "2026-11-08",
       "verifiedAt": "2026-12-17",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "microsoft-outlook-new",
+      "name": "Outlook for Windows (new)",
+      "vendor": "Microsoft",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "high",
+      "version": "1.2026.1201.200",
+      "homepage": "https://www.microsoft.com/microsoft-365/outlook/outlook-for-windows",
+      "summary": {
+        "en": "The new Outlook for Windows ships a separate arm64 MSIX package.",
+        "zh-TW": "新版 Outlook for Windows 提供獨立的 arm64 MSIX 套件。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Outlook/1.2026.1201.200/Microsoft.Outlook.installer.yaml",
+          "title": "winget manifest 1.2026.1201.200: Microsoft.OutlookForWindows_arm64.msix",
+          "type": "release",
+          "checked": "2026-12-24"
+        }
+      ],
+      "addedAt": "2026-12-24",
+      "verifiedAt": "2026-12-24",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13043,11 +13307,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TrackerSoftware/PDF-XChangePRO/11.1.2.0/TrackerSoftware.PDF-XChangePRO.installer.yaml",
           "title": "winget manifest 11.1.2.0: ProV11.ARM64.msi",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-24"
         }
       ],
       "addedAt": "2026-11-13",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-24",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -14441,7 +14705,7 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cockos/REAPER/7.86/Cockos.REAPER.installer.yaml",
           "title": "winget manifest 7.86: arm64 installer reaper786_win11_arm64ec_beta-install.exe",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-24"
         }
       ],
       "caveats": [
@@ -14456,7 +14720,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-05",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-24",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -17396,6 +17660,44 @@
       ],
       "addedAt": "2026-11-10",
       "verifiedAt": "2026-12-18",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "ungoogled-chromium",
+      "name": "Ungoogled Chromium",
+      "vendor": "ungoogled-software",
+      "category": "browser",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "medium",
+      "version": "158.0.8127.36",
+      "homepage": "https://github.com/ungoogled-software/ungoogled-chromium-windows",
+      "summary": {
+        "en": "Community Chromium build without Google services, with an arm64 installer.",
+        "zh-TW": "移除 Google 服務的社群版 Chromium，提供 arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Unofficial community build; the winget manifest lags the latest Chromium release.",
+          "zh-TW": "非官方社群版本；winget 資訊落後最新的 Chromium 版本。"
+        },
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/eloston/ungoogled-chromium/158.0.8127.36/eloston.ungoogled-chromium.installer.yaml",
+          "title": "winget manifest 158.0.8127.36: ungoogled-chromium_158.0.8127.36-1.1_installer_arm64.exe",
+          "type": "release",
+          "checked": "2026-12-24"
+        }
+      ],
+      "addedAt": "2026-12-24",
+      "verifiedAt": "2026-12-24",
       "reportCount": 0,
       "hasConflict": false
     },
