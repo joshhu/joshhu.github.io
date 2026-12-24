@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "apps": [
     {
       "id": "115-browser",
@@ -930,11 +930,11 @@
           "url": "https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs",
           "title": "NVIDIA: RTX Spark PCs available today",
           "type": "vendor",
-          "checked": "2026-11-28"
+          "checked": "2026-12-25"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2491,6 +2491,40 @@
       "hasConflict": false
     },
     {
+      "id": "baidu-comate",
+      "name": "Baidu Comate (文心快碼)",
+      "vendor": "Baidu",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "0.2.0+",
+      "homepage": "https://comate.baidu.com/zh/download/ai-ide",
+      "summary": {
+        "en": "Baidu's AI coding IDE; Linaro lists it as native Arm64.",
+        "zh-TW": "百度文心快碼 AI 程式開發 IDE；Linaro 列為原生 Arm64。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro validation: qualcomm, last updated 2026-03-02); RTX Spark was not tested. Only the aggregator was read; the vendor site is not reachable from this environment.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 驗證：qualcomm），未針對 RTX Spark 測試。僅讀取彙整來源，無法連到廠商網站。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Baidu Comate (文心快碼), native, from 0.2.0",
+          "type": "aggregator",
+          "checked": "2026-12-25"
+        }
+      ],
+      "addedAt": "2026-12-25",
+      "verifiedAt": "2026-12-25",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "baidu-input",
       "name": "Baidu Input",
       "vendor": "Baidu",
@@ -2570,6 +2604,40 @@
       ],
       "addedAt": "2026-11-17",
       "verifiedAt": "2026-12-06",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "baidu-translate",
+      "name": "Baidu Translate (百度翻譯)",
+      "vendor": "Baidu",
+      "category": "productivity",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 2.0.0",
+      "homepage": "https://fanyi.baidu.com/appdownload/download.html?tab=desktop&fr=pcplugin",
+      "summary": {
+        "en": "Baidu's desktop translator; runs as an x64 build under emulation.",
+        "zh-TW": "百度翻譯桌面版；以 x64 版本透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro validation: qualcomm, last updated 2026-03-02); RTX Spark was not tested. Only the aggregator was read; the vendor site is not reachable from this environment.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 驗證：qualcomm），未針對 RTX Spark 測試。僅讀取彙整來源，無法連到廠商網站。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Baidu Translate (百度翻譯), emulation, from 2.0.0",
+          "type": "aggregator",
+          "checked": "2026-12-25"
+        }
+      ],
+      "addedAt": "2026-12-25",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2937,7 +3005,7 @@
           "url": "https://www.notebookcheck.net/Asus-ProArt-P16-RTX-Spark-Laptop-Review-The-future-of-multimedia-laptops.1422366.0.html",
           "title": "Notebookcheck: ASUS ProArt P16 review",
           "type": "review",
-          "checked": "2026-11-28"
+          "checked": "2026-12-25"
         },
         {
           "url": "https://www.nvidia.com/en-us/geforce/news/rtx-spark-dlss-reflex-ray-tracing-games/",
@@ -2947,7 +3015,7 @@
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3016,6 +3084,40 @@
       ],
       "addedAt": "2026-11-11",
       "verifiedAt": "2026-12-21",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "bcut",
+      "name": "BCut (必剪)",
+      "vendor": "Bilibili",
+      "category": "creative",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 3.4.7",
+      "homepage": "https://bcut.bilibili.cn/",
+      "summary": {
+        "en": "Bilibili's video editor; runs as an x64 build under emulation.",
+        "zh-TW": "嗶哩嗶哩的影片剪輯軟體；以 x64 版本透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro validation: qualcomm and nvidia, last updated 2026-09-29); RTX Spark was not tested. Only the aggregator was read; the vendor site is not reachable from this environment.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 驗證：qualcomm and nvidia），未針對 RTX Spark 測試。僅讀取彙整來源，無法連到廠商網站。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: BCut (必剪), emulation, from 3.4.7",
+          "type": "aggregator",
+          "checked": "2026-12-25"
+        }
+      ],
+      "addedAt": "2026-12-25",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5022,7 +5124,7 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Dell/Optimizer/6.3.7.0/Dell.Optimizer.installer.yaml",
           "title": "winget manifest 6.3.7.0: arm64 installer Dell-Optimizer-Application_FC6CC_WINARM64_6.3.7.0_A00.EXE",
           "type": "release",
-          "checked": "2026-11-28"
+          "checked": "2026-12-25"
         }
       ],
       "caveats": [
@@ -5033,7 +5135,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-28",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6464,11 +6566,11 @@
           "url": "https://www.notebookcheck.net/Asus-ProArt-P16-RTX-Spark-Laptop-Review-The-future-of-multimedia-laptops.1422366.0.html",
           "title": "Notebookcheck: ASUS ProArt P16 review",
           "type": "review",
-          "checked": "2026-11-28"
+          "checked": "2026-12-25"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7217,11 +7319,11 @@
           "url": "https://www.nvidia.com/en-us/geforce/news/rtx-spark-dlss-reflex-ray-tracing-games/",
           "title": "NVIDIA: RTX Spark games",
           "type": "vendor",
-          "checked": "2026-11-28"
+          "checked": "2026-12-25"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9617,11 +9719,11 @@
           "url": "https://www.nvidia.com/en-us/geforce/news/rtx-spark-dlss-reflex-ray-tracing-games/",
           "title": "NVIDIA: RTX Spark games",
           "type": "vendor",
-          "checked": "2026-11-28"
+          "checked": "2026-12-25"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11352,7 +11454,7 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/agalwood/Motrix/2.4.7/agalwood.Motrix.installer.yaml",
           "title": "winget manifest 2.4.7: arm64 installer Motrix-Setup-2.4.7-arm64.exe",
           "type": "release",
-          "checked": "2026-11-28"
+          "checked": "2026-12-25"
         }
       ],
       "caveats": [
@@ -11363,7 +11465,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-28",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11889,6 +11991,44 @@
       ],
       "addedAt": "2026-11-07",
       "verifiedAt": "2026-12-06",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "netbird",
+      "name": "NetBird",
+      "vendor": "NetBird GmbH",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "0.85.2+",
+      "homepage": "https://netbird.io",
+      "summary": {
+        "en": "Open-source WireGuard-based mesh VPN with arm64 Windows installers.",
+        "zh-TW": "開源的 WireGuard 網狀 VPN，提供 arm64 Windows 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "VPN clients install network drivers; whether the driver works on RTX Spark was not tested.",
+          "zh-TW": "VPN 用戶端會安裝網路驅動程式，在 RTX Spark 上是否正常未經測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/n/Netbird/Netbird/0.85.2/Netbird.Netbird.installer.yaml",
+          "title": "winget manifest: NetBird 0.85.2 (windows_arm64 exe and msi listed)",
+          "type": "release",
+          "checked": "2026-12-25"
+        }
+      ],
+      "addedAt": "2026-12-25",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12892,7 +13032,7 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OpenTofu/Tofu/1.13.10/OpenTofu.Tofu.installer.yaml",
           "title": "winget manifest 1.13.10: arm64 installer tofu_1.13.10_windows_arm64.zip",
           "type": "release",
-          "checked": "2026-11-28"
+          "checked": "2026-12-25"
         }
       ],
       "caveats": [
@@ -12903,7 +13043,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-28",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13501,6 +13641,40 @@
       ],
       "addedAt": "2026-11-23",
       "verifiedAt": "2026-12-16",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "plexamp",
+      "name": "Plexamp",
+      "vendor": "Plex",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "high",
+      "version": "4.75.1+",
+      "homepage": "https://plexamp.com",
+      "summary": {
+        "en": "Plex's music player with an aarch64 Windows installer.",
+        "zh-TW": "Plex 音樂播放器，提供 aarch64 Windows 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Plex/Plexamp/4.75.1/Plex.Plexamp.installer.yaml",
+          "title": "winget manifest: Plexamp 4.75.1 (aarch64-setup.exe listed)",
+          "type": "release",
+          "checked": "2026-12-25"
+        }
+      ],
+      "addedAt": "2026-12-25",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -15339,6 +15513,44 @@
       "hasConflict": false
     },
     {
+      "id": "sandboxie-plus",
+      "name": "Sandboxie-Plus",
+      "vendor": "Sandboxie-Plus",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.19.2+",
+      "homepage": "https://sandboxie-plus.com",
+      "summary": {
+        "en": "Application sandbox with a dedicated ARM64 installer.",
+        "zh-TW": "應用程式沙箱，提供專用 ARM64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "It relies on a kernel driver; whether it loads on RTX Spark was not tested.",
+          "zh-TW": "依賴核心驅動程式，在 RTX Spark 上是否能載入未經測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Sandboxie/Plus/1.19.2/Sandboxie.Plus.installer.yaml",
+          "title": "winget manifest: Sandboxie-Plus 1.19.2 (ARM64 installer listed)",
+          "type": "release",
+          "checked": "2026-12-25"
+        }
+      ],
+      "addedAt": "2026-12-25",
+      "verifiedAt": "2026-12-25",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "sccache",
       "name": "sccache",
       "vendor": "Mozilla",
@@ -15402,11 +15614,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Genymobile/scrcpy/5.0/Genymobile.scrcpy.installer.yaml",
           "title": "winget manifest 5.0: scrcpy-winarm64-v5.0.zip",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-25"
         }
       ],
       "addedAt": "2026-11-27",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -18540,11 +18752,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/VSCodium/VSCodium/1.143.17232/VSCodium.VSCodium.installer.yaml",
           "title": "winget manifest 1.143.17232: VSCodiumSetup-arm64-1.143.17232.exe",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-25"
         }
       ],
       "addedAt": "2026-11-27",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -18657,6 +18869,40 @@
       ],
       "addedAt": "2026-11-10",
       "verifiedAt": "2026-12-11",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "waterfox",
+      "name": "Waterfox",
+      "vendor": "BrowserWorks",
+      "category": "browser",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "high",
+      "version": "6.7.10+",
+      "homepage": "https://www.waterfox.com",
+      "summary": {
+        "en": "Firefox-based browser with a WINNT_aarch64 build.",
+        "zh-TW": "以 Firefox 為基礎的瀏覽器，提供 WINNT_aarch64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/w/Waterfox/Waterfox/6.7.10/Waterfox.Waterfox.installer.yaml",
+          "title": "winget manifest: Waterfox 6.7.10 (WINNT_aarch64 installer listed)",
+          "type": "release",
+          "checked": "2026-12-25"
+        }
+      ],
+      "addedAt": "2026-12-25",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -19119,6 +19365,44 @@
       ],
       "addedAt": "2026-11-26",
       "verifiedAt": "2026-12-23",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "windscribe",
+      "name": "Windscribe",
+      "vendor": "Windscribe",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.26.9+",
+      "homepage": "https://windscribe.com",
+      "summary": {
+        "en": "VPN client with an arm64 Windows build.",
+        "zh-TW": "VPN 用戶端，提供 arm64 Windows 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "VPN clients install network drivers; whether the driver works on RTX Spark was not tested.",
+          "zh-TW": "VPN 用戶端會安裝網路驅動程式，在 RTX Spark 上是否正常未經測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/w/Windscribe/Windscribe/2.26.9/Windscribe.Windscribe.installer.yaml",
+          "title": "winget manifest: Windscribe 2.26.9 (arm64 installer listed)",
+          "type": "release",
+          "checked": "2026-12-25"
+        }
+      ],
+      "addedAt": "2026-12-25",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -19750,11 +20034,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/MikeFarah/yq/4.54.2/MikeFarah.yq.installer.yaml",
           "title": "winget manifest 4.54.2: yq_windows_arm64.exe",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-25"
         }
       ],
       "addedAt": "2026-11-27",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -19860,11 +20144,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/IENT/YUView/2.15/IENT.YUView.installer.yaml",
           "title": "winget manifest 2.15: YUView-windows-11-vs2026-arm.zip",
           "type": "release",
-          "checked": "2026-11-27"
+          "checked": "2026-12-25"
         }
       ],
       "addedAt": "2026-11-27",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-25",
       "reportCount": 0,
       "hasConflict": false
     },
