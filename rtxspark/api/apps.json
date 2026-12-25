@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "apps": [
     {
       "id": "115-browser",
@@ -484,6 +484,44 @@
       "hasConflict": false
     },
     {
+      "id": "abdownloadmanager",
+      "name": "AB Download Manager",
+      "vendor": "abdownloadmanager.com",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.12.0+",
+      "homepage": "https://abdownloadmanager.com",
+      "summary": {
+        "en": "Open-source download manager; 1.12.0 ships a Windows arm64 installer.",
+        "zh-TW": "開源下載管理員；1.12.0 版提供 Windows arm64 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/amir1376/ABDownloadManager/1.12.0/amir1376.ABDownloadManager.installer.yaml",
+          "title": "winget manifest 1.12.0: ABDownloadManager_1.12.0_windows_arm64.exe",
+          "type": "release",
+          "checked": "2026-12-26"
+        }
+      ],
+      "addedAt": "2026-12-26",
+      "verifiedAt": "2026-12-26",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "acer-sense",
       "name": "AcerSense",
       "vendor": "Acer",
@@ -551,11 +589,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/ActualBudget/ActualBudget/26.11.0/ActualBudget.ActualBudget.installer.yaml",
           "title": "winget manifest 26.11.0: Actual-windows-arm64.exe",
           "type": "release",
-          "checked": "2026-11-29"
+          "checked": "2026-12-26"
         }
       ],
       "addedAt": "2026-11-29",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-26",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -589,11 +627,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AdGuard/AdGuardHome/0.107.79/AdGuard.AdGuardHome.installer.yaml",
           "title": "winget manifest 0.107.79: AdGuardHome_windows_arm64.zip",
           "type": "release",
-          "checked": "2026-11-29"
+          "checked": "2026-12-26"
         }
       ],
       "addedAt": "2026-11-29",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-26",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1379,6 +1417,44 @@
       ],
       "addedAt": "2026-12-06",
       "verifiedAt": "2026-12-06",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "alist-desktop",
+      "name": "AList Desktop",
+      "vendor": "AList (nn.ci)",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "3.69.0+",
+      "homepage": "https://ad.nn.ci/",
+      "summary": {
+        "en": "Desktop manager for the AList multi-cloud file listing server, from China; 3.69.0 ships a Windows arm64 installer.",
+        "zh-TW": "來自中國的 AList 多雲端檔案列表伺服器桌面管理程式；3.69.0 版提供 Windows arm64 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AList/AListDesktop/3.69.0/AList.AListDesktop.installer.yaml",
+          "title": "winget manifest 3.69.0: alist-desktop_3.69.0_arm64-setup.exe",
+          "type": "release",
+          "checked": "2026-12-26"
+        }
+      ],
+      "addedAt": "2026-12-26",
+      "verifiedAt": "2026-12-26",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5106,6 +5182,44 @@
       "hasConflict": false
     },
     {
+      "id": "dbvisualizer",
+      "name": "DbVisualizer",
+      "vendor": "DbVis Software AB",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "26.3.1+",
+      "homepage": "https://www.dbvis.com",
+      "summary": {
+        "en": "SQL client and database tool; 26.3.1 ships a Windows arm64 installer that bundles a JRE.",
+        "zh-TW": "SQL 用戶端與資料庫工具；26.3.1 版提供內附 JRE 的 Windows arm64 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/DBVis/DBVisualizer/26.3.1/DBVis.DBVisualizer.installer.yaml",
+          "title": "winget manifest 26.3.1: dbvis_windows-arm64_26_3_1_jre.exe",
+          "type": "release",
+          "checked": "2026-12-26"
+        }
+      ],
+      "addedAt": "2026-12-26",
+      "verifiedAt": "2026-12-26",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "dell-optimizer",
       "name": "Dell Optimizer",
       "vendor": "Dell",
@@ -5214,6 +5328,44 @@
       ],
       "addedAt": "2026-11-07",
       "verifiedAt": "2026-12-09",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "devin-desktop",
+      "name": "Devin",
+      "vendor": "Cognition",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "3.17.22+",
+      "homepage": "https://windsurf.com",
+      "summary": {
+        "en": "AI coding agent and editor for local and cloud agents; the 3.17.22 release ships Windows arm64 installers.",
+        "zh-TW": "AI 程式開發代理與編輯器，可管理本機與雲端代理；3.17.22 版提供 Windows arm64 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/CognitionAI/DevinDesktop/3.17.22/CognitionAI.DevinDesktop.installer.yaml",
+          "title": "winget manifest 3.17.22: DevinSetup-arm64-3.17.22.exe",
+          "type": "release",
+          "checked": "2026-12-26"
+        }
+      ],
+      "addedAt": "2026-12-26",
+      "verifiedAt": "2026-12-26",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5894,6 +6046,48 @@
       "hasConflict": false
     },
     {
+      "id": "easytier-gui",
+      "name": "EasyTier GUI",
+      "vendor": "kkrainbow (EasyTier)",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.7.2+",
+      "homepage": "https://easytier.cn/en/",
+      "summary": {
+        "en": "Decentralized mesh VPN from China with a desktop GUI; 2.7.2 ships a Windows arm64 installer.",
+        "zh-TW": "來自中國的去中心化 mesh VPN 圖形介面；2.7.2 版提供 Windows arm64 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        },
+        {
+          "en": "VPN or network drivers may behave differently on Arm; only the installer architecture was checked.",
+          "zh": "VPN 或網路驅動在 Arm 上的行為可能不同；僅確認安裝檔架構。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EasyTier/EasyTierGUI/2.7.2/EasyTier.EasyTierGUI.installer.yaml",
+          "title": "winget manifest 2.7.2: easytier-gui_2.7.2_arm64-setup.exe",
+          "type": "release",
+          "checked": "2026-12-26"
+        }
+      ],
+      "addedAt": "2026-12-26",
+      "verifiedAt": "2026-12-26",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "eclipse-ide",
       "name": "Eclipse IDE",
       "vendor": "Eclipse Foundation",
@@ -6172,6 +6366,44 @@
       "hasConflict": false
     },
     {
+      "id": "ente-photos",
+      "name": "ente Photos",
+      "vendor": "ente",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.0.0+",
+      "homepage": "https://ente.io",
+      "summary": {
+        "en": "Desktop client for the end-to-end encrypted ente photo service; 2.0.0 ships a Windows arm64 installer.",
+        "zh-TW": "端對端加密相簿服務 ente 的桌面用戶端；2.0.0 版提供 Windows arm64 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/ente-io/photos-desktop/2.0.0/ente-io.photos-desktop.installer.yaml",
+          "title": "winget manifest 2.0.0: ente-2.0.0-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-26"
+        }
+      ],
+      "addedAt": "2026-12-26",
+      "verifiedAt": "2026-12-26",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "eset-endpoint-antivirus",
       "name": "ESET Endpoint Antivirus",
       "vendor": "ESET",
@@ -6341,7 +6573,7 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA record: Everything, native, from 1.4.1.1024",
           "type": "aggregator",
-          "checked": "2026-11-28"
+          "checked": "2026-12-26"
         }
       ],
       "caveats": [
@@ -6352,7 +6584,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-28",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-26",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13494,6 +13726,44 @@
       "hasConflict": false
     },
     {
+      "id": "penpot-desktop",
+      "name": "Penpot Desktop",
+      "vendor": "Author More",
+      "category": "creative",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "medium",
+      "version": "1.0.1+",
+      "homepage": "https://github.com/author-more/penpot-desktop",
+      "summary": {
+        "en": "Unofficial desktop wrapper for the open-source Penpot design tool; 1.0.1 ships a Windows arm64 installer.",
+        "zh-TW": "開源設計工具 Penpot 的非官方桌面版；1.0.1 版提供 Windows arm64 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AuthorMore/PenpotDesktop/1.0.1/AuthorMore.PenpotDesktop.installer.yaml",
+          "title": "winget manifest 1.0.1: penpot-desktop-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-26"
+        }
+      ],
+      "addedAt": "2026-12-26",
+      "verifiedAt": "2026-12-26",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "phpstorm",
       "name": "PhpStorm",
       "vendor": "JetBrains",
@@ -14722,6 +14992,39 @@
       "hasConflict": false
     },
     {
+      "id": "qwen-asr-server",
+      "name": "Qwen-ASR-Server",
+      "vendor": "eavictor",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "homepage": "https://github.com/eavictor/Qwen-ASR-Server",
+      "summary": {
+        "en": "Community OpenAI-compatible speech-to-text service using Qwen3-ASR, run on native ARM64 Python with CUDA on an RTX Spark laptop, with SRT/VTT output.",
+        "zh-TW": "社群開發、相容 OpenAI 格式的語音轉文字服務，以 Qwen3-ASR 在 RTX Spark 筆電上用原生 ARM64 Python 與 CUDA 執行，支援 SRT/VTT 字幕。"
+      },
+      "caveats": [
+        {
+          "en": "Runs from source with native ARM64 Python 3.15 and install scripts; no release or version number; tested by the author only on an ASUS ProArt P16 with synthetic speech audio.",
+          "zh-TW": "需以原生 ARM64 Python 3.15 與安裝腳本從原始碼執行；沒有發行版與版本號；作者僅在 ASUS ProArt P16 上以合成語音測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/eavictor/Qwen-ASR-Server",
+          "title": "README: Qwen3-ASR service on Windows ARM64 (RTX Spark), tested 2026-12-23 on ASUS ProArt P16",
+          "type": "community",
+          "checked": "2026-12-26"
+        }
+      ],
+      "addedAt": "2026-12-26",
+      "verifiedAt": "2026-12-26",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "qwen38-exl3-win-arm64-recipe",
       "name": "Qwen3.8-Flash-Next EXL3 recipe for RTX Spark N1X",
       "vendor": "mouwp2026",
@@ -14963,6 +15266,40 @@
       ],
       "addedAt": "2026-12-02",
       "verifiedAt": "2026-12-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "revo-scan",
+      "name": "Revo Scan 6",
+      "vendor": "Revopoint",
+      "category": "creative",
+      "status": "broken",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "version": "6.4.8",
+      "homepage": "https://github.com/erenken/revoscan-n1x",
+      "summary": {
+        "en": "3D scanning software; a community test on one Surface Laptop Ultra found 6.4.8 discards the RTX Spark GPU and reports no compatible device.",
+        "zh-TW": "3D 掃描軟體；社群在一台 Surface Laptop Ultra 上測試，6.4.8 版會捨棄 RTX Spark 的 GPU，並回報沒有相容的裝置。"
+      },
+      "caveats": [
+        {
+          "en": "Single-machine community report, not vendor-confirmed. The author got a scan to finish with a locally modified copy; no supported fix exists.",
+          "zh-TW": "僅為單一機器的社群回報，未經廠商確認。作者以自行修改的複本完成掃描，但沒有官方支援的修正。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/erenken/revoscan-n1x",
+          "title": "revoscan-n1x README: Revo Scan 6.4.8 finds no compatible CUDA device on RTX Spark N1X",
+          "type": "community",
+          "checked": "2026-12-26"
+        }
+      ],
+      "addedAt": "2026-12-26",
+      "verifiedAt": "2026-12-26",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -17241,7 +17578,7 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA record: 腾讯应用宝 (Tencent App Store), native, from 5.20.17.10",
           "type": "aggregator",
-          "checked": "2026-11-28"
+          "checked": "2026-12-26"
         }
       ],
       "caveats": [
@@ -17252,7 +17589,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-28",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-26",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -17386,7 +17723,7 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA record: 腾讯视频 (Tencent Video), native, from 11.113.2730.0",
           "type": "aggregator",
-          "checked": "2026-11-28"
+          "checked": "2026-12-26"
         }
       ],
       "caveats": [
@@ -17397,7 +17734,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-28",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-26",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -18377,7 +18714,7 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VisualStudioCode/CLI/1.148.0/Microsoft.VisualStudioCode.CLI.installer.yaml",
           "title": "winget manifest 1.148.0: arm64 installer vscode_cli_win32_arm64_cli.zip",
           "type": "release",
-          "checked": "2026-11-28"
+          "checked": "2026-12-26"
         }
       ],
       "caveats": [
@@ -18388,7 +18725,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-28",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-26",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -19914,7 +20251,7 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA record: 有道云笔记 (Youdao Note), native, from 8.1.91",
           "type": "aggregator",
-          "checked": "2026-11-28"
+          "checked": "2026-12-26"
         }
       ],
       "caveats": [
@@ -19925,7 +20262,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-28",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-26",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -19948,7 +20285,7 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA record: 网易有道翻译(arm64), native, from 10.1.2",
           "type": "aggregator",
-          "checked": "2026-11-28"
+          "checked": "2026-12-26"
         }
       ],
       "caveats": [
@@ -19959,7 +20296,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-28",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-26",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -20205,7 +20542,7 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Z3/5.1.0/Microsoft.Z3.installer.yaml",
           "title": "winget manifest 5.1.0: arm64 installer z3-5.1.0-arm64-win.zip",
           "type": "release",
-          "checked": "2026-11-28"
+          "checked": "2026-12-26"
         }
       ],
       "caveats": [
@@ -20216,7 +20553,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-28",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-26",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -20486,7 +20823,7 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Meta/Zstandard/1.6.0/Meta.Zstandard.installer.yaml",
           "title": "winget manifest 1.6.0: arm64 installer zstd-v1.6.0-win-arm64.zip",
           "type": "release",
-          "checked": "2026-11-28"
+          "checked": "2026-12-26"
         }
       ],
       "caveats": [
@@ -20497,7 +20834,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-28",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-26",
       "reportCount": 0,
       "hasConflict": false
     },
