@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "apps": [
     {
       "id": "115-browser",
@@ -1762,11 +1762,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Anki/Anki/26.09.4/Anki.Anki.installer.yaml",
           "title": "winget manifest 26.09.4: anki-26.09.4-win-arm64.msi",
           "type": "release",
-          "checked": "2026-11-29"
+          "checked": "2026-12-27"
         }
       ],
       "addedAt": "2026-11-07",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-27",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1839,6 +1839,48 @@
       ],
       "addedAt": "2026-11-13",
       "verifiedAt": "2026-12-22",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "antutu",
+      "name": "Antutu Benchmark (安兔兔)",
+      "vendor": "Antutu",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.0.0.112+",
+      "homepage": "https://www.antutu.com/download.htm",
+      "aliases": [
+        "安兔兔",
+        "安兔兔評測"
+      ],
+      "summary": {
+        "en": "Antutu benchmark for Windows (China's widely used hardware benchmark); Linaro lists it as native Arm64 from 2.0.0.112.",
+        "zh-TW": "安兔兔（中國常用的硬體跑分工具）Windows 版；Linaro 列為自 2.0.0.112 起原生 Arm64。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro record validated on Qualcomm and NVIDIA hardware, last updated 2026-09-29); it does not state an RTX Spark test.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄於 高通與 NVIDIA 硬體驗證，最後更新 2026-09-29），未明確說明 RTX Spark 測試。"
+        },
+        {
+          "en": "Only Linaro's record was read; the vendor site could not be reached from this environment.",
+          "zh-TW": "僅讀取 Linaro 紀錄；本環境無法連線原廠網站。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: 安兔兔 (Antutu), native, from 2.0.0.112",
+          "type": "aggregator",
+          "checked": "2026-12-27"
+        }
+      ],
+      "addedAt": "2026-12-27",
+      "verifiedAt": "2026-12-27",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3740,11 +3782,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/Bruno/Bruno/4.3.0/Bruno.Bruno.installer.yaml",
           "title": "winget manifest 4.3.0: bruno_4.3.0_arm64_win installers",
           "type": "release",
-          "checked": "2026-11-29"
+          "checked": "2026-12-27"
         }
       ],
       "addedAt": "2026-11-07",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-27",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4143,11 +4185,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cilium/CiliumCLI/0.20.3/Cilium.CiliumCLI.installer.yaml",
           "title": "winget manifest 0.20.3: cilium-windows-arm64.zip",
           "type": "release",
-          "checked": "2026-11-29"
+          "checked": "2026-12-27"
         }
       ],
       "addedAt": "2026-11-14",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-27",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5698,6 +5740,50 @@
       "hasConflict": false
     },
     {
+      "id": "dory-rs",
+      "name": "dory-rs",
+      "vendor": "Davood-M",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "version": "v0.1.3",
+      "homepage": "https://github.com/Davood-M/dory-rs",
+      "summary": {
+        "en": "Small Rust inference engine and OpenAI-compatible chat server for NVIDIA Dory 2.0 4B, shipped as a Windows ARM64 release tested by its author on an RTX Spark N1X laptop.",
+        "zh-TW": "以 Rust 撰寫的小型推論引擎與相容 OpenAI 的聊天伺服器，執行 NVIDIA Dory 2.0 4B；提供 Windows ARM64 版本，作者在 RTX Spark N1X 筆電上測試。"
+      },
+      "caveats": [
+        {
+          "en": "Test claim is self-reported by the author on one 64 GiB laptop (driver 616.30); the model weights (about 8.25 GB) are downloaded separately from NVIDIA.",
+          "zh-TW": "測試結果為作者自行回報，僅一台 64 GiB 筆電（驅動程式 616.30）；模型權重（約 8.25 GB）需另從 NVIDIA 下載。"
+        },
+        {
+          "en": "Releases page lists v0.1.0 to v0.1.3 (all 25 Dec); individual asset file names were not visible when read.",
+          "zh-TW": "發行頁列出 v0.1.0 至 v0.1.3（皆為 12 月 25 日）；讀取時看不到各檔案名稱。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/Davood-M/dory-rs",
+          "title": "dory-rs README: Windows ARM64 ZIP, tested on an RTX Spark N1X laptop",
+          "type": "community",
+          "checked": "2026-12-27"
+        },
+        {
+          "url": "https://github.com/Davood-M/dory-rs/releases",
+          "title": "dory-rs releases: v0.1.3 for Windows ARM64 (latest)",
+          "type": "community",
+          "checked": "2026-12-27"
+        }
+      ],
+      "addedAt": "2026-12-27",
+      "verifiedAt": "2026-12-27",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "douyin",
       "name": "Douyin (抖音)",
       "vendor": "ByteDance",
@@ -6084,6 +6170,50 @@
       ],
       "addedAt": "2026-12-26",
       "verifiedAt": "2026-12-26",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "eclipse-vllm",
+      "name": "Eclipse (vLLM Control Bar)",
+      "vendor": "adrianweidig",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "version": "0.5.1",
+      "homepage": "https://github.com/adrianweidig/eclipse-vllm",
+      "summary": {
+        "en": "Open-source desktop control bar for local and remote vLLM servers; releases include a Windows ARM64 installer and an RTX Spark N1X profile developed on an ASUS ProArt P16.",
+        "zh-TW": "開源桌面工具列，用來管理本機與遠端 vLLM 伺服器；發行版包含 Windows ARM64 安裝程式與 RTX Spark N1X 設定檔，作者在 ASUS ProArt P16 上開發。"
+      },
+      "caveats": [
+        {
+          "en": "Community project by one author; the README points to a separate N1X runtime document for test coverage, which was not read.",
+          "zh-TW": "單一作者的社群專案；README 另有 N1X 執行環境文件說明測試範圍，本次未讀取。"
+        },
+        {
+          "en": "The vLLM server itself typically runs on Linux, WSL 2 or a remote machine; the Windows ARM64 app is the control client.",
+          "zh-TW": "vLLM 伺服器通常在 Linux、WSL 2 或遠端機器上執行；Windows ARM64 應用程式只是控制端。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/adrianweidig/eclipse-vllm",
+          "title": "Eclipse README: RTX Spark N1X profile, developed on ASUS ProArt P16 H7607",
+          "type": "community",
+          "checked": "2026-12-27"
+        },
+        {
+          "url": "https://github.com/adrianweidig/eclipse-vllm/releases",
+          "title": "Eclipse 0.5.1 release: Eclipse-vLLM-0.5.1-windows-arm64-setup.exe",
+          "type": "community",
+          "checked": "2026-12-27"
+        }
+      ],
+      "addedAt": "2026-12-27",
+      "verifiedAt": "2026-12-27",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7093,6 +7223,40 @@
       "hasConflict": false
     },
     {
+      "id": "flutter",
+      "name": "Flutter",
+      "vendor": "Google",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "3.10.6+",
+      "homepage": "https://docs.flutter.dev/get-started/install/windows",
+      "summary": {
+        "en": "Flutter SDK; Linaro lists it as native Arm64 from 3.10.6.",
+        "zh-TW": "Flutter SDK；Linaro 列為自 3.10.6 起原生 Arm64。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro record validated on Qualcomm and NVIDIA hardware, last updated 2026-09-29); it does not state an RTX Spark test.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄於 高通與 NVIDIA 硬體驗證，最後更新 2026-09-29），未明確說明 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Flutter, native, from 3.10.6",
+          "type": "aggregator",
+          "checked": "2026-12-27"
+        }
+      ],
+      "addedAt": "2026-12-27",
+      "verifiedAt": "2026-12-27",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "flyctl",
       "name": "flyctl",
       "vendor": "Fly.io",
@@ -7885,7 +8049,7 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GitHub/GitHubDesktop/3.6.10/GitHub.GitHubDesktop.installer.yaml",
           "title": "winget manifest 3.6.10: GitHubDesktopSetup-arm64.exe",
           "type": "release",
-          "checked": "2026-11-29"
+          "checked": "2026-12-27"
         }
       ],
       "caveats": [
@@ -7896,7 +8060,7 @@
       ],
       "scope": "windows-on-arm",
       "addedAt": "2026-11-06",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-27",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8192,6 +8356,44 @@
       "hasConflict": false
     },
     {
+      "id": "google-drive",
+      "name": "Google Drive for desktop",
+      "vendor": "Google",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "100.0.2.0+",
+      "homepage": "https://www.google.com/drive/download/",
+      "summary": {
+        "en": "Google Drive desktop sync client; Linaro lists a native Arm64 build from 100.0.2.0.",
+        "zh-TW": "Google 雲端硬碟桌面同步用戶端；Linaro 列為自 100.0.2.0 起提供原生 Arm64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro record validated on Qualcomm and NVIDIA hardware, last updated 2026-09-29); it does not state an RTX Spark test.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄於 高通與 NVIDIA 硬體驗證，最後更新 2026-09-29），未明確說明 RTX Spark 測試。"
+        },
+        {
+          "en": "The link in Linaro's record points to an Arm64 beta installer, so early Arm64 builds may have been beta.",
+          "zh-TW": "Linaro 紀錄的連結指向 Arm64 beta 安裝檔，早期 Arm64 版本可能為 beta。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Google Drive, native, from 100.0.2.0",
+          "type": "aggregator",
+          "checked": "2026-12-27"
+        }
+      ],
+      "addedAt": "2026-12-27",
+      "verifiedAt": "2026-12-27",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "gopass",
       "name": "Gopass",
       "vendor": "Gopass contributors",
@@ -8436,11 +8638,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/h/Helm/Helm/4.3.2/Helm.Helm.installer.yaml",
           "title": "winget manifest: Helm 4.3.2 (arm64 zip)",
           "type": "aggregator",
-          "checked": "2026-11-29"
+          "checked": "2026-12-27"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-27",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9480,11 +9682,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/k/KiCad/KiCad/10.0.8/KiCad.KiCad.installer.yaml",
           "title": "winget manifest 10.0.8: kicad-10.0.8-arm64.exe",
           "type": "release",
-          "checked": "2026-11-29"
+          "checked": "2026-12-27"
         }
       ],
       "addedAt": "2026-11-29",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-27",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12801,11 +13003,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OO-Software/ShutUp10/3.7.1143/OO-Software.ShutUp10.installer.yaml",
           "title": "winget manifest 3.7.1143: ooshutup10_3.7.1143_arm64.exe",
           "type": "release",
-          "checked": "2026-11-29"
+          "checked": "2026-12-27"
         }
       ],
       "addedAt": "2026-11-14",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-27",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13717,11 +13919,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/geeksoftwareGmbH/PDF24Creator/11.36.0/geeksoftwareGmbH.PDF24Creator.installer.yaml",
           "title": "winget manifest 11.36.0: pdf24-creator-11.36.0-arm64.msi",
           "type": "release",
-          "checked": "2026-11-29"
+          "checked": "2026-12-27"
         }
       ],
       "addedAt": "2026-11-29",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-27",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13760,6 +13962,43 @@
       ],
       "addedAt": "2026-12-26",
       "verifiedAt": "2026-12-26",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "pgadmin-4",
+      "name": "pgAdmin 4",
+      "vendor": "pgAdmin",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "homepage": "https://www.pgadmin.org/",
+      "summary": {
+        "en": "PostgreSQL administration tool; Linaro lists it as native Arm64 and validated on NVIDIA hardware.",
+        "zh-TW": "PostgreSQL 管理工具；Linaro 列為原生 Arm64，並於 NVIDIA 硬體驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro record validated on NVIDIA hardware, last updated 2026-09-29); it does not state an RTX Spark test.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄於 NVIDIA 硬體驗證，最後更新 2026-09-29），未明確說明 RTX Spark 測試。"
+        },
+        {
+          "en": "Linaro's record gives no version number.",
+          "zh-TW": "Linaro 紀錄未提供版本號。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: pgAdmin 4, native",
+          "type": "aggregator",
+          "checked": "2026-12-27"
+        }
+      ],
+      "addedAt": "2026-12-27",
+      "verifiedAt": "2026-12-27",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -15586,11 +15825,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/astral-sh/ruff/0.17.6/astral-sh.ruff.installer.yaml",
           "title": "winget manifest 0.17.6: ruff-aarch64-pc-windows-msvc.zip",
           "type": "release",
-          "checked": "2026-11-29"
+          "checked": "2026-12-27"
         }
       ],
       "addedAt": "2026-11-29",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-27",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -17408,6 +17647,43 @@
       "hasConflict": false
     },
     {
+      "id": "tableplus",
+      "name": "TablePlus",
+      "vendor": "TablePlus",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "homepage": "https://tableplus.com/",
+      "summary": {
+        "en": "Database management GUI; Linaro lists it as native Arm64 and validated on NVIDIA hardware.",
+        "zh-TW": "資料庫管理圖形介面工具；Linaro 列為原生 Arm64，並於 NVIDIA 硬體驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro record validated on NVIDIA hardware, last updated 2026-09-29); it does not state an RTX Spark test.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄於 NVIDIA 硬體驗證，最後更新 2026-09-29），未明確說明 RTX Spark 測試。"
+        },
+        {
+          "en": "Linaro's record gives no version number.",
+          "zh-TW": "Linaro 紀錄未提供版本號。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: TablePlus, native",
+          "type": "aggregator",
+          "checked": "2026-12-27"
+        }
+      ],
+      "addedAt": "2026-12-27",
+      "verifiedAt": "2026-12-27",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "tailscale",
       "name": "Tailscale",
       "vendor": "Tailscale Inc.",
@@ -17912,11 +18188,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Terraform-docs/Terraform-docs/v0.25.1/Terraform-docs.Terraform-docs.installer.yaml",
           "title": "winget manifest v0.25.1: terraform-docs-v0.25.1-windows-arm64.zip",
           "type": "release",
-          "checked": "2026-11-29"
+          "checked": "2026-12-27"
         }
       ],
       "addedAt": "2026-11-14",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-27",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -17984,11 +18260,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/AivarAnnamaa/Thonny/5.0.1/AivarAnnamaa.Thonny.installer.yaml",
           "title": "winget manifest 5.0.1: thonny-5.0.1-arm64.exe",
           "type": "release",
-          "checked": "2026-11-29"
+          "checked": "2026-12-27"
         }
       ],
       "addedAt": "2026-11-29",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-27",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -18023,6 +18299,48 @@
       ],
       "addedAt": "2026-11-29",
       "verifiedAt": "2026-11-29",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "tiangong-ai",
+      "name": "TianGong AI (天工AI)",
+      "vendor": "Kunlun Tech",
+      "category": "ai",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.1.0.0+",
+      "homepage": "https://apps.microsoft.com/detail/9NBS0BLH052B",
+      "aliases": [
+        "天工AI",
+        "天工 AI"
+      ],
+      "summary": {
+        "en": "Kunlun Tech's Chinese AI assistant desktop app; Linaro lists it as native Arm64 from 1.1.0.0.",
+        "zh-TW": "崑崙萬維的中國 AI 助理桌面版；Linaro 列為自 1.1.0.0 起原生 Arm64。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro record validated on Qualcomm hardware, last updated 2026-03-02); it does not state an RTX Spark test.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄於 高通硬體驗證，最後更新 2026-03-02），未明確說明 RTX Spark 測試。"
+        },
+        {
+          "en": "Only Linaro's record was read; the vendor listing could not be reached from this environment.",
+          "zh-TW": "僅讀取 Linaro 紀錄；本環境無法連線原廠頁面。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: 天工AI (TianGong AI), native, from 1.1.0.0",
+          "type": "aggregator",
+          "checked": "2026-12-27"
+        }
+      ],
+      "addedAt": "2026-12-27",
+      "verifiedAt": "2026-12-27",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -19884,6 +20202,43 @@
       ],
       "addedAt": "2026-12-18",
       "verifiedAt": "2026-12-18",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "wireguard",
+      "name": "WireGuard",
+      "vendor": "WireGuard",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "homepage": "https://www.wireguard.com/",
+      "summary": {
+        "en": "WireGuard VPN client for Windows; Linaro lists it as native Arm64.",
+        "zh-TW": "WireGuard 的 Windows VPN 用戶端；Linaro 列為原生 Arm64。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro record validated on Qualcomm and NVIDIA hardware, last updated 2026-09-29); it does not state an RTX Spark test.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄於 高通與 NVIDIA 硬體驗證，最後更新 2026-09-29），未明確說明 RTX Spark 測試。"
+        },
+        {
+          "en": "Linaro's record gives no version number.",
+          "zh-TW": "Linaro 紀錄未提供版本號。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: WireGuard, native",
+          "type": "aggregator",
+          "checked": "2026-12-27"
+        }
+      ],
+      "addedAt": "2026-12-27",
+      "verifiedAt": "2026-12-27",
       "reportCount": 0,
       "hasConflict": false
     },
