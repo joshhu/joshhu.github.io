@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "apps": [
     {
       "id": "115-browser",
@@ -3863,6 +3863,40 @@
       "hasConflict": false
     },
     {
+      "id": "bugyo-cloud",
+      "name": "Bugyo Cloud (奉行クラウド)",
+      "vendor": "OBC (Japan)",
+      "category": "productivity",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64",
+      "homepage": "https://www.obcnet.jp/news/25015",
+      "summary": {
+        "en": "Japanese business accounting and payroll service client; Linaro lists it as running under emulation.",
+        "zh-TW": "日本的企業會計與薪資服務用戶端；Linaro 列為以模擬方式執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro record, last updated 2026-04-17); RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄，最後更新 2026-04-17），未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: 奉行クラウド, emulation",
+          "type": "aggregator",
+          "checked": "2026-12-29"
+        }
+      ],
+      "addedAt": "2026-12-29",
+      "verifiedAt": "2026-12-29",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "bun",
       "name": "Bun",
       "vendor": "Oven",
@@ -4088,6 +4122,40 @@
       "hasConflict": false
     },
     {
+      "id": "chatbox-ai",
+      "name": "Chatbox AI",
+      "vendor": "Mediocre, LLC",
+      "category": "ai",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.10.5+",
+      "homepage": "https://chatboxai.app/",
+      "summary": {
+        "en": "Desktop chat client for several AI model providers; Linaro lists it as native Arm64.",
+        "zh-TW": "可串接多家 AI 模型的桌面聊天用戶端；Linaro 列為原生 Arm64。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro record, last updated 2026-03-02); RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄，最後更新 2026-03-02），未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Chatbox AI, native, from 1.10.5",
+          "type": "aggregator",
+          "checked": "2026-12-29"
+        }
+      ],
+      "addedAt": "2026-12-29",
+      "verifiedAt": "2026-12-29",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "chatgpt-desktop",
       "name": "ChatGPT desktop app",
       "vendor": "OpenAI",
@@ -4113,11 +4181,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OpenAI/ChatGPT/26.1120.6357.0/OpenAI.ChatGPT.installer.yaml",
           "title": "winget manifest 26.1120.6357.0: ChatGPT-arm64.msix",
           "type": "release",
-          "checked": "2026-11-30"
+          "checked": "2026-12-29"
         }
       ],
       "addedAt": "2026-11-30",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-29",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4871,11 +4939,11 @@
           "url": "https://cursor.com/downloads",
           "title": "Cursor downloads",
           "type": "vendor",
-          "checked": "2026-11-30"
+          "checked": "2026-12-29"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-29",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5233,7 +5301,7 @@
       "scope": "rtx-spark",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "21.2",
+      "version": "21.2.2",
       "homepage": "https://www.blackmagicdesign.com/products/davinciresolve",
       "aliases": [
         "Resolve"
@@ -5249,11 +5317,11 @@
           "url": "https://davinciresolveclub.com/davinci-resolve-windows-x86-vs-arm/",
           "title": "DaVinci Resolve Club: Windows x86 vs Arm",
           "type": "community",
-          "checked": "2026-11-28"
+          "checked": "2026-12-29"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-29",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5957,11 +6025,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA record: 抖音 (Douyin), native, from 5.5.202",
           "type": "aggregator",
-          "checked": "2026-11-29"
+          "checked": "2026-12-29"
         }
       ],
       "addedAt": "2026-11-29",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-29",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8761,6 +8829,40 @@
       "hasConflict": false
     },
     {
+      "id": "hd-kakumei-eraser-8",
+      "name": "HD革命/Eraser Ver.8 PC Eraser",
+      "vendor": "Function (Japan)",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "8.0.1",
+      "homepage": "https://function-fc.com/eraser8forarm.html",
+      "summary": {
+        "en": "Japanese disk-wiping tool for whole PCs; Linaro lists the Arm edition as native Arm64.",
+        "zh-TW": "日本製的整台電腦資料完全抹除工具；Linaro 列為原生 Arm64（Arm 專用版）。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro record, last updated 2026-03-02); RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄，最後更新 2026-03-02），未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: HD革命/Eraser Ver.8 PC Eraser, native, 8.0.1",
+          "type": "aggregator",
+          "checked": "2026-12-29"
+        }
+      ],
+      "addedAt": "2026-12-29",
+      "verifiedAt": "2026-12-29",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "helium-browser",
       "name": "Helium",
       "vendor": "imputnet",
@@ -9067,11 +9169,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA record: 华为浏览器 (Huawei Browser), native, from 12.1.4.300",
           "type": "aggregator",
-          "checked": "2026-11-29"
+          "checked": "2026-12-29"
         }
       ],
       "addedAt": "2026-11-29",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-29",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -9135,11 +9237,45 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA record: 虎牙直播 (Huya Client), native, from 7.8.0.0",
           "type": "aggregator",
-          "checked": "2026-11-29"
+          "checked": "2026-12-29"
         }
       ],
       "addedAt": "2026-11-29",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-29",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "hwinfo",
+      "name": "HWiNFO",
+      "vendor": "HWiNFO",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "8.10+",
+      "homepage": "https://www.hwinfo.com/",
+      "summary": {
+        "en": "Hardware information and sensor monitor; Linaro lists the portable build as native Arm64.",
+        "zh-TW": "硬體資訊與感測器監控工具；Linaro 列為原生 Arm64（可攜版）。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro record, last updated 2026-03-02); RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄，最後更新 2026-03-02），未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: HWInfo Portable, native, from 8.10-5520",
+          "type": "aggregator",
+          "checked": "2026-12-29"
+        }
+      ],
+      "addedAt": "2026-12-29",
+      "verifiedAt": "2026-12-29",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10786,17 +10922,17 @@
           "url": "https://github.com/lyswhut/lx-music-desktop/releases/tag/v2.12.7",
           "title": "LX Music v2.12.7 release: arm64-Setup.exe and win_arm64-green.7z",
           "type": "release",
-          "checked": "2026-11-30"
+          "checked": "2026-12-29"
         },
         {
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/l/lyswhut/lx-music-desktop/2.12.7/lyswhut.lx-music-desktop.installer.yaml",
           "title": "winget manifest 2.12.7: arm64-Setup.exe",
           "type": "release",
-          "checked": "2026-11-30"
+          "checked": "2026-12-29"
         }
       ],
       "addedAt": "2026-11-30",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-29",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12411,6 +12547,40 @@
       "hasConflict": false
     },
     {
+      "id": "asus-musetree",
+      "name": "MuseTree",
+      "vendor": "ASUS",
+      "category": "ai",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "unlisted",
+      "homepage": "https://www.asus.com/",
+      "summary": {
+        "en": "ASUS AI creative app; Linaro lists it as native Arm64 and NVIDIA-validated.",
+        "zh-TW": "華碩的 AI 創作軟體；Linaro 列為原生 Arm64，並標示經 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro record, last updated 2026-09-29); RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄，最後更新 2026-09-29），未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: MuseTree, native, validated by NVIDIA",
+          "type": "aggregator",
+          "checked": "2026-12-29"
+        }
+      ],
+      "addedAt": "2026-12-29",
+      "verifiedAt": "2026-12-29",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "myasus",
       "name": "MyASUS",
       "vendor": "ASUS",
@@ -12449,6 +12619,40 @@
       ],
       "addedAt": "2026-12-16",
       "verifiedAt": "2026-12-16",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "n1xlaunch",
+      "name": "N1XLaunch",
+      "vendor": "retr0gr4d3",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "community",
+      "confidence": "low",
+      "version": "unlisted",
+      "homepage": "https://github.com/retr0gr4d3/N1XLAUNCH",
+      "summary": {
+        "en": "Community full-screen launcher for AI tools on RTX Spark (N1X) laptops with Copilot key support; built from source for Windows on Arm64.",
+        "zh-TW": "社群製作的全螢幕 AI 工具啟動器，支援 Copilot 鍵，適用 RTX Spark（N1X）筆電；需自行從原始碼建置 Arm64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "No prebuilt release; build with the .NET 10 SDK. The README does not state an RTX Spark test result, so scope is Windows on Arm.",
+          "zh-TW": "沒有預先編譯的發行版；需以 .NET 10 SDK 建置。README 未說明 RTX Spark 實測結果，因此範圍標為 Windows on Arm。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/retr0gr4d3/N1XLAUNCH",
+          "title": "README: needs Windows on ARM64 and .NET 10 SDK; scripts do not build for x64",
+          "type": "community",
+          "checked": "2026-12-29"
+        }
+      ],
+      "addedAt": "2026-12-29",
+      "verifiedAt": "2026-12-29",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13155,11 +13359,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/n/Nvidia/PersonalAIRouter/1.0.0/Nvidia.PersonalAIRouter.installer.yaml",
           "title": "winget manifest 1.0.0: NVPAIR-Setup-1.0.0-arm64.exe",
           "type": "release",
-          "checked": "2026-11-29"
+          "checked": "2026-12-29"
         }
       ],
       "addedAt": "2026-11-14",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-29",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16596,17 +16800,55 @@
           "url": "https://www.windowscentral.com/software-apps/signal-the-secure-messenger-finally-joins-the-arm64-club-for-windows-11",
           "title": "Windows Central: Signal Messenger for Windows is now Arm64-optimized (headline read; article body truncated)",
           "type": "review",
-          "checked": "2026-11-26"
+          "checked": "2026-12-29"
         },
         {
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: signal (native, 7.34.0, last updated 2026-09-29)",
           "type": "aggregator",
-          "checked": "2026-11-26"
+          "checked": "2026-12-29"
         }
       ],
       "addedAt": "2026-11-26",
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-29",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "sing-box",
+      "name": "sing-box",
+      "vendor": "SagerNet",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.14.9+",
+      "homepage": "https://sing-box.sagernet.org/",
+      "summary": {
+        "en": "Universal proxy platform; the 1.14.9 release ships a windows-arm64 zip.",
+        "zh-TW": "通用代理平台；1.14.9 版提供 windows-arm64 壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/SagerNet/sing-box/1.14.9/SagerNet.sing-box.installer.yaml",
+          "title": "winget manifest 1.14.9: sing-box-1.14.9-windows-arm64.zip",
+          "type": "release",
+          "checked": "2026-12-29"
+        }
+      ],
+      "addedAt": "2026-12-29",
+      "verifiedAt": "2026-12-29",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -17441,6 +17683,40 @@
       "hasConflict": false
     },
     {
+      "id": "asus-storycube",
+      "name": "StoryCube",
+      "vendor": "ASUS",
+      "category": "creative",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "unlisted",
+      "homepage": "https://www.asus.com/",
+      "summary": {
+        "en": "ASUS photo and media organizer; Linaro lists it as native Arm64 and NVIDIA-validated.",
+        "zh-TW": "華碩的相片與媒體整理軟體；Linaro 列為原生 Arm64，並標示經 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro record, last updated 2026-09-29); RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄，最後更新 2026-09-29），未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: StoryCube, native, validated by NVIDIA",
+          "type": "aggregator",
+          "checked": "2026-12-29"
+        }
+      ],
+      "addedAt": "2026-12-29",
+      "verifiedAt": "2026-12-29",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "strata-n1x",
       "name": "Strata (N1X community build)",
       "vendor": "zackyangzeqi-spec",
@@ -18225,11 +18501,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA record: 腾讯文档 (Tencent Documents), native, from 3.10.6.0",
           "type": "aggregator",
-          "checked": "2026-11-29"
+          "checked": "2026-12-29"
         }
       ],
       "addedAt": "2026-11-29",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-29",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -18590,11 +18866,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA record: 迅雷 (Thunder), prism, from 12.1.6.278",
           "type": "aggregator",
-          "checked": "2026-11-29"
+          "checked": "2026-12-29"
         }
       ],
       "addedAt": "2026-11-29",
-      "verifiedAt": "2026-11-29",
+      "verifiedAt": "2026-12-29",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -18671,6 +18947,40 @@
       ],
       "addedAt": "2026-12-12",
       "verifiedAt": "2026-12-12",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "tortoisegit",
+      "name": "TortoiseGit",
+      "vendor": "TortoiseGit",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.15+",
+      "homepage": "https://tortoisegit.org/",
+      "summary": {
+        "en": "Windows shell client for Git; Linaro lists it as native Arm64.",
+        "zh-TW": "整合於檔案總管的 Git 用戶端；Linaro 列為原生 Arm64。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro record, last updated 2026-03-02); RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄，最後更新 2026-03-02），未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: TortoiseGit, native, from 2.15.0.0",
+          "type": "aggregator",
+          "checked": "2026-12-29"
+        }
+      ],
+      "addedAt": "2026-12-29",
+      "verifiedAt": "2026-12-29",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -21311,6 +21621,40 @@
       "hasConflict": false
     },
     {
+      "id": "zero-virus-security",
+      "name": "ZERO Virus Security (ZEROウイルスセキュリティ)",
+      "vendor": "SOURCENEXT",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "14.2.0717",
+      "homepage": "https://www.sourcenext.com/product/security/zero-virus-security_b",
+      "summary": {
+        "en": "Japanese consumer antivirus; Linaro lists it as native Arm64.",
+        "zh-TW": "日本的消費型防毒軟體；Linaro 列為原生 Arm64。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro record, last updated 2026-03-02); RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄，最後更新 2026-03-02），未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: ZEROウイルスセキュリティ, native, 14.2.0717",
+          "type": "aggregator",
+          "checked": "2026-12-29"
+        }
+      ],
+      "addedAt": "2026-12-29",
+      "verifiedAt": "2026-12-29",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "zig",
       "name": "Zig",
       "vendor": "Zig Software Foundation",
@@ -21380,6 +21724,40 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-23",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "zoomit",
+      "name": "ZoomIt",
+      "vendor": "Microsoft (Sysinternals)",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "8.01+",
+      "homepage": "https://learn.microsoft.com/en-us/sysinternals/downloads/zoomit",
+      "summary": {
+        "en": "Screen zoom and annotation tool for presentations; Linaro lists it as native Arm64.",
+        "zh-TW": "簡報用的螢幕放大與標註工具；Linaro 列為原生 Arm64。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general (Linaro record, last updated 2026-03-02); RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm（Linaro 紀錄，最後更新 2026-03-02），未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: ZoomIt, native, from 8.01",
+          "type": "aggregator",
+          "checked": "2026-12-29"
+        }
+      ],
+      "addedAt": "2026-12-29",
+      "verifiedAt": "2026-12-29",
       "reportCount": 0,
       "hasConflict": false
     },
