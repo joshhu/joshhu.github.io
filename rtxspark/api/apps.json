@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "apps": [
     {
       "id": "115-browser",
@@ -4546,7 +4546,7 @@
       "status": "native",
       "scope": "windows-on-arm",
       "maturity": "stable",
-      "confidence": "high",
+      "confidence": "medium",
       "homepage": "https://claude.ai/download",
       "aliases": [
         "Claude"
@@ -4556,11 +4556,17 @@
           "url": "https://claude.ai/download",
           "title": "Claude downloads",
           "type": "vendor",
-          "checked": "2026-11-30"
+          "checked": "2026-12-30"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-30",
+      "caveats": [
+        {
+          "en": "On 2026-12-30 the download page listed only an x64 Windows installer and a Microsoft Store entry, with no explicit Arm64 download, so native status is no longer confirmed by the page. Re-verify when a vendor source states it.",
+          "zh-TW": "2026-12-30 下載頁面只列出 x64 Windows 安裝檔與 Microsoft Store 項目，沒有明確的 Arm64 下載，因此該頁面已無法確認原生狀態。待有廠商來源明確說明時再重新驗證。"
+        }
+      ],
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4599,6 +4605,44 @@
       ],
       "addedAt": "2026-12-23",
       "verifiedAt": "2026-12-23",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "claude-squad",
+      "name": "Claude Squad",
+      "vendor": "smtg-ai",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.0.20",
+      "homepage": "https://github.com/smtg-ai/claude-squad",
+      "summary": {
+        "en": "Terminal manager for several AI coding agent sessions; the 1.0.20 release ships a windows_arm64 zip.",
+        "zh-TW": "可同時管理多個 AI 程式碼代理工作階段的終端機工具；1.0.20 版提供 windows_arm64 壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/smtg-ai/ClaudeSquad/1.0.20/smtg-ai.ClaudeSquad.installer.yaml",
+          "title": "winget manifest 1.0.20: claude-squad_1.0.20_windows_arm64.zip",
+          "type": "release",
+          "checked": "2026-12-30"
+        }
+      ],
+      "addedAt": "2026-12-30",
+      "verifiedAt": "2026-12-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7254,11 +7298,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: feishu (emulation, 7.38.6)",
           "type": "aggregator",
-          "checked": "2026-12-01"
+          "checked": "2026-12-30"
         }
       ],
       "addedAt": "2026-11-14",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8179,6 +8223,44 @@
       ],
       "addedAt": "2026-11-23",
       "verifiedAt": "2026-12-16",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "gitea-cli",
+      "name": "Gitea CLI",
+      "vendor": "The Gitea Authors",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.3.0",
+      "homepage": "https://about.gitea.com/",
+      "summary": {
+        "en": "Command-line client for Gitea; the 2.3.0 release ships a windows-arm64 executable.",
+        "zh-TW": "Gitea 的命令列用戶端；2.3.0 版提供 windows-arm64 執行檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Gitea/CLI/2.3.0/Gitea.CLI.installer.yaml",
+          "title": "winget manifest 2.3.0: gitea-cli-2.3.0-windows-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-30"
+        }
+      ],
+      "addedAt": "2026-12-30",
+      "verifiedAt": "2026-12-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12196,6 +12278,40 @@
       "hasConflict": false
     },
     {
+      "id": "model-desk",
+      "name": "Model-Desk",
+      "vendor": "Hearts-miku (community)",
+      "category": "ai",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "version": "0.10.1",
+      "homepage": "https://github.com/Hearts-miku/Model-Desk",
+      "summary": {
+        "en": "Community bilingual local AI model manager for Windows 11 ARM64, shipped as a portable arm64 zip.",
+        "zh-TW": "社群製作的雙語本機 AI 模型管理工具，提供 Windows 11 ARM64 可攜式壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "Self-reported by one developer with no benchmarks. The exe is unsigned, and the author marks x64 as unverified.",
+          "zh-TW": "僅為單一開發者自述，沒有效能數據。執行檔未簽章，作者也標示 x64 版未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/Hearts-miku/Model-Desk",
+          "title": "README and release v0.10.1: Model-Desk-0.10.1-windows-arm64.zip; 'tested on NVIDIA RTX Spark N1X'",
+          "type": "community",
+          "checked": "2026-12-30"
+        }
+      ],
+      "addedAt": "2026-12-30",
+      "verifiedAt": "2026-12-30",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "mothx",
       "name": "MothX",
       "vendor": "OSCHINA",
@@ -13580,7 +13696,7 @@
           "url": "https://developer.nvidia.com/topics/ai/local-ai/port-apps",
           "title": "NVIDIA: porting local AI apps",
           "type": "vendor",
-          "checked": "2026-11-30"
+          "checked": "2026-12-30"
         },
         {
           "url": "https://github.com/ollama/ollama/releases/expanded_assets/v0.40.15",
@@ -13590,7 +13706,7 @@
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-30",
       "caveats": [
         {
           "en": "The Arm64 build ships as a ZIP; the release has no Arm64 OllamaSetup.exe.",
@@ -13761,11 +13877,11 @@
           "url": "https://docs.openclaw.ai/platforms/windows",
           "title": "OpenClaw on Windows",
           "type": "vendor",
-          "checked": "2026-11-30"
+          "checked": "2026-12-30"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -18219,6 +18335,44 @@
       "hasConflict": false
     },
     {
+      "id": "tablacus-explorer",
+      "name": "Tablacus Explorer",
+      "vendor": "Gaku (tablacus)",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "26.6.11+",
+      "homepage": "https://tablacus.github.io/explorer_en.html",
+      "summary": {
+        "en": "Tabbed file manager with add-on support; release 26.6.11 added an ARM64 build.",
+        "zh-TW": "支援附加元件的分頁式檔案總管；26.6.11 版新增 ARM64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "The maintainer says he has no Windows Arm device and could not test the ARM64 build; he asked users to report results.",
+          "zh-TW": "作者表示沒有 Windows Arm 裝置，無法自行測試 ARM64 版本，並請使用者回報結果。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/tablacus/TablacusExplorer/releases",
+          "title": "Releases: 26.6.11 'ARM64 support' with a TEARM64 zip; latest 26.12.20",
+          "type": "release",
+          "checked": "2026-12-30"
+        }
+      ],
+      "addedAt": "2026-12-30",
+      "verifiedAt": "2026-12-30",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "tableplus",
       "name": "TablePlus",
       "vendor": "TablePlus",
@@ -18735,6 +18889,44 @@
       "hasConflict": false
     },
     {
+      "id": "termscp",
+      "name": "termscp",
+      "vendor": "veeso",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.2.3",
+      "homepage": "https://github.com/veeso/termscp",
+      "summary": {
+        "en": "Terminal file-transfer client (SCP, SFTP, FTP, S3); the 1.2.3 release ships an aarch64-pc-windows-msvc zip.",
+        "zh-TW": "終端機檔案傳輸用戶端（SCP、SFTP、FTP、S3）；1.2.3 版提供 aarch64-pc-windows-msvc 壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/v/veeso/termscp/1.2.3/veeso.termscp.installer.yaml",
+          "title": "winget manifest 1.2.3: termscp-v1.2.3-aarch64-pc-windows-msvc.zip",
+          "type": "release",
+          "checked": "2026-12-30"
+        }
+      ],
+      "addedAt": "2026-12-30",
+      "verifiedAt": "2026-12-30",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "terraform-docs",
       "name": "terraform-docs",
       "vendor": "terraform-docs",
@@ -18917,6 +19109,44 @@
       "hasConflict": false
     },
     {
+      "id": "tldraw-offline",
+      "name": "tldraw offline",
+      "vendor": "tldraw",
+      "category": "creative",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.28.0",
+      "homepage": "https://tldraw.com",
+      "summary": {
+        "en": "Offline desktop whiteboard app; the 1.28.0 release ships a win-arm64 installer.",
+        "zh-TW": "離線版桌面白板應用程式；1.28.0 版提供 win-arm64 安裝檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/tldraw/tldraw-offline/1.28.0/tldraw.tldraw-offline.installer.yaml",
+          "title": "winget manifest 1.28.0: tldraw-office-win-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-30"
+        }
+      ],
+      "addedAt": "2026-12-30",
+      "verifiedAt": "2026-12-30",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "todoist",
       "name": "Todoist",
       "vendor": "Doist",
@@ -19019,6 +19249,44 @@
       ],
       "addedAt": "2026-12-20",
       "verifiedAt": "2026-12-20",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "trend-micro-apex-one",
+      "name": "Trend Micro Apex One Security Agent",
+      "vendor": "Trend Micro 趨勢科技",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "20.0.0-6912",
+      "homepage": "https://www.trendmicro.com/en_us/business/products/endpoint-security.html",
+      "summary": {
+        "en": "Trend Micro's business endpoint security agent; Linaro lists the Arm build as native.",
+        "zh-TW": "趨勢科技的企業端點防護代理程式；Linaro 記錄 Arm 版為原生。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page was not read; the result rests on the Linaro record alone. Enterprise agents may need Arm-specific policies from the management console.",
+          "zh-TW": "未讀取廠商頁面，結果僅依據 Linaro 記錄。企業版代理程式可能需要在管理主控台另設 Arm 專用政策。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record trendmicroapex: native, 20.0.0-6912, validated on Qualcomm, updated 2026-03-02",
+          "type": "aggregator",
+          "checked": "2026-12-30"
+        }
+      ],
+      "addedAt": "2026-12-30",
+      "verifiedAt": "2026-12-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -19242,11 +19510,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/u/Unity/UnityHub/3.22.6.65535/Unity.UnityHub.installer.yaml",
           "title": "winget manifest: Unity Hub 3.22.6 (arm64 installer)",
           "type": "aggregator",
-          "checked": "2026-12-01"
+          "checked": "2026-12-30"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -19506,6 +19774,44 @@
       "hasConflict": false
     },
     {
+      "id": "vibe-kanban",
+      "name": "Vibe Kanban",
+      "vendor": "Bloop AI",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "0.1.48",
+      "homepage": "https://github.com/BloopAI/vibe-kanban",
+      "summary": {
+        "en": "Kanban board for running AI coding agents; the 0.1.48 release ships a windows-arm64 zip.",
+        "zh-TW": "用來管理 AI 程式碼代理的看板工具；0.1.48 版提供 windows-arm64 壓縮檔。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Only the installer architecture in the winget manifest was confirmed; runtime behavior is untested.",
+          "zh-TW": "只確認了 winget 資訊清單中的安裝檔架構，執行行為尚未驗證。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/BloopAI/VibeKanban/0.1.48.1796459290/BloopAI.VibeKanban.installer.yaml",
+          "title": "winget manifest 0.1.48: windows-arm64-vibe-kanban.zip",
+          "type": "release",
+          "checked": "2026-12-30"
+        }
+      ],
+      "addedAt": "2026-12-30",
+      "verifiedAt": "2026-12-30",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "vim",
       "name": "Vim",
       "vendor": "Bram Moolenaar et al.",
@@ -19571,11 +19877,11 @@
           "url": "https://learn.microsoft.com/en-us/visualstudio/install/visual-studio-on-arm-devices",
           "title": "Visual Studio on Arm devices",
           "type": "vendor",
-          "checked": "2026-11-30"
+          "checked": "2026-12-30"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -19605,7 +19911,7 @@
           "url": "https://code.visualstudio.com/download",
           "title": "VS Code downloads",
           "type": "vendor",
-          "checked": "2026-11-20"
+          "checked": "2026-12-30"
         },
         {
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VisualStudioCode/1.148.0/Microsoft.VisualStudioCode.installer.yaml",
@@ -19615,7 +19921,7 @@
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -19774,11 +20080,11 @@
           "url": "https://www.videolan.org/vlc/download-windows.html",
           "title": "VLC for Windows downloads",
           "type": "vendor",
-          "checked": "2026-11-30"
+          "checked": "2026-12-30"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -19873,11 +20179,11 @@
           "url": "https://github.com/SystemPanic/vllm-windows/releases/tag/v0.32.0_spark",
           "title": "SystemPanic/vllm-windows v0.32.0_spark",
           "type": "community",
-          "checked": "2026-11-30"
+          "checked": "2026-12-30"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -20379,11 +20685,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA record: 企业微信 (WeCom), emulation, from 4.133.600",
           "type": "aggregator",
-          "checked": "2026-11-30"
+          "checked": "2026-12-30"
         }
       ],
       "addedAt": "2026-11-30",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -20403,11 +20709,11 @@
           "url": "https://learn.microsoft.com/surface/surface-arm-faq",
           "title": "Surface Arm FAQ",
           "type": "vendor",
-          "checked": "2026-11-30"
+          "checked": "2026-12-30"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-30",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -21908,6 +22214,44 @@
       ],
       "addedAt": "2026-11-07",
       "verifiedAt": "2026-11-07",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "tonghuashun",
+      "name": "同花顺远航版 (Tong Hua Shun)",
+      "vendor": "浙江核新同花顺网络信息股份有限公司",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "10.0.2.0",
+      "homepage": "https://apps.microsoft.com/detail/XP99VSXH2MLSVC",
+      "summary": {
+        "en": "Widely used Chinese stock-trading and market-data terminal; Linaro lists the Windows build as native.",
+        "zh-TW": "廣受使用的中國股票交易與行情軟體；Linaro 記錄 Windows 版為原生。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor and Microsoft Store pages were not read; the result rests on the Linaro record alone.",
+          "zh-TW": "未讀取廠商與 Microsoft Store 頁面，結果僅依據 Linaro 記錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record tonghuashun: native, 10.0.2.0, validated on Qualcomm, updated 2026-03-02",
+          "type": "aggregator",
+          "checked": "2026-12-30"
+        }
+      ],
+      "addedAt": "2026-12-30",
+      "verifiedAt": "2026-12-30",
       "reportCount": 0,
       "hasConflict": false
     },
