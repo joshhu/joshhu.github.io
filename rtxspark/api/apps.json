@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "apps": [
     {
       "id": "115-browser",
@@ -2621,7 +2621,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "1.47.1",
+      "version": "1.48.0",
       "homepage": "https://azure.microsoft.com/products/storage/storage-explorer",
       "summary": {
         "en": "Azure Storage Explorer has a Windows Arm64 installer (StorageExplorer-windows-arm64.exe) in v1.47.1.",
@@ -2635,14 +2635,14 @@
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Azure/StorageExplorer/1.47.1/Microsoft.Azure.StorageExplorer.installer.yaml",
-          "title": "winget manifest: Azure Storage Explorer 1.47.1 (arm64 installer)",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/Azure/StorageExplorer/1.48.0/Microsoft.Azure.StorageExplorer.installer.yaml",
+          "title": "winget manifest 1.48.0: StorageExplorer-windows-arm64.exe",
           "type": "aggregator",
-          "checked": "2026-12-01"
+          "checked": "2026-12-31"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-31",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -2916,7 +2916,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "8.05",
+      "version": "8.06",
       "homepage": "https://www.bandisoft.com/bandiview/",
       "summary": {
         "en": "Image viewer from Korea. The winget manifest lists an arm64 installer.",
@@ -2930,14 +2930,14 @@
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/Bandisoft/BandiView/8.05/Bandisoft.BandiView.installer.yaml",
-          "title": "winget manifest 8.05: arm64 installer",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/Bandisoft/BandiView/8.06/Bandisoft.BandiView.installer.yaml",
+          "title": "winget manifest 8.06: arm64 installer",
           "type": "release",
-          "checked": "2026-12-01"
+          "checked": "2026-12-31"
         }
       ],
       "addedAt": "2026-12-01",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-31",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3570,7 +3570,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "6.1.7",
+      "version": "6.1.10",
       "homepage": "https://www.bitwig.com",
       "summary": {
         "en": "Music production software. The winget manifest links the Windows Arm installer (released 2026-11-05).",
@@ -3588,14 +3588,14 @@
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/bitwig/bitwig/6.1.7/bitwig.bitwig.installer.yaml",
-          "title": "winget manifest 6.1.7: arm64 installer",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/bitwig/bitwig/6.1.10/bitwig.bitwig.installer.yaml",
+          "title": "winget manifest 6.1.10: arm64 installer",
           "type": "release",
-          "checked": "2026-12-01"
+          "checked": "2026-12-31"
         }
       ],
       "addedAt": "2026-12-01",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-31",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6881,7 +6881,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "9.3.8",
+      "version": "9.3.10",
       "homepage": "https://github.com/Euro-Office/DesktopEditors",
       "summary": {
         "en": "Open-source office suite with a Windows Arm64 installer in v9.3.8 (released 2026-11-14).",
@@ -6895,14 +6895,14 @@
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EuroOffice/DesktopEditors/9.3.8.0/EuroOffice.DesktopEditors.installer.yaml",
-          "title": "winget manifest: Euro-Office Desktop Editors 9.3.8.0 (arm64 installer)",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/EuroOffice/DesktopEditors/9.3.10/EuroOffice.DesktopEditors.installer.yaml",
+          "title": "winget manifest 9.3.10: Euro-Office-DesktopEditors-9.3.10-0-windows-arm64.exe",
           "type": "aggregator",
-          "checked": "2026-12-01"
+          "checked": "2026-12-31"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-31",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7040,13 +7040,13 @@
       "evidence": [
         {
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/e/eMedley/examNBrowser/10.7.1/eMedley.examNBrowser.installer.yaml",
-          "title": "winget manifest 10.7.1: arm64 installer",
+          "title": "winget manifest 10.7.1: setup-arm64.zip",
           "type": "release",
-          "checked": "2026-12-01"
+          "checked": "2026-12-31"
         }
       ],
       "addedAt": "2026-12-01",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-31",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8911,6 +8911,48 @@
       "hasConflict": false
     },
     {
+      "id": "hd-kakumei-copydrive-8",
+      "name": "HD革命/CopyDrive Ver.8",
+      "vendor": "Function (Japan)",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "8.1.1",
+      "homepage": "https://function-fc.com/copydrive8forarm.html",
+      "summary": {
+        "en": "Japanese disk copy and backup tool with an Arm edition. Linaro records a native Arm64 build.",
+        "zh-TW": "日本的磁碟複製與備份工具，提供 Arm 版。Linaro 記錄有原生 Arm64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page was not read; the result rests on the Linaro record alone.",
+          "zh-TW": "未讀取廠商頁面，結果僅依據 Linaro 記錄。"
+        },
+        {
+          "en": "Disk tools use low-level drivers; behavior on RTX Spark is unknown.",
+          "zh-TW": "磁碟工具使用底層驅動程式，在 RTX Spark 上的行為未知。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record hdcopydrivever8: native, 8.1.1, validated on Qualcomm, updated 2026-03-02",
+          "type": "aggregator",
+          "checked": "2026-12-31"
+        }
+      ],
+      "addedAt": "2026-12-31",
+      "verifiedAt": "2026-12-31",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "hd-kakumei-eraser-8",
       "name": "HD革命/Eraser Ver.8 PC Eraser",
       "vendor": "Function (Japan)",
@@ -10522,13 +10564,13 @@
       "evidence": [
         {
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JLC/LCEDA/Pro/3.2.186/JLC.LCEDA.Pro.installer.yaml",
-          "title": "winget manifest 3.2.186: arm64 installer",
+          "title": "winget manifest 3.2.186: lceda-pro-windows-arm64-3.2.186.exe",
           "type": "release",
-          "checked": "2026-12-01"
+          "checked": "2026-12-31"
         }
       ],
       "addedAt": "2026-12-01",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-31",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -11254,7 +11296,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "6.4.0",
+      "version": "6.4.3",
       "homepage": "https://mattermost.com/apps/",
       "summary": {
         "en": "Team chat desktop app. The release ships mattermost-desktop-6.4.0-win-arm64.msi.",
@@ -11268,14 +11310,14 @@
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Mattermost/MattermostDesktop/6.4.0/Mattermost.MattermostDesktop.installer.yaml",
-          "title": "winget manifest 6.4.0: arm64 installer",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Mattermost/MattermostDesktop/6.4.3/Mattermost.MattermostDesktop.installer.yaml",
+          "title": "winget manifest 6.4.3: mattermost-desktop-6.4.3-win-arm64.msi",
           "type": "release",
-          "checked": "2026-12-01"
+          "checked": "2026-12-31"
         }
       ],
       "addedAt": "2026-12-01",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-31",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12312,6 +12354,40 @@
       "hasConflict": false
     },
     {
+      "id": "mole",
+      "name": "Mole",
+      "vendor": "Tw93",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "0.22.0",
+      "homepage": "https://mole.fit/windows",
+      "summary": {
+        "en": "PC cleaner, uninstaller and monitor. The winget manifest lists a Windows arm64 installer.",
+        "zh-TW": "電腦清理、解除安裝與監控工具，winget 清單提供 Windows arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/tw93/Mole/0.22.0/tw93.Mole.installer.yaml",
+          "title": "winget manifest 0.22.0: Tw93.Mole-0.22.0-win-arm64-Setup.exe",
+          "type": "release",
+          "checked": "2026-12-31"
+        }
+      ],
+      "addedAt": "2026-12-31",
+      "verifiedAt": "2026-12-31",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "mothx",
       "name": "MothX",
       "vendor": "OSCHINA",
@@ -12811,6 +12887,40 @@
       "hasConflict": false
     },
     {
+      "id": "nats-server",
+      "name": "NATS Server",
+      "vendor": "NATS Authors",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.15.4",
+      "homepage": "https://github.com/nats-io/nats-server",
+      "summary": {
+        "en": "High-performance messaging server. The winget manifest lists a Windows arm64 build.",
+        "zh-TW": "高效能訊息伺服器，winget 清單提供 Windows arm64 版。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/n/NATSAuthors/NATSServer/2.15.4/NATSAuthors.NATSServer.installer.yaml",
+          "title": "winget manifest 2.15.4: nats-server-v2.15.4-windows-arm64.zip",
+          "type": "release",
+          "checked": "2026-12-31"
+        }
+      ],
+      "addedAt": "2026-12-31",
+      "verifiedAt": "2026-12-31",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "naver-mybox",
       "name": "Naver MyBox",
       "vendor": "Naver",
@@ -13049,6 +13159,40 @@
       ],
       "addedAt": "2026-11-17",
       "verifiedAt": "2026-12-06",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "nextcloud-office-desktop",
+      "name": "Nextcloud Office Desktop",
+      "vendor": "Nextcloud GmbH",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "9.3.10",
+      "homepage": "https://nextcloud.com/office/",
+      "summary": {
+        "en": "Desktop editors for documents stored on Nextcloud. The winget manifest lists a Windows arm64 installer.",
+        "zh-TW": "用於編輯 Nextcloud 文件的桌面編輯器，winget 清單提供 Windows arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/n/Nextcloud/Office/9.3.10/Nextcloud.Office.installer.yaml",
+          "title": "winget manifest 9.3.10: Nextcloud-Office-DesktopEditors-9.3.10-0-windows-arm64.exe",
+          "type": "release",
+          "checked": "2026-12-31"
+        }
+      ],
+      "addedAt": "2026-12-31",
+      "verifiedAt": "2026-12-31",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13740,13 +13884,13 @@
       "evidence": [
         {
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/ONLYOFFICE/DesktopEditors/10.0.0/ONLYOFFICE.DesktopEditors.installer.yaml",
-          "title": "winget manifest: ONLYOFFICE Desktop Editors 10.0.0 (arm64 installer)",
+          "title": "winget manifest 10.0.0: DesktopEditors_arm64.exe",
           "type": "aggregator",
-          "checked": "2026-12-01"
+          "checked": "2026-12-31"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-31",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16257,13 +16401,13 @@
       "evidence": [
         {
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RoyalApps/RoyalTS/7/7.4.51113.0/RoyalApps.RoyalTS.7.installer.yaml",
-          "title": "winget manifest: Royal TS 7.4.51113.0 (arm64 MSI)",
+          "title": "winget manifest 7.4.51113.0: royaltsinstaller_7.04.51113.0_arm64.msi",
           "type": "aggregator",
-          "checked": "2026-12-01"
+          "checked": "2026-12-31"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-31",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16310,7 +16454,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "4.0.9",
+      "version": "4.0.10",
       "homepage": "https://rubyinstaller.org",
       "summary": {
         "en": "Ruby for Windows has an Arm64 installer (rubyinstaller-4.0.9-1-arm.exe).",
@@ -16328,14 +16472,14 @@
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RubyInstallerTeam/Ruby/4/0/4.0.9-1/RubyInstallerTeam.Ruby.4.0.installer.yaml",
-          "title": "winget manifest: RubyInstaller 4.0.9-1 (arm64 installer)",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RubyInstallerTeam/Ruby/4/0/4.0.10-1/RubyInstallerTeam.Ruby.4.0.installer.yaml",
+          "title": "winget manifest 4.0.10-1: arm64 installer",
           "type": "aggregator",
-          "checked": "2026-12-01"
+          "checked": "2026-12-31"
         }
       ],
       "addedAt": "2026-11-15",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-31",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -18418,7 +18562,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "high",
-      "version": "1.104.4",
+      "version": "1.106.5",
       "homepage": "https://tailscale.com",
       "summary": {
         "en": "Tailscale publishes a Windows Arm64 installer on its package site.",
@@ -18438,14 +18582,14 @@
           "checked": "2026-11-02"
         },
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tailscale/Tailscale/1.104.4/Tailscale.Tailscale.installer.yaml",
-          "title": "winget manifest 1.104.4: tailscale-setup-1.104.4-arm64.msi",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tailscale/Tailscale/1.106.5/Tailscale.Tailscale.installer.yaml",
+          "title": "winget manifest 1.106.5: tailscale-setup-1.106.5-arm64.msi",
           "type": "release",
-          "checked": "2026-12-01"
+          "checked": "2026-12-31"
         }
       ],
       "addedAt": "2026-11-02",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-31",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -19556,6 +19700,40 @@
       "hasConflict": false
     },
     {
+      "id": "usacloud",
+      "name": "usacloud",
+      "vendor": "SAKURA internet (sacloud)",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.22.13",
+      "homepage": "https://github.com/sacloud/usacloud",
+      "summary": {
+        "en": "Command-line client for SAKURA Cloud, a Japanese cloud provider. The winget manifest lists a Windows arm64 build.",
+        "zh-TW": "日本 SAKURA Cloud 的命令列工具，winget 清單提供 Windows arm64 版。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/sacloud/usacloud/1.22.13/sacloud.usacloud.installer.yaml",
+          "title": "winget manifest 1.22.13: usacloud_windows-arm64.zip",
+          "type": "release",
+          "checked": "2026-12-31"
+        }
+      ],
+      "addedAt": "2026-12-31",
+      "verifiedAt": "2026-12-31",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "usbip-win2",
       "name": "USBip (usbip-win2)",
       "vendor": "vadimgrn",
@@ -20482,7 +20660,7 @@
       "scope": "windows-on-arm",
       "maturity": "stable",
       "confidence": "medium",
-      "version": "46.11.0.36194",
+      "version": "46.12.0.36362",
       "homepage": "https://www.webex.com",
       "summary": {
         "en": "Meeting and calling client. The winget manifest lists a win-arm-64 Webex.msi.",
@@ -20496,14 +20674,14 @@
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cisco/Webex/46.11.0.36194/Cisco.Webex.installer.yaml",
-          "title": "winget manifest 46.11.0.36194: arm64 installer",
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/c/Cisco/Webex/46.12.0.36362/Cisco.Webex.installer.yaml",
+          "title": "winget manifest 46.12.0.36362: arm64 installer",
           "type": "release",
-          "checked": "2026-12-01"
+          "checked": "2026-12-31"
         }
       ],
       "addedAt": "2026-12-01",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2026-12-31",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -21459,6 +21637,44 @@
       "hasConflict": false
     },
     {
+      "id": "ymir",
+      "name": "Ymir",
+      "vendor": "StrikerX3",
+      "category": "game",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "0.4.1",
+      "homepage": "https://github.com/ymir-emu/Ymir",
+      "summary": {
+        "en": "Sega Saturn emulator (work in progress). The winget manifest lists a Windows ARM64 build.",
+        "zh-TW": "世嘉 Saturn 模擬器（開發中），winget 清單提供 Windows ARM64 版。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Emulator is described as work in progress.",
+          "zh-TW": "此模擬器仍在開發中。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/StrikerX3/Ymir/0.4.1/StrikerX3.Ymir.installer.yaml",
+          "title": "winget manifest 0.4.1: ymir-windows-ARM64-v0.4.1.zip",
+          "type": "release",
+          "checked": "2026-12-31"
+        }
+      ],
+      "addedAt": "2026-12-31",
+      "verifiedAt": "2026-12-31",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "youdao-dict",
       "name": "Youdao Dict (有道词典)",
       "vendor": "NetEase",
@@ -22174,6 +22390,44 @@
       "hasConflict": false
     },
     {
+      "id": "edraw-max",
+      "name": "亿图图示 (Edraw Max)",
+      "vendor": "Shenzhen Edraw Software",
+      "category": "productivity",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "x64 14.2.2.126",
+      "homepage": "https://www.edrawsoft.cn/edrawmax/",
+      "summary": {
+        "en": "Chinese edition of the Edraw diagramming tool. Linaro records it as running through emulation, with Qualcomm and NVIDIA validation marks.",
+        "zh-TW": "億圖圖示（Edraw Max）中國版。Linaro 記錄為透過模擬執行，並列有 Qualcomm 與 NVIDIA 驗證標記。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page was not read; the result rests on the Linaro record alone.",
+          "zh-TW": "未讀取廠商頁面，結果僅依據 Linaro 記錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record edrawmax: emulation, 14.2.2.126, validated on Qualcomm and NVIDIA, updated 2026-03-02",
+          "type": "aggregator",
+          "checked": "2026-12-31"
+        }
+      ],
+      "addedAt": "2026-12-31",
+      "verifiedAt": "2026-12-31",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "nhi-card-component",
       "name": "健保卡網路服務註冊元件",
       "vendor": "衛生福利部中央健康保險署",
@@ -22528,6 +22782,86 @@
       "hasConflict": false
     },
     {
+      "id": "dida365",
+      "name": "滴答清单 (Dida365)",
+      "vendor": "Hangzhou Suibiji Network Technology",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "6.2.2.0",
+      "homepage": "https://dida365.com/windows",
+      "summary": {
+        "en": "Chinese to-do and calendar app (the Chinese edition of TickTick). Linaro records a native Arm64 build.",
+        "zh-TW": "中國的待辦與行事曆應用（TickTick 中國版）。Linaro 記錄有原生 Arm64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page was not read; the result rests on the Linaro record alone.",
+          "zh-TW": "未讀取廠商頁面，結果僅依據 Linaro 記錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record dida365: native, 6.2.2.0, validated on Qualcomm, updated 2026-03-02",
+          "type": "aggregator",
+          "checked": "2026-12-31"
+        }
+      ],
+      "addedAt": "2026-12-31",
+      "verifiedAt": "2026-12-31",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "huorong-security",
+      "name": "火绒安全 (Huorong Security)",
+      "vendor": "Beijing Huorong Network Technology",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "6.0.5.4",
+      "homepage": "https://www.huorong.cn/",
+      "summary": {
+        "en": "Chinese antivirus. Linaro records a native Arm64 build.",
+        "zh-TW": "中國的防毒軟體。Linaro 記錄有原生 Arm64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page was not read; the result rests on the Linaro record alone.",
+          "zh-TW": "未讀取廠商頁面，結果僅依據 Linaro 記錄。"
+        },
+        {
+          "en": "Security software installs drivers; check driver support on RTX Spark before relying on it.",
+          "zh-TW": "安全軟體會安裝驅動程式，使用前請確認 RTX Spark 的驅動支援。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record huorongsecurity: native, 6.0.5.4, validated on Qualcomm, updated 2026-03-02",
+          "type": "aggregator",
+          "checked": "2026-12-31"
+        }
+      ],
+      "addedAt": "2026-12-31",
+      "verifiedAt": "2026-12-31",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "iqiyi",
       "name": "爱奇艺 (iQIYI)",
       "vendor": "爱奇艺 (iQIYI)",
@@ -22613,6 +22947,44 @@
       ],
       "addedAt": "2026-11-19",
       "verifiedAt": "2026-12-08",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "foxit-pdf-editor",
+      "name": "福昕高级PDF编辑器 (Foxit PDF Editor Professional)",
+      "vendor": "Fujian Foxit Software",
+      "category": "productivity",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "13.0.2.221",
+      "homepage": "https://cn.fuxinsoft.cn/download/",
+      "summary": {
+        "en": "Chinese edition of Foxit's PDF editor. Linaro records a native Arm64 build.",
+        "zh-TW": "福昕 PDF 編輯器中國版。Linaro 記錄有原生 Arm64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page was not read; the result rests on the Linaro record alone.",
+          "zh-TW": "未讀取廠商頁面，結果僅依據 Linaro 記錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record pdffoxitpdfeditorprofessionaledition: native, 13.0.2.221, validated on Qualcomm, updated 2026-03-02",
+          "type": "aggregator",
+          "checked": "2026-12-31"
+        }
+      ],
+      "addedAt": "2026-12-31",
+      "verifiedAt": "2026-12-31",
       "reportCount": 0,
       "hasConflict": false
     },
