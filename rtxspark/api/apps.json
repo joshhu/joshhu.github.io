@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "apps": [
     {
       "id": "115-browser",
@@ -1045,7 +1045,7 @@
           "url": "https://affinity.studio/download",
           "title": "Affinity downloads",
           "type": "vendor",
-          "checked": "2026-11-15"
+          "checked": "2027-01-01"
         },
         {
           "url": "https://learn.microsoft.com/surface/surface-arm-faq",
@@ -1055,7 +1055,7 @@
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3922,11 +3922,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/Oven-sh/Bun/1.4.4/Oven-sh.Bun.installer.yaml",
           "title": "winget manifest 1.4.4: bun-windows-aarch64.zip",
           "type": "release",
-          "checked": "2026-12-02"
+          "checked": "2027-01-01"
         }
       ],
       "addedAt": "2026-11-07",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4530,11 +4530,11 @@
           "url": "https://code.claude.com/docs/en/setup",
           "title": "Claude Code setup",
           "type": "vendor",
-          "checked": "2026-12-02"
+          "checked": "2027-01-01"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4925,11 +4925,11 @@
           "url": "https://forums.developer.nvidia.com/t/rtx-spark-getting-started-with-development/385976",
           "title": "NVIDIA: getting started with RTX Spark development",
           "type": "vendor",
-          "checked": "2026-12-03"
+          "checked": "2027-01-01"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2027-01-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5957,11 +5957,11 @@
           "url": "https://docs.docker.com/desktop/setup/install/windows-install/",
           "title": "Install Docker Desktop on Windows",
           "type": "vendor",
-          "checked": "2026-12-02"
+          "checked": "2027-01-01"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -6183,6 +6183,40 @@
       ],
       "addedAt": "2026-11-22",
       "verifiedAt": "2026-12-14",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "duckstation",
+      "name": "DuckStation",
+      "vendor": "Stenzek",
+      "category": "game",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "0.1.13282",
+      "homepage": "https://www.duckstation.org",
+      "summary": {
+        "en": "PlayStation 1 emulator. The release ships duckstation-windows-arm64-release.zip.",
+        "zh-TW": "PlayStation 1 模擬器。發行版提供 duckstation-windows-arm64-release.zip。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Stenzek/DuckStation/0.1.13282/Stenzek.DuckStation.installer.yaml",
+          "title": "winget manifest 0.1.13282: duckstation-windows-arm64-release.zip",
+          "type": "release",
+          "checked": "2027-01-01"
+        }
+      ],
+      "addedAt": "2027-01-01",
+      "verifiedAt": "2027-01-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -7360,11 +7394,11 @@
           "url": "https://www.figma.com/downloads/",
           "title": "Figma downloads",
           "type": "vendor",
-          "checked": "2026-12-02"
+          "checked": "2027-01-01"
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -8911,6 +8945,48 @@
       "hasConflict": false
     },
     {
+      "id": "haozip",
+      "name": "Haozip (好压)",
+      "vendor": "2345 Mobile Technology",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 6.5.1.112",
+      "homepage": "https://haozip.2345.cc/",
+      "aliases": [
+        "好压",
+        "好壓"
+      ],
+      "summary": {
+        "en": "Chinese file compression tool from 2345. Linaro lists the x64 build as running under emulation.",
+        "zh-TW": "2345 的中國檔案壓縮工具。Linaro 列出 x64 版以模擬方式執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: haozip (emulation, validated by Qualcomm; record updated 2026-03-02)",
+          "type": "aggregator",
+          "checked": "2027-01-01"
+        }
+      ],
+      "addedAt": "2027-01-01",
+      "verifiedAt": "2027-01-01",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "hd-kakumei-copydrive-8",
       "name": "HD革命/CopyDrive Ver.8",
       "vendor": "Function (Japan)",
@@ -9472,6 +9548,40 @@
       ],
       "addedAt": "2026-12-07",
       "verifiedAt": "2026-12-07",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "ilspy",
+      "name": "ILSpy",
+      "vendor": "ICSharpCode",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "11.3.0.10298",
+      "homepage": "https://github.com/icsharpcode/ILSpy",
+      "summary": {
+        "en": "Open-source .NET assembly browser and decompiler. The release ships arm64 MSI and zip builds.",
+        "zh-TW": "開源的 .NET 組件瀏覽與反編譯工具。發行版提供 arm64 的 MSI 與 zip 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/icsharpcode/ILSpy/11.3.0.10298/icsharpcode.ILSpy.installer.yaml",
+          "title": "winget manifest 11.3.0.10298: arm64 msi and zip",
+          "type": "release",
+          "checked": "2027-01-01"
+        }
+      ],
+      "addedAt": "2027-01-01",
+      "verifiedAt": "2027-01-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -10167,6 +10277,48 @@
       ],
       "addedAt": "2026-11-12",
       "verifiedAt": "2026-12-18",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "kimi-desktop",
+      "name": "Kimi Desktop (Kimi AI智能助手)",
+      "vendor": "Moonshot AI",
+      "category": "ai",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 1.2.0",
+      "homepage": "https://kimi.moonshot.cn/",
+      "aliases": [
+        "Kimi AI智能助手",
+        "Kimi"
+      ],
+      "summary": {
+        "en": "Desktop client for Moonshot AI's Kimi assistant. Linaro lists the x64 build as running under emulation.",
+        "zh-TW": "月之暗面 Kimi 智慧助理的桌面用戶端。Linaro 列出 x64 版以模擬方式執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: kimiaikimiaiassistant (emulation, validated by Qualcomm; record updated 2026-03-02)",
+          "type": "aggregator",
+          "checked": "2027-01-01"
+        }
+      ],
+      "addedAt": "2027-01-01",
+      "verifiedAt": "2027-01-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -12287,6 +12439,40 @@
       "hasConflict": false
     },
     {
+      "id": "mise",
+      "name": "mise",
+      "vendor": "jdx",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2026.12.15",
+      "homepage": "https://mise.jdx.dev",
+      "summary": {
+        "en": "Polyglot tool version manager. The release ships mise-v2026.12.15-windows-arm64.zip.",
+        "zh-TW": "多語言工具版本管理器。發行版提供 mise-v2026.12.15-windows-arm64.zip。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/jdx/mise/2026.12.15/jdx.mise.installer.yaml",
+          "title": "winget manifest 2026.12.15: mise-v2026.12.15-windows-arm64.zip",
+          "type": "release",
+          "checked": "2027-01-01"
+        }
+      ],
+      "addedAt": "2027-01-01",
+      "verifiedAt": "2027-01-01",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "mkvtoolnix-win-arm64",
       "name": "MKVToolNix (unofficial Arm64 build)",
       "vendor": "tordona",
@@ -12662,11 +12848,52 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/MSYS2/MSYS2/20260927/MSYS2.MSYS2.installer.yaml",
           "title": "winget manifest 20260927: arm64 installer",
           "type": "release",
-          "checked": "2026-12-02"
+          "checked": "2027-01-01"
         }
       ],
       "addedAt": "2026-12-02",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-01",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "mubu",
+      "name": "Mubu (幕布)",
+      "vendor": "Shanghai Xiandi Network Technology",
+      "category": "productivity",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 4.1.5",
+      "homepage": "https://mubu.com/apps",
+      "aliases": [
+        "幕布"
+      ],
+      "summary": {
+        "en": "Chinese outliner and note-taking app. Linaro lists the x64 build as running under emulation.",
+        "zh-TW": "中國的大綱式筆記應用。Linaro 列出 x64 版以模擬方式執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: mubu (emulation, validated by Qualcomm; record updated 2026-03-02)",
+          "type": "aggregator",
+          "checked": "2027-01-01"
+        }
+      ],
+      "addedAt": "2027-01-01",
+      "verifiedAt": "2027-01-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -13255,7 +13482,7 @@
           "url": "https://nodejs.org/dist/latest/",
           "title": "Node.js latest downloads",
           "type": "release",
-          "checked": "2026-12-03"
+          "checked": "2027-01-01"
         },
         {
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OpenJS/NodeJS/LTS/26.14.0/OpenJS.NodeJS.LTS.installer.yaml",
@@ -13265,7 +13492,7 @@
         }
       ],
       "addedAt": "2026-10-31",
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2027-01-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -14170,6 +14397,40 @@
       "hasConflict": false
     },
     {
+      "id": "openttd",
+      "name": "OpenTTD",
+      "vendor": "OpenTTD Team",
+      "category": "game",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "16.0",
+      "homepage": "https://www.openttd.org",
+      "summary": {
+        "en": "Open-source transport simulation game. The release ships openttd-16.0-windows-arm64.exe.",
+        "zh-TW": "開源的運輸經營模擬遊戲。發行版提供 openttd-16.0-windows-arm64.exe。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/o/OpenTTD/OpenTTD/16.0/OpenTTD.OpenTTD.installer.yaml",
+          "title": "winget manifest 16.0: openttd-16.0-windows-arm64.exe",
+          "type": "release",
+          "checked": "2027-01-01"
+        }
+      ],
+      "addedAt": "2027-01-01",
+      "verifiedAt": "2027-01-01",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "openvpn",
       "name": "OpenVPN Community",
       "vendor": "OpenVPN Inc.",
@@ -14804,6 +15065,40 @@
       "hasConflict": false
     },
     {
+      "id": "pinta",
+      "name": "Pinta",
+      "vendor": "Pinta Project",
+      "category": "creative",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "3.1.2",
+      "homepage": "https://www.pinta-project.com",
+      "summary": {
+        "en": "Open-source image editor. The release ships Pinta-arm64.exe.",
+        "zh-TW": "開源的影像編輯器。發行版提供 Pinta-arm64.exe。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Pinta/Pinta/3.1.2/Pinta.Pinta.installer.yaml",
+          "title": "winget manifest 3.1.2: Pinta-arm64.exe",
+          "type": "release",
+          "checked": "2027-01-01"
+        }
+      ],
+      "addedAt": "2027-01-01",
+      "verifiedAt": "2027-01-01",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "pixi",
       "name": "pixi",
       "vendor": "prefix.dev",
@@ -14986,6 +15281,40 @@
       ],
       "addedAt": "2026-11-10",
       "verifiedAt": "2026-12-14",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "positron",
+      "name": "Positron",
+      "vendor": "Posit",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2026.12.0",
+      "homepage": "https://positron.posit.co",
+      "summary": {
+        "en": "Data science IDE from Posit for R and Python. The winget manifest lists arm64 user and system installers.",
+        "zh-TW": "Posit 推出的 R 與 Python 資料科學 IDE。winget 清單提供 arm64 的使用者與系統安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Posit/Positron/2026.12.0/Posit.Positron.installer.yaml",
+          "title": "winget manifest 2026.12.0: Positron-2026.12.0-353-Setup-arm64.exe",
+          "type": "release",
+          "checked": "2027-01-01"
+        }
+      ],
+      "addedAt": "2027-01-01",
+      "verifiedAt": "2027-01-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -15857,6 +16186,48 @@
       "hasConflict": false
     },
     {
+      "id": "quark-netdisk",
+      "name": "Quark Netdisk (夸克网盘)",
+      "vendor": "Alibaba",
+      "category": "utility",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "low",
+      "version": "x64 3.18.1",
+      "homepage": "https://pan.quark.cn/",
+      "aliases": [
+        "夸克网盘",
+        "夸克網盤"
+      ],
+      "summary": {
+        "en": "Chinese cloud storage client from Alibaba. Linaro lists the x64 build as running under emulation, validated by NVIDIA.",
+        "zh-TW": "阿里巴巴的中國雲端硬碟用戶端。Linaro 列出 x64 版以模擬方式執行，並經 NVIDIA 驗證。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
+          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA catalog: quarknetdisk (emulation, validated by Qualcomm and NVIDIA; record updated 2026-09-29)",
+          "type": "aggregator",
+          "checked": "2027-01-01"
+        }
+      ],
+      "addedAt": "2027-01-01",
+      "verifiedAt": "2027-01-01",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "quickbooks-desktop",
       "name": "QuickBooks Desktop",
       "vendor": "Intuit",
@@ -16581,11 +16952,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rufus/Rufus/4.16/Rufus.Rufus.installer.yaml",
           "title": "winget manifest 4.16: arm64 installer",
           "type": "release",
-          "checked": "2026-12-02"
+          "checked": "2027-01-01"
         }
       ],
       "addedAt": "2026-12-02",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -17943,6 +18314,40 @@
       "hasConflict": false
     },
     {
+      "id": "stellarium",
+      "name": "Stellarium",
+      "vendor": "Stellarium Team",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "26.4",
+      "homepage": "https://stellarium.org",
+      "summary": {
+        "en": "Open-source planetarium. The release ships a stellarium-26.4-qt6-arm64.exe installer.",
+        "zh-TW": "開源的天象儀軟體。發行版提供 stellarium-26.4-qt6-arm64.exe 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/s/Stellarium/Stellarium/26.4/Stellarium.Stellarium.installer.yaml",
+          "title": "winget manifest 26.4: stellarium-26.4-qt6-arm64.exe",
+          "type": "release",
+          "checked": "2027-01-01"
+        }
+      ],
+      "addedAt": "2027-01-01",
+      "verifiedAt": "2027-01-01",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "asus-storycube",
       "name": "StoryCube",
       "vendor": "ASUS",
@@ -18957,40 +19362,36 @@
       "name": "Tera Term",
       "vendor": "Tera Term Project",
       "category": "developer",
-      "status": "prism",
+      "status": "native",
       "scope": "windows-on-arm",
       "maturity": "stable",
-      "confidence": "low",
-      "version": "x64 5.4.0+",
+      "confidence": "medium",
+      "version": "5.7.3",
       "homepage": "https://github.com/TeraTermProject/teraterm",
       "aliases": [
         "TeraTerm",
         "テラターム"
       ],
       "summary": {
-        "en": "Open-source terminal emulator widely used in Japan. Linaro lists the x64 build running under emulation (5.4.0 or later).",
-        "zh-TW": "日本廣泛使用的開源終端機模擬器。Linaro 列為 x64 版本透過模擬執行（5.4.0 以上）。"
+        "en": "Open-source terminal emulator widely used in Japan. The winget manifest for 5.7.3 now lists a native arm64 installer.",
+        "zh-TW": "日本廣泛使用的開源終端機模擬器。winget 5.7.3 清單現已提供原生 arm64 安裝程式。"
       },
       "caveats": [
         {
           "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
           "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
-        },
-        {
-          "en": "Vendor page could not be read from this environment; the result rests on the Linaro catalog alone.",
-          "zh-TW": "此環境無法讀取原廠頁面，結果僅依據 Linaro 目錄。"
         }
       ],
       "evidence": [
         {
-          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
-          "type": "aggregator",
-          "checked": "2026-12-19",
-          "title": "Linaro Works on WoA catalog: teraterm (x64 emulation, from 5.4.0)"
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TeraTermProject/teraterm/5.7.3/TeraTermProject.teraterm.installer.yaml",
+          "title": "winget manifest 5.7.3: teraterm-5.7.3-arm64.exe",
+          "type": "release",
+          "checked": "2027-01-01"
         }
       ],
       "addedAt": "2026-12-19",
-      "verifiedAt": "2026-12-19",
+      "verifiedAt": "2027-01-01",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -20964,6 +21365,40 @@
       "scope": "windows-on-arm",
       "addedAt": "2026-11-05",
       "verifiedAt": "2026-12-22",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "windirstat",
+      "name": "WinDirStat",
+      "vendor": "WinDirStat Team",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "2.9.3",
+      "homepage": "https://windirstat.net",
+      "summary": {
+        "en": "Disk usage visualizer. The release ships a WinDirStat-arm64.msi installer.",
+        "zh-TW": "磁碟空間使用視覺化工具。發行版提供 WinDirStat-arm64.msi 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/w/WinDirStat/WinDirStat/2.9.3/WinDirStat.WinDirStat.installer.yaml",
+          "title": "winget manifest 2.9.3: WinDirStat-arm64.msi",
+          "type": "release",
+          "checked": "2027-01-01"
+        }
+      ],
+      "addedAt": "2027-01-01",
+      "verifiedAt": "2027-01-01",
       "reportCount": 0,
       "hasConflict": false
     },
