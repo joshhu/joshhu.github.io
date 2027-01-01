@@ -1,6 +1,6 @@
 {
   "license": "CC-BY-4.0",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "apps": [
     {
       "id": "115-browser",
@@ -28,11 +28,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA record: 115浏览器 (115 Browser), emulation, from 35.8.0.1",
           "type": "aggregator",
-          "checked": "2026-12-02"
+          "checked": "2027-01-02"
         }
       ],
       "addedAt": "2026-12-02",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -62,11 +62,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA record: 123云盘 (123 Cloud Disk), emulation, from 2.3.2.0",
           "type": "aggregator",
-          "checked": "2026-12-02"
+          "checked": "2027-01-02"
         }
       ],
       "addedAt": "2026-12-02",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -294,11 +294,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA record: 2345看图王 (2345 Pic Viewer), native, from 11.5",
           "type": "aggregator",
-          "checked": "2026-12-02"
+          "checked": "2027-01-02"
         }
       ],
       "addedAt": "2026-12-02",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -750,6 +750,44 @@
       "hasConflict": false
     },
     {
+      "id": "adobe-digital-editions",
+      "name": "Adobe Digital Editions",
+      "vendor": "Adobe",
+      "category": "adobe",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "x64 4.5.12.112",
+      "homepage": "https://www.adobe.com/in/solutions/ebook/digital-editions/download.html",
+      "summary": {
+        "en": "E-book and PDF reader for DRM-protected library books. Linaro records it as running through emulation.",
+        "zh-TW": "可閱讀受 DRM 保護之電子書與 PDF 的閱讀程式。Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the Linaro catalog (validated on qualcomm hardware, last updated 2026-03-02); the vendor page was not read.",
+          "zh-TW": "結果依據 Linaro 目錄（於 qualcomm 硬體驗證，最後更新 2026-03-02），未讀取原廠頁面。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Adobe Digital Editions 4.5.12.112, emulation",
+          "type": "aggregator",
+          "checked": "2027-01-02"
+        }
+      ],
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "adobe-dng-converter",
       "name": "Adobe DNG Converter",
       "vendor": "Adobe",
@@ -973,6 +1011,44 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-25",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "adobe-photoshop-elements",
+      "name": "Adobe Photoshop Elements",
+      "vendor": "Adobe",
+      "category": "adobe",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "x64 24",
+      "homepage": "https://apps.microsoft.com/detail/9nh55bf6lr3t",
+      "summary": {
+        "en": "Consumer photo editor. Linaro records it as running through emulation.",
+        "zh-TW": "消費型相片編輯軟體。Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the Linaro catalog (validated on qualcomm hardware, last updated 2026-03-02); the vendor page was not read.",
+          "zh-TW": "結果依據 Linaro 目錄（於 qualcomm 硬體驗證，最後更新 2026-03-02），未讀取原廠頁面。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Adobe Photoshop Elements 24, emulation",
+          "type": "aggregator",
+          "checked": "2027-01-02"
+        }
+      ],
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -1957,6 +2033,48 @@
       "hasConflict": false
     },
     {
+      "id": "aoiro",
+      "name": "Aoiro (会計アプリAoiro)",
+      "vendor": "Aoiro",
+      "category": "productivity",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "x64 1.9.12",
+      "homepage": "https://apps.microsoft.com/detail/9PN4250XKSSL",
+      "summary": {
+        "en": "Japanese bookkeeping app used for blue-form tax returns (e-Tax filing). Linaro records it as running through emulation.",
+        "zh-TW": "日本記帳應用程式，用於青色申告（e-Tax 報稅）。Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the Linaro catalog (validated on qualcomm hardware, last updated 2026-03-02); the vendor page was not read.",
+          "zh-TW": "結果依據 Linaro 目錄（於 qualcomm 硬體驗證，最後更新 2026-03-02），未讀取原廠頁面。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Aoiro (会計アプリAoiro) 1.9.12, emulation",
+          "type": "aggregator",
+          "checked": "2027-01-02"
+        }
+      ],
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02",
+      "aliases": [
+        "会計アプリAoiro",
+        "Aoiro 青色申告"
+      ],
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "apifox",
       "name": "Apifox",
       "vendor": "Apifox (广州睿狐科技)",
@@ -2503,6 +2621,44 @@
       "hasConflict": false
     },
     {
+      "id": "avast-premium-security",
+      "name": "Avast Premium Security",
+      "vendor": "Gen Digital (Avast)",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "24.7.9311.1963",
+      "homepage": "https://www.avast.com/en-in/premium-security#pc",
+      "summary": {
+        "en": "Consumer security suite. Linaro records a native Arm64 build.",
+        "zh-TW": "消費型資安防護軟體。Linaro 記錄為原生 Arm64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the Linaro catalog (validated on qualcomm hardware, last updated 2026-03-02); the vendor page was not read.",
+          "zh-TW": "結果依據 Linaro 目錄（於 qualcomm 硬體驗證，最後更新 2026-03-02），未讀取原廠頁面。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Avast Premium Security 24.7.9311.1963, native",
+          "type": "aggregator",
+          "checked": "2027-01-02"
+        }
+      ],
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "aws-vpn-client",
       "name": "AWS VPN Client",
       "vendor": "Amazon Web Services",
@@ -2971,11 +3127,11 @@
           "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
           "title": "Linaro Works on WoA catalog: bandizip (native, 7.32)",
           "type": "aggregator",
-          "checked": "2026-12-01"
+          "checked": "2027-01-02"
         }
       ],
       "addedAt": "2026-11-14",
-      "verifiedAt": "2026-12-01",
+      "verifiedAt": "2027-01-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -3528,6 +3684,44 @@
       "hasConflict": false
     },
     {
+      "id": "bitdefender-antivirus-plus",
+      "name": "Bitdefender Antivirus Plus",
+      "vendor": "Bitdefender",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "27.0.38.163",
+      "homepage": "https://www.bitdefender.com/consumer/support/answer/1776/",
+      "summary": {
+        "en": "Consumer antivirus. Linaro records a native Arm64 build.",
+        "zh-TW": "消費型防毒軟體。Linaro 記錄為原生 Arm64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the Linaro catalog (validated on qualcomm hardware, last updated 2026-03-02); the vendor page was not read.",
+          "zh-TW": "結果依據 Linaro 目錄（於 qualcomm 硬體驗證，最後更新 2026-03-02），未讀取原廠頁面。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Bitdefender Antivirus Plus 27.0.38.163, native",
+          "type": "aggregator",
+          "checked": "2027-01-02"
+        }
+      ],
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "bitwarden",
       "name": "Bitwarden",
       "vendor": "Bitwarden",
@@ -3722,6 +3916,47 @@
       ],
       "addedAt": "2026-12-15",
       "verifiedAt": "2026-12-15",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "boss-zhipin",
+      "name": "BOSS Zhipin (BOSS直聘)",
+      "vendor": "BOSS Zhipin",
+      "category": "communication",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "x64 1.6.4",
+      "homepage": "https://www.zhipin.com/desktop/?source=8&ka=menu_dropdown_desktop",
+      "summary": {
+        "en": "Chinese recruitment and job-chat client. Linaro records it as running through emulation.",
+        "zh-TW": "中國的求職與招募即時通訊用戶端。Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the Linaro catalog (validated on qualcomm hardware, last updated 2026-03-02); the vendor page was not read.",
+          "zh-TW": "結果依據 Linaro 目錄（於 qualcomm 硬體驗證，最後更新 2026-03-02），未讀取原廠頁面。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: BOSS Zhipin (BOSS直聘) 1.6.4, emulation",
+          "type": "aggregator",
+          "checked": "2027-01-02"
+        }
+      ],
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02",
+      "aliases": [
+        "BOSS直聘"
+      ],
       "reportCount": 0,
       "hasConflict": false
     },
@@ -4076,6 +4311,44 @@
       ],
       "addedAt": "2026-10-31",
       "verifiedAt": "2026-12-21",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "ccleaner-7",
+      "name": "CCleaner 7",
+      "vendor": "Piriform (Gen Digital)",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "7.2.1080.1295",
+      "homepage": "https://apps.microsoft.com/detail/XPFCWP0SQWXM3V",
+      "summary": {
+        "en": "PC cleanup and optimization utility. Linaro records a native Arm64 build.",
+        "zh-TW": "電腦清理與最佳化工具。Linaro 記錄為原生 Arm64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the Linaro catalog (validated on qualcomm hardware, last updated 2026-05-08); the vendor page was not read.",
+          "zh-TW": "結果依據 Linaro 目錄（於 qualcomm 硬體驗證，最後更新 2026-05-08），未讀取原廠頁面。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: CCleaner 7 7.2.1080.1295, native",
+          "type": "aggregator",
+          "checked": "2027-01-02"
+        }
+      ],
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5017,11 +5290,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/i/Iterate/CyberduckCLI/9.6.0.46406/Iterate.CyberduckCLI.installer.yaml",
           "title": "winget manifest 9.6.0.46406: duck-9.6.0.46406-arm64.msi",
           "type": "release",
-          "checked": "2026-12-02"
+          "checked": "2027-01-02"
         }
       ],
       "addedAt": "2026-11-16",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -5788,11 +6061,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Alibaba/DingTalkWorkspaceCLI/1.0.68/Alibaba.DingTalkWorkspaceCLI.installer.yaml",
           "title": "winget manifest 1.0.68: dws-windows-arm64.zip",
           "type": "release",
-          "checked": "2026-12-02"
+          "checked": "2027-01-02"
         }
       ],
       "addedAt": "2026-11-16",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -14043,11 +14316,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/j/JanDeDobbeleer/OhMyPosh/33.4.1/JanDeDobbeleer.OhMyPosh.installer.yaml",
           "title": "winget manifest 33.4.1: arm64 installer",
           "type": "release",
-          "checked": "2026-12-02"
+          "checked": "2027-01-02"
         }
       ],
       "addedAt": "2026-12-02",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -15600,11 +15873,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/p/Proton/ProtonDrive/3.1.0/Proton.ProtonDrive.installer.yaml",
           "title": "winget manifest 3.1.0: arm64 installer",
           "type": "release",
-          "checked": "2026-12-02"
+          "checked": "2027-01-02"
         }
       ],
       "addedAt": "2026-12-02",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16559,11 +16832,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/d/Devolutions/RemoteDesktopManager/2026.3.13.0/Devolutions.RemoteDesktopManager.installer.yaml",
           "title": "winget manifest 2026.3.13.0: arm64 installer",
           "type": "release",
-          "checked": "2026-12-02"
+          "checked": "2027-01-02"
         }
       ],
       "addedAt": "2026-12-02",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16736,11 +17009,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/RocketChat/RocketChat/4.19.3/RocketChat.RocketChat.installer.yaml",
           "title": "winget manifest 4.19.3: arm64 installer",
           "type": "release",
-          "checked": "2026-12-02"
+          "checked": "2027-01-02"
         }
       ],
       "addedAt": "2026-12-02",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16813,6 +17086,44 @@
       ],
       "addedAt": "2026-12-28",
       "verifiedAt": "2026-12-28",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "rtx-spark-egpu",
+      "name": "RTX-Spark-eGPU",
+      "vendor": "thatguywob",
+      "category": "utility",
+      "status": "native",
+      "scope": "rtx-spark",
+      "maturity": "community",
+      "confidence": "low",
+      "version": "no release",
+      "homepage": "https://github.com/thatguywob/RTX-Spark-eGPU",
+      "summary": {
+        "en": "Community PowerShell scripts that bind the RTX Spark ARM64 driver to an external NVIDIA eGPU over USB4/Thunderbolt on Windows on Arm. The scripts run natively on ARM64 PowerShell.",
+        "zh-TW": "社群提供的 PowerShell 腳本，可在 Windows on Arm 上透過 USB4/Thunderbolt 將 RTX Spark 的 ARM64 驅動程式綁定到外接 NVIDIA eGPU。腳本以原生 ARM64 PowerShell 執行。"
+      },
+      "caveats": [
+        {
+          "en": "The README calls this an unsupported driver binding. Its tested-hardware table cites forum reports on an HP OmniBook X 14: an RTX 4070 and an RTX 3090 work (Code 43 can return), an RTX 5090 fails with Code 12, and an NVIDIA A2 stays at Code 43.",
+          "zh-TW": "README 自稱這是不受支援的驅動程式綁定。其測試硬體表引用 HP OmniBook X 14 上的論壇回報：RTX 4070 與 RTX 3090 可用（Code 43 可能再次出現），RTX 5090 出現 Code 12 而失敗，NVIDIA A2 仍為 Code 43。"
+        },
+        {
+          "en": "Repository has no releases and only a few commits; the results are self-reported, and the author notes that live inspection does not establish CUDA, graphics or safe hot-removal support.",
+          "zh-TW": "儲存庫沒有正式發行版且提交數很少；結果為自述，作者並說明即時檢查無法確認 CUDA、圖形或安全熱移除的支援。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://github.com/thatguywob/RTX-Spark-eGPU",
+          "title": "README: eGPU driver-binding scripts and tested-hardware table for RTX Spark (Windows on Arm)",
+          "type": "community",
+          "checked": "2027-01-02"
+        }
+      ],
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -16986,11 +17297,11 @@
           "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/r/Rustlang/Rust/MSVC/1.100.1/Rustlang.Rust.MSVC.installer.yaml",
           "title": "winget manifest 1.100.1: arm64 installer",
           "type": "release",
-          "checked": "2026-12-02"
+          "checked": "2027-01-02"
         }
       ],
       "addedAt": "2026-12-02",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2027-01-02",
       "reportCount": 0,
       "hasConflict": false
     },
@@ -19912,6 +20223,40 @@
       "hasConflict": false
     },
     {
+      "id": "turbowarp",
+      "name": "TurboWarp",
+      "vendor": "Thomas Weber",
+      "category": "developer",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "1.17.1",
+      "homepage": "https://desktop.turbowarp.org/",
+      "summary": {
+        "en": "Desktop mod of Scratch with a compiler and extra features. The winget manifest for 1.17.1 lists a native arm64 installer.",
+        "zh-TW": "具備編譯器與額外功能的 Scratch 桌面修改版。winget 1.17.1 清單提供原生 arm64 安裝程式。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GarboMuffin/TurboWarp/1.17.1/GarboMuffin.TurboWarp.installer.yaml",
+          "title": "winget manifest 1.17.1: TurboWarp-Setup-1.17.1-arm64.exe",
+          "type": "release",
+          "checked": "2027-01-02"
+        }
+      ],
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "typora",
       "name": "Typora",
       "vendor": "Typora",
@@ -20428,6 +20773,48 @@
       ],
       "addedAt": "2026-11-24",
       "verifiedAt": "2026-12-19",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "virus-buster-cloud",
+      "name": "Virus Buster Cloud (ウイルスバスター クラウド)",
+      "vendor": "Trend Micro Japan",
+      "category": "utility",
+      "status": "native",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "17.8",
+      "homepage": "https://virusbuster.jp/",
+      "summary": {
+        "en": "Trend Micro's consumer security suite sold in Japan. Linaro records a native Arm64 build.",
+        "zh-TW": "趨勢科技於日本販售的消費型資安軟體。Linaro 記錄為原生 Arm64 版本。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the Linaro catalog (validated on qualcomm hardware, last updated 2026-04-17); the vendor page was not read.",
+          "zh-TW": "結果依據 Linaro 目錄（於 qualcomm 硬體驗證，最後更新 2026-04-17），未讀取原廠頁面。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Virus Buster Cloud (ウイルスバスター クラウド) 17.8, native",
+          "type": "aggregator",
+          "checked": "2027-01-02"
+        }
+      ],
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02",
+      "aliases": [
+        "ウイルスバスター クラウド",
+        "ウイルスバスタークラウド"
+      ],
       "reportCount": 0,
       "hasConflict": false
     },
@@ -22031,6 +22418,47 @@
       "hasConflict": false
     },
     {
+      "id": "yayoi-customer-management",
+      "name": "Yayoi Customer Management (やよいの顧客管理)",
+      "vendor": "Yayoi",
+      "category": "productivity",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "x64 18.0.1",
+      "homepage": "https://www.yayoi-kk.co.jp/",
+      "summary": {
+        "en": "Japanese small-business customer management software from Yayoi. Linaro records it as running through emulation.",
+        "zh-TW": "Yayoi 推出的日本小型企業客戶管理軟體。Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the Linaro catalog (validated on qualcomm hardware, last updated 2026-03-02); the vendor page was not read.",
+          "zh-TW": "結果依據 Linaro 目錄（於 qualcomm 硬體驗證，最後更新 2026-03-02），未讀取原廠頁面。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: Yayoi Customer Management (やよいの顧客管理) 18.0.1, emulation",
+          "type": "aggregator",
+          "checked": "2027-01-02"
+        }
+      ],
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02",
+      "aliases": [
+        "やよいの顧客管理"
+      ],
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
       "id": "yayoi-payroll",
       "name": "Yayoi Payroll (弥生給与)",
       "vendor": "Yayoi",
@@ -22821,6 +23249,48 @@
       "scope": "windows-on-arm",
       "addedAt": "2026-11-28",
       "verifiedAt": "2026-12-26",
+      "reportCount": 0,
+      "hasConflict": false
+    },
+    {
+      "id": "zwcad",
+      "name": "ZWCAD (中望CAD)",
+      "vendor": "ZWSOFT",
+      "category": "creative",
+      "status": "prism",
+      "scope": "windows-on-arm",
+      "maturity": "stable",
+      "confidence": "medium",
+      "version": "x64 26.5.0.181",
+      "homepage": "https://www.zwsoft.cn/product/zwcad",
+      "summary": {
+        "en": "Chinese 2D/3D CAD program widely used as an AutoCAD alternative. Linaro records it as running through emulation.",
+        "zh-TW": "中國廣泛使用的 2D/3D CAD 軟體，常作為 AutoCAD 替代品。Linaro 記錄為透過模擬執行。"
+      },
+      "caveats": [
+        {
+          "en": "Source covers Windows on Arm in general; RTX Spark was not tested.",
+          "zh-TW": "來源涵蓋一般 Windows on Arm，未針對 RTX Spark 測試。"
+        },
+        {
+          "en": "Result rests on the Linaro catalog (validated on qualcomm hardware, last updated 2026-03-02); the vendor page was not read.",
+          "zh-TW": "結果依據 Linaro 目錄（於 qualcomm 硬體驗證，最後更新 2026-03-02），未讀取原廠頁面。"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://raw.githubusercontent.com/Linaro/works-on-woa/staging/src/data/content/projects.json",
+          "title": "Linaro Works on WoA record: ZWCAD (中望CAD) 26.5.0.181, emulation",
+          "type": "aggregator",
+          "checked": "2027-01-02"
+        }
+      ],
+      "addedAt": "2027-01-02",
+      "verifiedAt": "2027-01-02",
+      "aliases": [
+        "中望CAD",
+        "ZWSoft CAD"
+      ],
       "reportCount": 0,
       "hasConflict": false
     },
